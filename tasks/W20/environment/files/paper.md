@@ -1,0 +1,3 @@
+The neighbourhood repair pilot ran for three weeks in September 2035. Completions were 42, 57 and 63, counting returning tickets once. Missing durations and training time were excluded. Chart source: pilot desk ledger, September 2035.
+Site material allocations were 180, 240 and 300 credits, respectively. Total material allocation was 720 credits, against an approved ceiling of 780 credits. Chart source: pilot allocation schedule, September 2035.
+The pilot had no comparison site. The trend does not establish a causal effect. Review was scheduled for 15 October 2035. Check the next monthly ledger before extending the programme.

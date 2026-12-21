@@ -1,0 +1,8 @@
+- Valmera Idro: 14 plants, 1.1 GW, eastern Alps (invented company)
+- concession for 9 of the 14 plants ends in 2029; the region will hold an open tender
+- those 9 plants = 64% of EBITDA
+- management says renewal is "highly likely", gives no reason
+- dry 2022: output down 38%, EBITDA down only 21%, because prices went up
+- net debt/EBITDA 2.6x today; would be about 7.2x if the 9 plants were lost and debt stayed the same
+- shares trade at 6.1x EBITDA, peers with long concessions at 9x
+- my view: the discount is about the tender, not about the weather

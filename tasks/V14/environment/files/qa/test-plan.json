@@ -1,0 +1,37 @@
+{
+  "run_id": "QA-274",
+  "tests": [
+    {
+      "id": "T01",
+      "name": "Index opens"
+    },
+    {
+      "id": "T02",
+      "name": "Create an annotation"
+    },
+    {
+      "id": "T03",
+      "name": "Import preserves order"
+    },
+    {
+      "id": "T04",
+      "name": "Export to archive"
+    },
+    {
+      "id": "T05",
+      "name": "Restore deleted draft"
+    },
+    {
+      "id": "T06",
+      "name": "Concurrent edit"
+    },
+    {
+      "id": "T07",
+      "name": "Access token expiry"
+    },
+    {
+      "id": "T08",
+      "name": "Search across folders"
+    }
+  ]
+}

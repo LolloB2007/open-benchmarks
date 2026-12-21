@@ -1,0 +1,1 @@
+Start 2031-Autumn. Complete P1, P2, P3 and Q0, Q1, Q2, Q3 unless Q0 is waived. Each term is capped at 24 credits total across the programmes. A prerequisite must be completed or waived before the term begins. All course offerings recur yearly.

@@ -1,0 +1,7 @@
+2026-12-17 16:43 startup weight map 8000 MiB; runtime work buffers 1200 MiB
+2026-12-17 16:43 context 24576 tokens; slot 0 reserve 4800 MiB
+2026-12-17 16:43 slot 1 reserve 4800 MiB; slot 2 reserve 4800 MiB
+2026-12-17 16:43 reservation 23600 MiB exceeds service limit 18000 MiB
+2026-12-17 16:43 ERROR allocator reservation refused
+2026-12-17 16:43 HTTP endpoint did not bind; readiness probe connection refused
+2026-12-17 16:44 WARN metrics probe unavailable while service is stopped

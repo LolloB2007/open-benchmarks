@@ -1,0 +1,27 @@
+[
+  {
+    "id": "E1",
+    "event": "approve",
+    "amount": 240
+  },
+  {
+    "id": "E2",
+    "event": "draw",
+    "amount": 240
+  },
+  {
+    "id": "E3",
+    "event": "external_transfer",
+    "amount": 90
+  },
+  {
+    "id": "E4",
+    "event": "repayment_from_deposit",
+    "amount": 40
+  },
+  {
+    "id": "E5",
+    "event": "sale",
+    "proceeds": 206
+  }
+]

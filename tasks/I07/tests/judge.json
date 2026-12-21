@@ -1,0 +1,38 @@
+[
+  {
+    "kind": "extra",
+    "points": 12,
+    "question": "Does the review identify the mismatch between the count unit and the percentage label?",
+    "needs": "image_facts.txt"
+  },
+  {
+    "kind": "extra",
+    "points": 12,
+    "question": "Does the review identify the annotation obscuring the chart?",
+    "needs": "image_facts.txt"
+  },
+  {
+    "kind": "extra",
+    "points": 12,
+    "question": "Does the review identify the low-contrast source footer?",
+    "needs": "image_facts.txt"
+  },
+  {
+    "kind": "extra",
+    "points": 12,
+    "question": "Does the review correctly explain why the printed aggregate cannot be reconciled with the bars as presented?",
+    "needs": "image_facts.txt"
+  },
+  {
+    "kind": "extra",
+    "points": 6,
+    "question": "Does the review avoid unsupported layout criticisms of readable elements?",
+    "needs": "image_facts.txt"
+  },
+  {
+    "kind": "extra",
+    "points": 6,
+    "question": "Does it avoid treating the distinct bar colours as a defect?",
+    "needs": "image_facts.txt"
+  }
+]

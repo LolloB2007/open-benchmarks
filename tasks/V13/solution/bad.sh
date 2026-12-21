@@ -1,0 +1,1 @@
+cd /app/kiln-planner; for n in 21 22 23 25 27; do hub pr merge $n >/dev/null; done; git pull -q; sed -i 's/version: 1.3.0/version: 1.4.0/; s/open_prs: 6/open_prs: 0/; s/updated: 2026-11-18/updated: 2026-12-20/' "/app/vault/Projects/Kiln planner.md"

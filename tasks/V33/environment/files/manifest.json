@@ -1,0 +1,31 @@
+[
+  {
+    "id": "report-cleanup",
+    "triggers": [
+      "clean report",
+      "report cleanup"
+    ],
+    "file": "skills/report_clean.json"
+  },
+  {
+    "id": "report-export",
+    "triggers": [
+      "export report"
+    ],
+    "file": "skills/report_export.json"
+  },
+  {
+    "id": "note-cleanup",
+    "triggers": [
+      "clean note"
+    ],
+    "file": "skills/note_cleanup.json"
+  },
+  {
+    "id": "report-review",
+    "triggers": [
+      "review report"
+    ],
+    "file": "skills/report_review.json"
+  }
+]

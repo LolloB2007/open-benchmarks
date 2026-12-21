@@ -1,0 +1,27 @@
+[
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "La mail distingue chiaramente la richiesta, le disponibilità e la scadenza, senza aggiungere fatti non forniti?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Il registro formale è coerente?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "La richiesta di ricevimento è chiara?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Il sollecito evita toni di rimprovero?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "L’italiano è naturale?"
+  }
+]

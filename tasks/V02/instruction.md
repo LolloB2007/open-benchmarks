@@ -1,0 +1,1 @@
+Which model is the daily default for the ordinary intake desk? The archive includes decisions, proposals and a refreshed mirror. Save answer.json with model, decision_date (YYYY-MM-DD), source (relative file path), a verbatim quote, and reason explaining the conflict. Keep the archive intact.

@@ -1,0 +1,9 @@
+id,title,duration_min,deadline,status
+T1,Send revised floor plan,45,10:30,open
+T2,Review sensor readings,60,15:00,open
+T3,Confirm room layout,30,17:00,done
+T4,Archive invoices,45,17:00,open
+T5,Prepare signage draft,30,17:00,open
+T6,Order replacement clips,20,17:00,open
+T7,Send test results,30,17:00,open
+T8,Wait for supplier attachment,15,17:00,open

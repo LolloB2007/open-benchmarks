@@ -1,0 +1,1 @@
+Since we put the website in front of the API, people get "Too many requests" at login even though they only tried once. Please fix it. The limits themselves should stay as they are. How requests reach us is in `docs/network.md`.

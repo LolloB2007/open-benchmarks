@@ -1,0 +1,7 @@
+[
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Look at the code that turns prices into CSV or JSON and at the `export` command. Is there one shared export, without a second copy of the CSV code or a leftover export file that nothing uses?"
+  }
+]

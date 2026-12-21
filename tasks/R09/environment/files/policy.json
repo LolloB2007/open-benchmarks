@@ -1,0 +1,12 @@
+{
+  "equity": 50000,
+  "max_risk_fraction": 0.0075,
+  "max_notional_fraction": 0.25,
+  "max_gross_notional": 18000,
+  "existing_gross_notional": 6000,
+  "signal_threshold": 0.62,
+  "stop_atr_multiple": 1.5,
+  "reward_risk": 2,
+  "commission_per_unit_round_trip": 0.08,
+  "lot_size": 5
+}

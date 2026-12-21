@@ -1,0 +1,12 @@
+id,description,units,price,status
+E1,display stands,3,120,committed
+E2,shared audio kit,2,75,committed
+E3,power adapters,4,20,committed
+E4,clip boards,24,4.5,committed
+E5,cable covers,8,12.5,committed
+E6,spare transmitter,1,85,optional
+E7,deposit credit,1,-40,committed
+E8,replacement projector,1,190,cancelled
+E9,name tag packs,6,8,committed
+E10,loan receiver,1,0,committed
+E11,portable ramps,2,62,committed

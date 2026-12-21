@@ -1,0 +1,1 @@
+Can you walk the loan through the balance sheet? Save answer.json with stages, one per event (id, cash, loans, deposits, other_liabilities, equity, total_assets, total_liabilities_equity), all in thousands of crowns.

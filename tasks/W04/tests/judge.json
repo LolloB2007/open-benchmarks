@@ -1,0 +1,32 @@
+[
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Does the post clearly explain the event and its purpose for a reader who was not there?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Is the pride proportionate to the event?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the post thank contributors naturally?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does it convey the practical purpose of the evening?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does it avoid unsupported achievements?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Is the post suitable for a professional social-media audience without sounding generic?"
+  }
+]

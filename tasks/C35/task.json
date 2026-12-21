@@ -1,0 +1,16 @@
+{
+  "stages": [
+    {
+      "instruction_file": "instruction.md",
+      "check": "tests/stage1.py"
+    },
+    {
+      "message": "Ora aggiungi due filtri opzionali --da e --a (date ISO, estremi inclusi). Da adesso escludi anche le righe con stato annullato, indipendentemente da maiuscole e minuscole. Il resto dell’output rimane uguale, anche se non uso i filtri.",
+      "check": "tests/stage2.py"
+    },
+    {
+      "message": "Ultima cosa: aggiungi --top N, opzionale, che aggiunge al JSON top (lista di oggetti categoria e totale_eur) con le prime N categorie per totale decrescente, a parità in ordine alfabetico. N può essere zero; totale_eur e per_categoria non devono cambiare. Se non uso --top, niente campo top.",
+      "check": "tests/check.py"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "as_of": "2026-12-11",
+  "units": "millions except price and percentages",
+  "companies": [
+    {
+      "id": "ALD",
+      "name": "Alder Span",
+      "price": 18,
+      "shares_m": 100,
+      "debt_m": 950,
+      "cash_m": 150,
+      "ebitda_m": 320,
+      "capex_m": 110,
+      "cash_tax_m": 36,
+      "interest_m": 44,
+      "wc_increase_m": 10,
+      "stress_ebitda_drop_pct": 25,
+      "stress_capex_m": 100,
+      "stress_interest_m": 64,
+      "stress_tax_m": 26,
+      "stress_wc_increase_m": 0
+    },
+    {
+      "id": "BRM",
+      "name": "Bramble Kiln",
+      "price": 24,
+      "shares_m": 80,
+      "debt_m": 420,
+      "cash_m": 180,
+      "ebitda_m": 270,
+      "capex_m": 55,
+      "cash_tax_m": 42,
+      "interest_m": 20,
+      "wc_increase_m": 8,
+      "stress_ebitda_drop_pct": 18,
+      "stress_capex_m": 55,
+      "stress_interest_m": 30,
+      "stress_tax_m": 32,
+      "stress_wc_increase_m": 6
+    },
+    {
+      "id": "CRV",
+      "name": "Cairn Valve",
+      "price": 12,
+      "shares_m": 150,
+      "debt_m": 1200,
+      "cash_m": 90,
+      "ebitda_m": 400,
+      "capex_m": 150,
+      "cash_tax_m": 28,
+      "interest_m": 76,
+      "wc_increase_m": 15,
+      "stress_ebitda_drop_pct": 30,
+      "stress_capex_m": 145,
+      "stress_interest_m": 110,
+      "stress_tax_m": 18,
+      "stress_wc_increase_m": 10
+    }
+  ]
+}

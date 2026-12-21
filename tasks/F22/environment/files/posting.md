@@ -1,0 +1,2 @@
+# Firglass Instruments | Junior data operations placement | 2026-12-09
+We seek evidence of data validation, automation and communicating procedures. SQL experience is preferred; production dashboards are a plus. Familiarity with Python and spreadsheet reconciliation is welcome. Applicants may include student or volunteer projects. Please describe your individual contribution and measured outcomes.

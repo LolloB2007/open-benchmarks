@@ -1,0 +1,22 @@
+[
+  {
+    "kind": "extra",
+    "points": 12,
+    "question": "Does the interpretation distinguish the effect at mean prior knowledge from effects at other prior values?"
+  },
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Does it explain the positive interaction as a change in the conditional contrast?"
+  },
+  {
+    "kind": "extra",
+    "points": 12,
+    "question": "Does it avoid treating non-significance as proof of no effect or equivalence?"
+  },
+  {
+    "kind": "extra",
+    "points": 11,
+    "question": "Does it recognize that the interval includes a practically important improvement?"
+  }
+]

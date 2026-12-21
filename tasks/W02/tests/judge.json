@@ -1,0 +1,27 @@
+[
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Is the revision clear and concise for a general reader, with precise references and no ambiguous statements?"
+  },
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Does it preserve the argument that redistribution should precede expansion?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does it preserve the qualification on the waiting list?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Is the prose natural rather than formulaic?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Is the suggested experiment clear?"
+  }
+]

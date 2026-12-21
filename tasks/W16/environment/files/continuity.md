@@ -1,0 +1,2 @@
+# Notes for chapter, 2026-11-20
+Previous chapter: market closes at 18:00, Siven and Ilya spread the gate plans across the table before leaving for the tunnel. It is Siven’s first visit in person. Ilya has already asked him twice to bring the wrench. The gate is held by a removable locking pin. Chapter after this one: the council must organize another watch because the next rain is approaching. The damaged lantern has a crack in its outer housing but its wick and oil reservoir are intact. The rain has stopped, leaving pale clouds. Each chapter opens or closes with a bell.

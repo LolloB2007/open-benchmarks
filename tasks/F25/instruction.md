@@ -1,0 +1,1 @@
+Can you compare these three companies for the portfolio described in portfolio.md? Save comparison.json with companies (keyed by ID or list with id) and for each the metrics equity_m, ev_m, ev_ebitda, net_leverage, fcf_m, fcf_yield_pct, stress_fcf_m, stress_yield_pct and a downside note, plus decision with your reasoning.

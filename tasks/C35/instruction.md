@@ -1,0 +1,1 @@
+Mi fai uno script riepilogo.py? Deve leggere un CSV come l’esempio con python3 riepilogo.py file.csv e stampare solo JSON con totale_eur e per_categoria (oggetto categoria: totale). Per ora somma tutte le righe, anche i rimborsi, e restituisci importi in euro arrotondati a due decimali.

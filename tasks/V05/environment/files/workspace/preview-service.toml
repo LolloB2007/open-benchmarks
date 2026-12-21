@@ -1,0 +1,9 @@
+[server]
+name = "folio-preview"
+host = "127.0.0.1"
+transport = "tcp"
+port = 7634
+
+[deployment]
+port_min = 7632
+port_max = 7640

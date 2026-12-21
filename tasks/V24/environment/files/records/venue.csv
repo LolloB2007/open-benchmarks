@@ -1,0 +1,11 @@
+id,description,price,status
+V1,room and chairs,480,committed
+V2,cleaning,65,committed
+V3,late checkout,90,optional
+V4,access fee,35,committed
+V5,room signage,28,committed
+V6,booking credit,-50,committed
+V7,parking bay,24,committed
+V8,second room,210,cancelled
+V9,water station,0,committed
+V10,early entry,40,committed

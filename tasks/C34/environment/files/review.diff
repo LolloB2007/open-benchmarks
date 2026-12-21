@@ -1,0 +1,45 @@
+--- a/rentals/fees.py
++++ b/rentals/fees.py
+@@ -1,6 +1,6 @@
+ from decimal import Decimal, ROUND_HALF_UP
+ 
+-CENT = Decimal('0.01')
++CENT = Decimal(1).scaleb(-2)
+ 
+ def money(value):
+     return Decimal(str(value)).quantize(CENT, rounding=ROUND_HALF_UP)
+@@ -10,4 +10,4 @@
+         raise ValueError('days must be positive')
+     rental = money(rate) * days
+     discount = Decimal(str(discount_pct)) / 100
+-    return money(rental * (1 - discount) + money(deposit))
++    return money((rental + money(deposit)) * (1 - discount))
+--- a/rentals/slots.py
++++ b/rentals/slots.py
+@@ -2,13 +2,13 @@
+ 
+ def available(start, end, bookings):
+     start, end = datetime.fromisoformat(start), datetime.fromisoformat(end)
+-    if end <= start:
++    if not end > start:
+         raise ValueError('end must follow start')
+     for booking in bookings:
+         if booking['state'] != 'confirmed':
+             continue
+         left = datetime.fromisoformat(booking['start'])
+         right = datetime.fromisoformat(booking['end'])
+-        if start < right and left < end:
++        if start <= right and left <= end:
+             return False
+     return True
+--- a/rentals/reports.py
++++ b/rentals/reports.py
+@@ -6,7 +6,7 @@
+     writer = csv.writer(stream, lineterminator='\n')
+     writer.writerow(['id', 'name', 'start', 'end'])
+     for record in sorted(bookings, key=lambda r: r['id']):
+-        if record['state'] != 'confirmed':
++        if record['state'] == 'cancelled':
+             continue
+         writer.writerow([record['id'], record['name'], record['start'], record['end']])
+     return stream.getvalue()

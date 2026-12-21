@@ -1,0 +1,1 @@
+Be blunt about what is not working in this chapter, but give me specific fixes rather than a rewrite. Save critique.md with five main issues, a short quote for each and actionable feedback, 160–400 words.

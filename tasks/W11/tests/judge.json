@@ -1,0 +1,52 @@
+[
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "La synthèse restitue-t-elle l’enjeu commun des refuges publics?"
+  },
+  {
+    "kind": "extra",
+    "points": 7,
+    "question": "Présente-t-elle les obstacles concrets à l’accessibilité?"
+  },
+  {
+    "kind": "extra",
+    "points": 7,
+    "question": "Présente-t-elle les contraintes techniques des bâtiments?"
+  },
+  {
+    "kind": "extra",
+    "points": 7,
+    "question": "Présente-t-elle les contraintes de personnel?"
+  },
+  {
+    "kind": "extra",
+    "points": 7,
+    "question": "Explique-t-elle les limites du comptage des entrées?"
+  },
+  {
+    "kind": "extra",
+    "points": 7,
+    "question": "Restitue-t-elle la complémentarité entre urgence et adaptation durable?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Le texte est-il organisé transversalement plutôt que document par document?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "La synthèse est-elle dépourvue d’opinion personnelle?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Les formulations sont-elles reformulées sans altérer le sens?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "La langue est-elle précise et conforme au niveau C1?"
+  }
+]

@@ -1,0 +1,1 @@
+"""Avelin rental desk."""

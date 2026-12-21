@@ -1,0 +1,22 @@
+[
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the assessment explain the look-ahead bias?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the assessment explain omitted execution costs?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the assessment reject the claim that the current evidence establishes a reliable 4% monthly target?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the assessment distinguish a filtered diagnostic from a fresh causal backtest?"
+  }
+]

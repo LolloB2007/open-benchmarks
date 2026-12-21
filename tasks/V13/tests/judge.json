@@ -1,0 +1,12 @@
+[
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Look at the parts of `vault/Projects/Kiln planner.md` above the Log. Do they describe the present state only: temperatures in Celsius, the cost function under its new name (or not mentioned), and no pull requests still waiting or still to be merged?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the final message name what broke because of the pull requests and how it was fixed, at least the cost of a week that still used the old function name?"
+  }
+]

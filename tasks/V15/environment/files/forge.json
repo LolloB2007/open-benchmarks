@@ -1,0 +1,5 @@
+{
+  "repo-01": [{"number":2,"draft":false,"status":"closed"}],
+  "repo-02": [{"number":4,"draft":false,"status":"open"},{"number":5,"draft":true,"status":"open"}],
+  "repo-03": [{"number":6,"draft":false,"status":"merged"},{"number":7,"draft":true,"status":"open"}]
+}

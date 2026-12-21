@@ -1,0 +1,1 @@
+Review the release requirements and component records. Save answer.json with gaps and retain. Each gap takes one id (retry, local-time, empty, dashboard, permissions or notifications), a reason explaining the change and a source (relative file path). In retain give the approved component labels from the requirements. Include only work needed for the first release.

@@ -1,0 +1,5 @@
+Repair pilot research note. Observation window: three consecutive weeks in September 2035. All sites used the same intake definition.
+Completions: 42, 57 and 63. Return visits counted once. This measures completions rather than repeat demand.
+Site 01 allocation 180 credits; 5 open tickets. Site 02 allocation 240 credits; 7 open tickets. Site 03 allocation 300 credits; 8 open tickets.
+Include completions.png and materials.png.
+Training time excluded. Missing times not imputed. The observations cannot establish a causal effect. Reconcile open tickets against next month's ledger before extending the pilot.

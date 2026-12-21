@@ -1,0 +1,1 @@
+J’ai deux textes pour m’entraîner au français C1. Rédige une synthèse objective de 200 à 240 mots, organisée autour des idées communes et complémentaires, sans commentaire personnel. Enregistre uniquement la synthèse dans synthese.md.

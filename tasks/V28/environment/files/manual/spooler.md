@@ -1,0 +1,2 @@
+# Spooler guide | 2026-11-18
+Sequential: one 10-page packet at a time; setup overhead 6 seconds per packet, print 2 seconds per page. Batch: 60 pages per packet; setup overhead 6 seconds per packet, print 2 seconds per page. Both support 240 pages. The tray limit is 60 pages; never exceed it. There is no quality difference. Batch does not parallelise physical printing. The legacy 100-page profile is for the external high-capacity tray, which is not installed here.

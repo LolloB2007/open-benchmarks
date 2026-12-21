@@ -1,0 +1,1 @@
+Reply to Orla about the fictional January pop-up using the team notes. Save the email body in reply.md, around 70–145 words. Make the decision clear, keep the relationship warm and do not invent commitments.

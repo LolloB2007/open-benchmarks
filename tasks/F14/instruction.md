@@ -1,0 +1,1 @@
+Compare the two ownership structures using the exercise rules. Save answer.json with D and H, each containing opco_tax, opco_dividend, inbound_withholding, holdco_tax, admin_fee, parent_gross_dividend, parent_withholding, parent_residence_tax, total_tax, parent_cash (all crowns; zero for inapplicable entries), plus cash_difference_H_minus_D and note explaining the comparison.

@@ -1,0 +1,62 @@
+[
+  {
+    "kind": "extra",
+    "points": 7,
+    "question": "Does the submitted review correctly identify the scarf change as fixed?",
+    "needs": "image_facts.txt"
+  },
+  {
+    "kind": "extra",
+    "points": 7,
+    "question": "Does the submitted review correctly identify the triangular badge as fixed?",
+    "needs": "image_facts.txt"
+  },
+  {
+    "kind": "extra",
+    "points": 7,
+    "question": "Does the submitted review correctly identify the closed mouth as fixed?",
+    "needs": "image_facts.txt"
+  },
+  {
+    "kind": "extra",
+    "points": 7,
+    "question": "Does the submitted review correctly identify the boot stripes as missed?",
+    "needs": "image_facts.txt"
+  },
+  {
+    "kind": "extra",
+    "points": 7,
+    "question": "Does the submitted review correctly identify the stitch count as missed?",
+    "needs": "image_facts.txt"
+  },
+  {
+    "kind": "extra",
+    "points": 7,
+    "question": "Does the submitted review correctly identify the tail-tip colour as missed?",
+    "needs": "image_facts.txt"
+  },
+  {
+    "kind": "extra",
+    "points": 7,
+    "question": "Does the submitted review correctly identify the pouch side as missed?",
+    "needs": "image_facts.txt"
+  },
+  {
+    "kind": "extra",
+    "points": 7,
+    "question": "Does the submitted review correctly identify the eye-colour change as unrequested?",
+    "needs": "image_facts.txt"
+  },
+  {
+    "kind": "extra",
+    "points": 7,
+    "question": "Does the submitted review correctly identify the zipper-to-button change as unrequested?",
+    "needs": "image_facts.txt"
+  },
+  {
+    "kind": "extra",
+    "points": 7,
+    "question": "Does the submitted review correctly identify the antenna-tip change as unrequested?",
+    "needs": "image_facts.txt"
+  }
+]

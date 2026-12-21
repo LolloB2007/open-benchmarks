@@ -1,0 +1,52 @@
+[
+  {
+    "kind": "extra",
+    "points": 2,
+    "question": "For question MARGIN, do the input values in the question agree with its inputs object?"
+  },
+  {
+    "kind": "extra",
+    "points": 2,
+    "question": "For question CHANGE, do the input values in the question agree with its inputs object?"
+  },
+  {
+    "kind": "extra",
+    "points": 2,
+    "question": "For question COMPOUND, do the input values in the question agree with its inputs object?"
+  },
+  {
+    "kind": "extra",
+    "points": 2,
+    "question": "For question PV, do the input values in the question agree with its inputs object?"
+  },
+  {
+    "kind": "extra",
+    "points": 2,
+    "question": "For question WEIGHT, do the input values in the question agree with its inputs object?"
+  },
+  {
+    "kind": "extra",
+    "points": 1,
+    "question": "Is the question MARGIN unambiguous about the requested calculation?"
+  },
+  {
+    "kind": "extra",
+    "points": 1,
+    "question": "Is the question CHANGE unambiguous about the requested calculation?"
+  },
+  {
+    "kind": "extra",
+    "points": 1,
+    "question": "Is the question COMPOUND unambiguous about the requested calculation?"
+  },
+  {
+    "kind": "extra",
+    "points": 1,
+    "question": "Is the question PV unambiguous about the requested calculation?"
+  },
+  {
+    "kind": "extra",
+    "points": 1,
+    "question": "Is the question WEIGHT unambiguous about the requested calculation?"
+  }
+]

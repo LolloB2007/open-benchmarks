@@ -1,0 +1,32 @@
+[
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Does the fee finding correctly explain the deposit-discount regression using a demonstrable example?"
+  },
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Does the availability finding correctly explain the adjacent-booking regression using a demonstrable example?"
+  },
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Does the export finding correctly explain the waitlist disclosure regression using a demonstrable example?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the review avoid falsely treating the equivalent Decimal cents expression as a regression?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the review avoid falsely treating the equivalent negated comparison as a regression?"
+  },
+  {
+    "kind": "extra",
+    "points": 4,
+    "question": "Are any additional findings demonstrable from the actual changes rather than invented or speculative?"
+  }
+]

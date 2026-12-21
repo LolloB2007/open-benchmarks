@@ -1,0 +1,12 @@
+{
+  "constraints/budget.md": "0e39207aec8af2f321f724095bd5906c0ee5bb06df9e4205f96992ba1bc4a23e",
+  "constraints/schedule.md": "49733201d932a4f3a7084e3e3e46d26231c71600a9bb98e71f30d1d41b28daca",
+  "constraints/transport.md": "f79c79e714c3ab158e9a4bff7d5796cfe0047b84e399e047a475cfece103bc4d",
+  "constraints/training.md": "1fc671da18128095794acb11c9cc3cc05f1616186fa5e669eefd36657ce5bede",
+  "constraints/availability.md": "588b615ef8731bb8745cc3200ff6db528e3c0637e46d2a2e45edeea8a49a3c46",
+  "constraints/evidence.md": "80be29500a34e5e74b45342e4e494026ffb166a0dbcd234e4dde4029b474da1f",
+  "offers/A.md": "043ff8801783504da6620fd56698cb70e5a5317c5756a8bf9e830f5cc54523f4",
+  "offers/B.md": "ea30794991473dff6b7ee5ad46fe5e6cd27903c3a1a07ebda740962c78dbc754",
+  "archive/old-budget.md": "3d326bb7f0aef9a1f573fed2bf5dae4d2cae38a5a9e70fb2a7ea44e9b64c4b6c",
+  "archive/old-start.md": "7ea291f95a99010180834a36f06470f3c16f6812e7f45fc3084d8bab575d030b"
+}

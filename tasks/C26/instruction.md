@@ -1,0 +1,1 @@
+The file tools are only supposed to write inside the allowed folder. I just found out that with a symlink they happily overwrite a file outside of it. Please close that hole for all the writing tools. What's allowed today has to keep working.

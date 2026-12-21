@@ -1,0 +1,1 @@
+The offline backtest skips days around holidays and misreads some close prices. Follow README.md, repair backtest.py and run it to produce summary.json. In report.md identify the defects and give before-and-after ready-day and trade counts plus gross and net averages. The supplied data files are read-only.

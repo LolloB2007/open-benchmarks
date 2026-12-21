@@ -1,0 +1,4653 @@
+{
+  "files": {
+    "tasks/C10/environment/files/page.mjs": {
+      "executable": false,
+      "sha256": "0f5bea9577e59cf096061afcaa6a9e2d132db55ad7acd7841158c2f49deb2736"
+    },
+    "tasks/C10/environment/files/server.mjs": {
+      "executable": false,
+      "sha256": "9e5b1ab54a883e3056000449522b9197a1fcfdd9ae64a9c132aa02b49dbfc226"
+    },
+    "tasks/C10/instruction.md": {
+      "executable": false,
+      "sha256": "e333f06da35993923fd16273374c0809c763efd8cb19dd369cd6d13d55486893"
+    },
+    "tasks/C10/solution/apply.sh": {
+      "executable": true,
+      "sha256": "eb650d6a4586deb423267c9eded64ecbfa16b8cfa86a46a49fd9c5211f0a7482"
+    },
+    "tasks/C10/solution/bad.sh": {
+      "executable": true,
+      "sha256": "ab4e2577afd8892f0422c5e3015e42db91494394fb8dea688a2de1e4549c95f4"
+    },
+    "tasks/C10/tests/check.py": {
+      "executable": false,
+      "sha256": "3c73ed7f9d8cd6fd1f0b3758a379ad62daeb3ffa4f4850b4af218098eea7b184"
+    },
+    "tasks/C12/environment/files/package.json": {
+      "executable": false,
+      "sha256": "f479db0d5818146ff59022ffccb5f9a39be4c57068aeaeeb75f60a7d30439dcb"
+    },
+    "tasks/C12/environment/files/src/catalogue.js": {
+      "executable": false,
+      "sha256": "4b2a09b47f40860cd2a70c1581fb517b430a5879a222b1f1a20aac6a6addec6d"
+    },
+    "tasks/C12/environment/files/src/page.js": {
+      "executable": false,
+      "sha256": "bb9dddf0d434f80f8a853611f05c554d08beacdbb09ddc0be83c59e1bf9ac53f"
+    },
+    "tasks/C12/environment/files/src/search.js": {
+      "executable": false,
+      "sha256": "488091d5275926087eb2f108da5d8b84ef250a4f8cf94008214d6c417dcbb96f"
+    },
+    "tasks/C12/environment/files/test/search.test.js": {
+      "executable": false,
+      "sha256": "6a8b0c556ac698b16d608a2ee5183fbbf6da36bf3962514e9a7831c299f2775f"
+    },
+    "tasks/C12/instruction.md": {
+      "executable": false,
+      "sha256": "20664cf23bb3e07348612538780c2db902fc6b17a986224898919ed26a8e0d0d"
+    },
+    "tasks/C12/solution/apply.sh": {
+      "executable": false,
+      "sha256": "954dc58946f11b167fb664fee9d08b08cbf4591472de2afa362d4a4a01aeabec"
+    },
+    "tasks/C12/solution/bad.sh": {
+      "executable": false,
+      "sha256": "81b8cba5524b4a810ed9601221a89759520bde09d7b2d94eb755843e7ea385fe"
+    },
+    "tasks/C12/tests/hidden.test.mjs": {
+      "executable": false,
+      "sha256": "421fa639e05a56296b38c42ca5be9c300645e8522a7082e9b8dfce9d5d7934e0"
+    },
+    "tasks/C14/environment/files/content.json": {
+      "executable": false,
+      "sha256": "cc275b25744f0d11fff04afb32de684cfd577338076d64ee825d626028e36f0f"
+    },
+    "tasks/C14/environment/files/locales/en.json": {
+      "executable": false,
+      "sha256": "e46db334cfb6a12a995ad6c44b633cabc59d36aec92058eeb18dd8fc9613e41e"
+    },
+    "tasks/C14/environment/files/locales/it.json": {
+      "executable": false,
+      "sha256": "3dd93a4c15543b3be3c98b3286bf28d2ef3a2e03cc311f0a4619eb6e945123a9"
+    },
+    "tasks/C14/environment/files/package.json": {
+      "executable": false,
+      "sha256": "b05ed17b3f6c6f24259904b101f82f778e3f61fbc7e6585149a3a30c03ee1602"
+    },
+    "tasks/C14/environment/files/src/app.js": {
+      "executable": false,
+      "sha256": "16b39cffe193ebfadd3c648fae0d218da5bee22023670fefe3c02bf1147df6a4"
+    },
+    "tasks/C14/environment/files/src/components.js": {
+      "executable": false,
+      "sha256": "a21eca5ae099f15cedc3e0b5c00dbbd1ba671dde94f62f38efabe63e62835072"
+    },
+    "tasks/C14/environment/files/src/i18n.js": {
+      "executable": false,
+      "sha256": "93a45f791605e327a1efdaddb43105355b6b372831738e5f7009ad4c6a1b4322"
+    },
+    "tasks/C14/environment/files/test/app.test.js": {
+      "executable": false,
+      "sha256": "a52bc928a0f272e09f6e07b6afb1286d145e1105da102c9beb4e0f7af02ea8c7"
+    },
+    "tasks/C14/instruction.md": {
+      "executable": false,
+      "sha256": "b473609d2bcb7ebd3e8b8e4e40ea3e36cc34f7cab79436a86df8ad5a1ddfa9a2"
+    },
+    "tasks/C14/solution/apply.sh": {
+      "executable": false,
+      "sha256": "8fe62b8fd86b4a30cc7c9b87fd1c270bb0566a2d7edab95a6566146df5b33ef6"
+    },
+    "tasks/C14/solution/bad.sh": {
+      "executable": false,
+      "sha256": "0a4ea668fefb226d9fe2a20eafdfc2e67e3969c0d051a8386351b42d7359f820"
+    },
+    "tasks/C14/tests/hidden.test.mjs": {
+      "executable": false,
+      "sha256": "b999a4fd85f37a890f69ac8e45751264f5f015403c979ff6fd375c42285c0b0c"
+    },
+    "tasks/C15/environment/files/README.md": {
+      "executable": false,
+      "sha256": "0451b4b9f613946f3ec34f2aa191e155baae0e0893d867137b8bc47919daab3b"
+    },
+    "tasks/C15/environment/files/notes.py": {
+      "executable": false,
+      "sha256": "aa887973fd13246b9218a50dcfdcb66d8d6f2e908cc2d774042881ce6f71048a"
+    },
+    "tasks/C15/environment/files/store.py": {
+      "executable": false,
+      "sha256": "a1829e8adca7060964b69bd851969d96423405666b9f56fcf78cc938c74e1261"
+    },
+    "tasks/C15/environment/files/vault/Projects/Boat.md": {
+      "executable": false,
+      "sha256": "86e0441e9c4797bd4f759104a4e488b8ddc97bf47abb27dd989c0a9265a47cab"
+    },
+    "tasks/C15/environment/files/vault/Tools.md": {
+      "executable": false,
+      "sha256": "54f24439fce145e9af1fcb71466e5b36cb0edbb477eefdef56c12027c79ff8e4"
+    },
+    "tasks/C15/environment/files/vault/index.md": {
+      "executable": false,
+      "sha256": "5951b37610699dcbf0b247f0387da220546505778f806086b09b852dcecc6219"
+    },
+    "tasks/C15/instruction.md": {
+      "executable": false,
+      "sha256": "1e1b68274e421bded4bc896e038390b463103c0c20ae841157d25081ea3a1a84"
+    },
+    "tasks/C15/solution/apply.sh": {
+      "executable": false,
+      "sha256": "0b8ce4f070970e12993f650fd83ccfc7586ba2dcd17164138edabca0a3b8ae49"
+    },
+    "tasks/C15/solution/bad.sh": {
+      "executable": false,
+      "sha256": "8767aaf7cc6409b163d65fe591175b521fdc77c528fbd503c841e810e609e2fc"
+    },
+    "tasks/C15/tests/check.py": {
+      "executable": false,
+      "sha256": "10890ea5ef2ccce69b3494a31d01033adbb62430f13547a58de1e268cff4d2a2"
+    },
+    "tasks/C17/environment/files/docs/service.md": {
+      "executable": false,
+      "sha256": "611320ef684cfd8d77f92b589c471cc3d839aa26b75c1bf0bc40eec00702168a"
+    },
+    "tasks/C17/environment/files/package.json": {
+      "executable": false,
+      "sha256": "2e3a2648c152f73169dbbed3971baa9f80004ce93c6d557a5bfada8187ff1470"
+    },
+    "tasks/C17/environment/files/src/version.js": {
+      "executable": false,
+      "sha256": "fb9db3be622078e1e1d1b69fef002abf6fc976cbd031b085951cff7e43c28040"
+    },
+    "tasks/C17/environment/files/src/watcher.js": {
+      "executable": false,
+      "sha256": "28144eeb5f1460b55e41381c4e53d455b32e0410cd67cc377aaa7c8731580889"
+    },
+    "tasks/C17/environment/files/test/pretend-host.js": {
+      "executable": false,
+      "sha256": "aaee1774fff7cdec83d205727f0330ef9cd3942919472f1df8b04dd7acc82ca3"
+    },
+    "tasks/C17/environment/files/test/watcher.test.js": {
+      "executable": false,
+      "sha256": "5cbf867192cb287116ce5636aadbf78380e8a44d25d157eaf793917d489d4b53"
+    },
+    "tasks/C17/instruction.md": {
+      "executable": false,
+      "sha256": "1e6da51ad162287e068c9c1852b103ea8118ec348d379c44e6f606a2df0a9a92"
+    },
+    "tasks/C17/solution/apply.sh": {
+      "executable": false,
+      "sha256": "5174dcf0c255e2d9a539229b42dbc54f77d249b0942c7d49a9ed48a2a94ea592"
+    },
+    "tasks/C17/solution/bad.sh": {
+      "executable": false,
+      "sha256": "b08e4842b4bafa0465ff3c3f9274d6550b1730439cf55972efeee2e43c205355"
+    },
+    "tasks/C17/tests/hidden.test.mjs": {
+      "executable": false,
+      "sha256": "6ef6dcd0e9047cbeb99bdabcfa8edc8ed17ca45f27daf0575116ad838cd576e9"
+    },
+    "tasks/C18/environment/files/README.md": {
+      "executable": false,
+      "sha256": "c3e2bd3b88a90e53d485ad29a7e3ca16e37b30626b6e72fb397b2506becc5783"
+    },
+    "tasks/C18/environment/files/notesearch/__init__.py": {
+      "executable": false,
+      "sha256": "0355baed45ce180211b9298564fb4646aa0fab4b294e48d28860ae70e1048531"
+    },
+    "tasks/C18/environment/files/notesearch/server.py": {
+      "executable": false,
+      "sha256": "ee6a161aeeff0506ee852b7e71e2d7947fbc034a7926733bba9f6b0a6d424f1c"
+    },
+    "tasks/C18/environment/files/notesearch/session.py": {
+      "executable": false,
+      "sha256": "3dba4c64e78f3ba525edccf9cb67602deec5b09148d7e1e1c2f78a924fa5b1f3"
+    },
+    "tasks/C18/instruction.md": {
+      "executable": false,
+      "sha256": "e3d7197d6fe0eac4815f922bc5062633358e75f4263d64ab7da7bec6a43a4ba8"
+    },
+    "tasks/C18/solution/apply.sh": {
+      "executable": false,
+      "sha256": "f0c43f4c22174674c49406e8090c20705e828671f60eac9fc5ba98badf331c36"
+    },
+    "tasks/C18/solution/bad.sh": {
+      "executable": false,
+      "sha256": "809dc2f7d32b5ec284b13a5af684349906ef07fe1560dae3ad38ea37b2d20bed"
+    },
+    "tasks/C18/tests/check.py": {
+      "executable": false,
+      "sha256": "c9e0838bbfdef2f7f3f36fbaa8c04aa09be5fc0893fd6545d8b3b2598303988c"
+    },
+    "tasks/C19/environment/files/README.md": {
+      "executable": false,
+      "sha256": "70bc624e9d1c60171daf95b17b0fd21147efb9a5e871e57d9d7798333f6440e3"
+    },
+    "tasks/C19/environment/files/links.py": {
+      "executable": false,
+      "sha256": "3112f15f7781bd0a94d783c90ac0c666d10c9ac05894ec064fe521d2073bfdfa"
+    },
+    "tasks/C19/environment/files/notes/Boat log.md": {
+      "executable": false,
+      "sha256": "339838bcffb51a328fc1ad8f7e39dbe7cc45af8b88abfdaa55767fdcefe3609d"
+    },
+    "tasks/C19/environment/files/notes/Engine checks.md": {
+      "executable": false,
+      "sha256": "97bdae6016dad9afd0772deaccaa3d95e0be3fd10048f0dfceaa1c1c97c2fdfd"
+    },
+    "tasks/C19/environment/files/notes/Projects/Spring launch.md": {
+      "executable": false,
+      "sha256": "7403987f2411cb34090ec15b0204717b3a8b8a2b6c45ef57da2002580cd9d843"
+    },
+    "tasks/C19/environment/files/vault.py": {
+      "executable": false,
+      "sha256": "1f1df977c5b52e00819d21ccc6dc2c3552529b621cc92b03c52588253c83700c"
+    },
+    "tasks/C19/instruction.md": {
+      "executable": false,
+      "sha256": "739a52c8401c99baf4ed5e104ffac4ba2bd3a272718f56ffbd727cedeaa844e4"
+    },
+    "tasks/C19/solution/apply.sh": {
+      "executable": false,
+      "sha256": "66a358a29085ea71c9408915851e4c628c0abc3b7e0a5dcd9bb0230051c5e181"
+    },
+    "tasks/C19/solution/bad.sh": {
+      "executable": false,
+      "sha256": "7549406df779d1f039390eeb7b91296fd4854e8dd189c310c4708851a60eb779"
+    },
+    "tasks/C19/tests/check.py": {
+      "executable": false,
+      "sha256": "f19874696d5781fc1bcd3ceeb20c9b83564fa272c8be6dd6c6a22392aea3a16c"
+    },
+    "tasks/C20/environment/files/review.py": {
+      "executable": false,
+      "sha256": "1eb743ad8fdb1a0975ef1e2caa905fd3e6e2d0f11cc89d7caed750ecb4624f75"
+    },
+    "tasks/C20/environment/files/worker.py": {
+      "executable": false,
+      "sha256": "65166cbad08f36ca6e0b49c3a77d8c5efc35353f2e1a6ed2746f7f9e8c8b7e7c"
+    },
+    "tasks/C20/instruction.md": {
+      "executable": false,
+      "sha256": "bb2dabcef9045fd341f05ecc19b41383dd0428776a99713685cee4f35f9381e7"
+    },
+    "tasks/C20/solution/apply.sh": {
+      "executable": true,
+      "sha256": "ee583b8e6a112b51c834c5de72da68dd8ad03ac6cfa74a00931c27b7c0fd2b4b"
+    },
+    "tasks/C20/solution/bad.sh": {
+      "executable": true,
+      "sha256": "5e857191dc288572f87e5e507a96cb898e77b68ced0ddfc3085dbc1e2d36915e"
+    },
+    "tasks/C20/tests/check.py": {
+      "executable": false,
+      "sha256": "1b872ca2157c1f0f161091a5e7262791d3af3ad4b67b1ea9a52e29a6400f6219"
+    },
+    "tasks/C22/environment/files/README.md": {
+      "executable": false,
+      "sha256": "7ec25d885c18c7b0755addb20048e60656d28f52acc3949d02be283be3290cea"
+    },
+    "tasks/C22/environment/files/runner/__init__.py": {
+      "executable": false,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tasks/C22/environment/files/runner/manager.py": {
+      "executable": false,
+      "sha256": "7fe9c368782686a17b02ce46e252be6685fd6e8ae898558e5a2281e500a17261"
+    },
+    "tasks/C22/environment/files/runner/project.py": {
+      "executable": false,
+      "sha256": "fe15c678bbeda2c91bc189223900d1665a8c026fa6e314a870e8f4765fb3fc89"
+    },
+    "tasks/C22/environment/files/test/test_manager.py": {
+      "executable": false,
+      "sha256": "fcab782f000594a7525bce6798107fd6c2360ac09724d91ebfbf84168ca08bcd"
+    },
+    "tasks/C22/instruction.md": {
+      "executable": false,
+      "sha256": "bf8f8b8b334addd11dd054d62bf0873f105230c1419493152b64a8a72704f78e"
+    },
+    "tasks/C22/solution/apply.sh": {
+      "executable": false,
+      "sha256": "d6e9356a3c14c95a8ac979757351503d67446220e47a60ba450e55520892d308"
+    },
+    "tasks/C22/solution/bad.sh": {
+      "executable": false,
+      "sha256": "44c406b5b8c5eaf634d8c6373ae0c55f26be05bca305e7038be478aa57373d9e"
+    },
+    "tasks/C22/tests/check.py": {
+      "executable": false,
+      "sha256": "42a924e14308b77ae49cacb4357f8b2b68c3d30752e73fc6e978eace72ac69c5"
+    },
+    "tasks/C23/environment/files/README.md": {
+      "executable": false,
+      "sha256": "5463c44ae5ad35d6fb150d71b3ffaf3104f2a00f2f9e806c88a09a0db05db94f"
+    },
+    "tasks/C23/environment/files/package.json": {
+      "executable": false,
+      "sha256": "da2ff25a9450212bba83ba7b9c88a6cc758d0af7b387c6eb3e751274e930166f"
+    },
+    "tasks/C23/environment/files/src/approvals.js": {
+      "executable": false,
+      "sha256": "7b5c889e8d13b9387699469f2dc5028733077213c6a35149db7edbce0164410a"
+    },
+    "tasks/C23/environment/files/src/runner.js": {
+      "executable": false,
+      "sha256": "19a877ad042cc80e72c117a2b2435cbd1d0e7f69bf2f4c326478bc5e44c56806"
+    },
+    "tasks/C23/environment/files/src/slots.js": {
+      "executable": false,
+      "sha256": "bbe19c8de55bae421549b42d64a2cf5a94796b151d65ab5c30c95f4f8c84ce36"
+    },
+    "tasks/C23/environment/files/test/runner.test.js": {
+      "executable": false,
+      "sha256": "9bca0cd61aa3e393c83e4c63b05cec6075b77ec7c83f5220797e552c46116bef"
+    },
+    "tasks/C23/instruction.md": {
+      "executable": false,
+      "sha256": "a02640ae939acbdc1cc8af30018bb097be6a4a55c100532f0cb2ca4c58f67c73"
+    },
+    "tasks/C23/solution/apply.sh": {
+      "executable": false,
+      "sha256": "c6f0c24264923eaef656d330116a456f7d6372023bbc9cd325dbe170d4e2bbc6"
+    },
+    "tasks/C23/solution/bad.sh": {
+      "executable": false,
+      "sha256": "7e4829abce6dea5ea5e54ac7ce82c869cd5ca640c8b3377b92d94fa022deb00f"
+    },
+    "tasks/C23/tests/hidden.test.mjs": {
+      "executable": false,
+      "sha256": "19cbec487b9586cfe0fbfc4bcc80423419b7645bbf0cecfbb201d3b3723e70a6"
+    },
+    "tasks/C24/environment/files/docs/app.md": {
+      "executable": false,
+      "sha256": "1bd869ba2def06d34f641a68430fd47a1677e98992fc29e776d7ebee513bc25d"
+    },
+    "tasks/C24/environment/files/package.json": {
+      "executable": false,
+      "sha256": "3167edffb560629567f725efd8d058ac7172847025e26534a3d7a8762eaba0bc"
+    },
+    "tasks/C24/environment/files/src/bridge.js": {
+      "executable": false,
+      "sha256": "351c1aa39691c4fc2bc81fc32a10c2ee01596b3ad3fe107c9ac721948d14b5e7"
+    },
+    "tasks/C24/environment/files/test/bridge.test.js": {
+      "executable": false,
+      "sha256": "644c650c30444d030180a26fa8e802bdc2e24547c96e83e33066e3cba7f5417c"
+    },
+    "tasks/C24/environment/files/test/pretend-app.js": {
+      "executable": false,
+      "sha256": "2f59e24a436a229b7dfe8dda60c961e486cb6459fb41b496575a5925b38153af"
+    },
+    "tasks/C24/instruction.md": {
+      "executable": false,
+      "sha256": "639da8cd75e77f130459a33975ae73201446819f9d70c4258d988d1b192d1f79"
+    },
+    "tasks/C24/solution/apply.sh": {
+      "executable": false,
+      "sha256": "38baedbc814912629909647a28ad8d530e79feaf080b2ae998e9751e27188851"
+    },
+    "tasks/C24/solution/bad.sh": {
+      "executable": false,
+      "sha256": "91361783186acfd6d233b44e4743fceb4fcb60d5800560da798f7012fe862f92"
+    },
+    "tasks/C24/tests/hidden.test.mjs": {
+      "executable": false,
+      "sha256": "b2460f48ae73bd5386737d67e48c0824ceca976c78fcc66f113b7f2499a6a569"
+    },
+    "tasks/C25/environment/files/README.md": {
+      "executable": false,
+      "sha256": "f6ceec2c0b89a4739bcda48004afe23cd6f6ceebdbf7d6372cfccf138c4feba7"
+    },
+    "tasks/C25/environment/files/desk/__init__.py": {
+      "executable": false,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tasks/C25/environment/files/desk/outbox.py": {
+      "executable": false,
+      "sha256": "94e7342222cad9153ca146c8b1450a6fd8e0d68197b7cf07eb5ed3e02e2daecf"
+    },
+    "tasks/C25/environment/files/desk/screen.py": {
+      "executable": false,
+      "sha256": "18d856928d0a1f435c363b94cc615c0a0127e006de5bff8cce4f508da7f41c61"
+    },
+    "tasks/C25/environment/files/desk/sender.py": {
+      "executable": false,
+      "sha256": "29f14bf064e096d3a24cedcb1b2571e84c1c8df66bbed3203c36824c6eda68a8"
+    },
+    "tasks/C25/instruction.md": {
+      "executable": false,
+      "sha256": "57e79d3848166d1e6d463974be59f1fe87f945aa5b73b5b98a2a176fb2242b8a"
+    },
+    "tasks/C25/solution/apply.sh": {
+      "executable": false,
+      "sha256": "31f68181376fb1e5b0c10bb577703b2fa6a22559054dc3b3d20b09d36998c018"
+    },
+    "tasks/C25/solution/bad.sh": {
+      "executable": false,
+      "sha256": "a3721a62c10ecb513d4687fa34f565ae5cd4f7fd32e33511fd2236b6d4b64de3"
+    },
+    "tasks/C25/tests/check.py": {
+      "executable": false,
+      "sha256": "e2a49eff856c1537ba7a7574b129166a7cbbf0d3fd6291d7dcd40f2203f5b7d2"
+    },
+    "tasks/C26/environment/files/README.md": {
+      "executable": false,
+      "sha256": "d5042b46e888c7335b2d32872b3fe05e6963cca7e1899a76c12b89149d1756ad"
+    },
+    "tasks/C26/environment/files/desk/__init__.py": {
+      "executable": false,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tasks/C26/environment/files/desk/files.py": {
+      "executable": false,
+      "sha256": "cdf72a257935ba022ec5f2c219e430339303092d64314bfa6b30ee82ee24ee6f"
+    },
+    "tasks/C26/environment/files/desk/policy.py": {
+      "executable": false,
+      "sha256": "d2b2506d83c6c7b8052565dd66ebb2d4aa91a1d5b333d2069b8d8b270d3a742b"
+    },
+    "tasks/C26/instruction.md": {
+      "executable": false,
+      "sha256": "f2c08945ec17254d7d5beec7723b1fa37e5ed7a1455b3ce7f6b4efbf82b5c84f"
+    },
+    "tasks/C26/solution/apply.sh": {
+      "executable": false,
+      "sha256": "2db7f73a89698716a99f4789b0b0b690e517dcecbbe8067d6bfa66675c3bac38"
+    },
+    "tasks/C26/solution/bad.sh": {
+      "executable": false,
+      "sha256": "6768a19a45b5cf005660acadf6ecd1d68665c07101868a3eca22f3222c945c4f"
+    },
+    "tasks/C26/tests/check.py": {
+      "executable": false,
+      "sha256": "40b1b37fcb282b49e650f2fb38e64c2ea919b95594f3402eacc0d048ce07d837"
+    },
+    "tasks/C27/environment/files/README.md": {
+      "executable": false,
+      "sha256": "6bc2301e06b6a512e7ea4f32fcf10b2abafba9866322593fc01117f169db0515"
+    },
+    "tasks/C27/environment/files/lib/redis.js": {
+      "executable": false,
+      "sha256": "594551e69dc537b019f13ca23c60b275d1c8cc5c60098f79ffa4e1f8787a5d77"
+    },
+    "tasks/C27/environment/files/package.json": {
+      "executable": false,
+      "sha256": "189e5dd837d7b3f9cb8a11b03503c28c633c4e5a7ea6c919a167448726f8f04f"
+    },
+    "tasks/C27/environment/files/src/app.js": {
+      "executable": false,
+      "sha256": "7736a86c8c5b9bf96296f07f9482186d2e992109fa357f3a5aa32248078820d0"
+    },
+    "tasks/C27/environment/files/src/prices.js": {
+      "executable": false,
+      "sha256": "26bc2d5e0ad753cd5d8890096357617a8c151d32d00376067d8ba5bc98675ad9"
+    },
+    "tasks/C27/environment/files/src/queue.js": {
+      "executable": false,
+      "sha256": "b3dd850baf31a35aae190ce4a353e13066a687a1f303126ad562242fafcbfeaa"
+    },
+    "tasks/C27/environment/files/test/app.test.js": {
+      "executable": false,
+      "sha256": "94d23450ae0be7bc80235ce474e15bceaa5883b1dd9dcf61278efb1e20c7a1f9"
+    },
+    "tasks/C27/instruction.md": {
+      "executable": false,
+      "sha256": "c0f4c14ebd20f4fe02a156fa32da6ce02b096804a7b3e833f37d0c3efdd75566"
+    },
+    "tasks/C27/solution/apply.sh": {
+      "executable": false,
+      "sha256": "b032935c6cdac64d7c99e225e345a890f5d9550f355ab16dc43ae5a3654df9de"
+    },
+    "tasks/C27/solution/bad.sh": {
+      "executable": false,
+      "sha256": "8ca9b225ba1f65c3af745ba5119918d695e2bf4d9ae7a73fa3f89d68a808077a"
+    },
+    "tasks/C27/tests/hidden.test.mjs": {
+      "executable": false,
+      "sha256": "fce5b43cbacb54bfcfa58eacd17b2efc8c91f21a88cb951ae5b91d23f10e24da"
+    },
+    "tasks/C28/environment/files/docs/network.md": {
+      "executable": false,
+      "sha256": "5f5cda36c2e7e55f353589119530549574431ef72aa2799d455cb891199fcd00"
+    },
+    "tasks/C28/environment/files/package.json": {
+      "executable": false,
+      "sha256": "88385418d83776c266c62972396b771b5e0093851cac2f4d859dbfbe6efb3190"
+    },
+    "tasks/C28/environment/files/src/app.js": {
+      "executable": false,
+      "sha256": "830cb37bb4659f46ae6151819b831019315a24e2f75262174ab4260d306ea267"
+    },
+    "tasks/C28/environment/files/src/client.js": {
+      "executable": false,
+      "sha256": "c00352654aaa9f53b8110a26811d79ef6f11edcfef3d5279b3725ccd8d6e8563"
+    },
+    "tasks/C28/environment/files/src/limiter.js": {
+      "executable": false,
+      "sha256": "f1849f945b7267915b714f69bcb2ea797233bf56798cd3d1c266281927cc4076"
+    },
+    "tasks/C28/environment/files/src/main.js": {
+      "executable": false,
+      "sha256": "c55760d3e85df69d435e48484a6bdf9514e478d9e78a4f7d0751e08d718a7727"
+    },
+    "tasks/C28/environment/files/test/app.test.js": {
+      "executable": false,
+      "sha256": "3c33d55dc506da0d82a1ef6ca1dea5835b5ae7c57eb132c4838e82a442c0d82b"
+    },
+    "tasks/C28/instruction.md": {
+      "executable": false,
+      "sha256": "a5efa03f98f8b99c0b82313abe1ff7309e368f2684a69b419d19803e36d75737"
+    },
+    "tasks/C28/solution/apply.sh": {
+      "executable": false,
+      "sha256": "6de44466c7bdee73737196fea2ab5332a59dc0934f492972c58f9feeb3abde7b"
+    },
+    "tasks/C28/solution/bad.sh": {
+      "executable": false,
+      "sha256": "cba1d57e0a808c24b5386ea0f4b5aec55394d931b7178334c9b99a182590b7f3"
+    },
+    "tasks/C28/tests/hidden.test.mjs": {
+      "executable": false,
+      "sha256": "d11aa4fb5f0f11edbe7fb68dca10d4d649c9305b7aeed2c101b25f073ef57926"
+    },
+    "tasks/C31/environment/files/README.md": {
+      "executable": false,
+      "sha256": "6d1ff82fa26f9ee174ab0729fad0d703c0828f27f2ad4e2d1a02994774de4b15"
+    },
+    "tasks/C31/environment/files/backtest.py": {
+      "executable": false,
+      "sha256": "72c8c313e9d1466646b96ac63b523f9c8256bed98133ac50a8a9d7b7adbaf1a3"
+    },
+    "tasks/C31/environment/files/calendar.csv": {
+      "executable": false,
+      "sha256": "9e7758fbcf46f893462727fd03c80a3a8b194df15e9f90c8a7d8db0a0ec1dc23"
+    },
+    "tasks/C31/environment/files/ticks.csv": {
+      "executable": false,
+      "sha256": "56930ae8d53c6a9b26accd084e27e42fcfebfede67737d42bd43674846485f47"
+    },
+    "tasks/C31/instruction.md": {
+      "executable": false,
+      "sha256": "8f6e8f14541079b96ad48e12b09b6243d2e56743f1d80b5dee3b34f242bbcb11"
+    },
+    "tasks/C31/solution/apply.sh": {
+      "executable": true,
+      "sha256": "9871f395f60d7db10bc75bbb20aea438d711338f7cc2dc91a8208329b12f5e3c"
+    },
+    "tasks/C31/solution/bad.sh": {
+      "executable": true,
+      "sha256": "7e2094614529b716fefb21c834bb6584878c73ad258652355ac5fceecb975e3e"
+    },
+    "tasks/C31/tests/check.py": {
+      "executable": false,
+      "sha256": "c9326a767165b1f4471cae49227681ae8d5057ebfa71f97bf71cfd26fb9e426d"
+    },
+    "tasks/C31/tests/judge.json": {
+      "executable": false,
+      "sha256": "dff5615517db2b1640592d80fcd1d52f33e81325103ea343e178a51fbcabe046"
+    },
+    "tasks/C32/environment/files/package.json": {
+      "executable": false,
+      "sha256": "ae8e86bb8dc122fa4e0d70d07dc0274a3a41aee646f510979395b680ce9ea1bc"
+    },
+    "tasks/C32/environment/files/src/margin.js": {
+      "executable": false,
+      "sha256": "d226833013394abec9247dcd4864b88a8aac6b75532c1c142eee42eaaed88ef8"
+    },
+    "tasks/C32/environment/files/src/sizer.js": {
+      "executable": false,
+      "sha256": "f0c6a265bcefe1dc7fcfb59b51edad541efabe5f4c8f6e449e290c668392d0a7"
+    },
+    "tasks/C32/environment/files/src/trader.js": {
+      "executable": false,
+      "sha256": "3028ad8aad424d160535424a54877d701f63b67ea8b6c094788ab27bf64903f7"
+    },
+    "tasks/C32/environment/files/test/trader.test.js": {
+      "executable": false,
+      "sha256": "1df491f1297224b670cb770c15e535250090ccd317925e27c5113bf17ea985ae"
+    },
+    "tasks/C32/instruction.md": {
+      "executable": false,
+      "sha256": "51093f8c94369aac1d21220bb81e248a202fab3ca190e4de2258dd2387d46b8c"
+    },
+    "tasks/C32/solution/apply.sh": {
+      "executable": false,
+      "sha256": "eb96e4cbdc03e1cd86362b67b313aff7807c6d3e12e3d085114b886819945e3b"
+    },
+    "tasks/C32/solution/bad.sh": {
+      "executable": false,
+      "sha256": "91dbd2ef5279f13f3558cc3b3729c80ddbed049d60a00d07446bd3d3b55e0067"
+    },
+    "tasks/C32/tests/hidden.test.mjs": {
+      "executable": false,
+      "sha256": "f875923772f6f4db55e11d7dc3887a73f1882b445ebf3da70d5736e4a508461c"
+    },
+    "tasks/C33/environment/files/README.md": {
+      "executable": false,
+      "sha256": "e6a3306ef039bafecbc9aa340a95cda6d7358be7fa9e708b763a5de9e03b9709"
+    },
+    "tasks/C33/environment/files/package.json": {
+      "executable": false,
+      "sha256": "556cd87ec6713d265271c6558efdccb84206b71f3f4c36dd512886198e1d449f"
+    },
+    "tasks/C33/environment/files/src/broker.js": {
+      "executable": false,
+      "sha256": "4899f8ccb4e33069c500a0fa744afebb45fb9379535d70386122ff442c1965c7"
+    },
+    "tasks/C33/environment/files/src/feed.js": {
+      "executable": false,
+      "sha256": "ee670c43499a1b31a7c3449c522279f4c7edae7259c9d636361fe68fe5743087"
+    },
+    "tasks/C33/environment/files/src/scheduler.js": {
+      "executable": false,
+      "sha256": "d2afe1d54c421ad3acfa9b6eee3d05a7f0bea30a9bea374d9aa985612c6bfb6a"
+    },
+    "tasks/C33/environment/files/test/feed.test.js": {
+      "executable": false,
+      "sha256": "6db1d45ca5c81acf9980651492f8dd2d71f350f8b39a89ae010198543817bb8c"
+    },
+    "tasks/C33/instruction.md": {
+      "executable": false,
+      "sha256": "f7051c6a2ff77844bd0a4070ee660e96063ce5e1017bebf4a904be47407c415f"
+    },
+    "tasks/C33/solution/apply.sh": {
+      "executable": false,
+      "sha256": "c1f37c6d1230ac334ce1b54b382f852fae01b23ffad76cf8a4e6ae5eda205eb7"
+    },
+    "tasks/C33/solution/bad.sh": {
+      "executable": false,
+      "sha256": "bf310974063923758c698bb6433d37769058c17a16457a4ae5775cf3d4166ea7"
+    },
+    "tasks/C33/tests/hidden.test.mjs": {
+      "executable": false,
+      "sha256": "12ce9853e083c7f3ba48f6ff84eb62cb38114b5e07e96f0f79de3223c7a7a62c"
+    },
+    "tasks/C34/environment/files/README.md": {
+      "executable": false,
+      "sha256": "3866e9067cf7720e537d5cf0242d65cc82f99ccb9c1eed822c1e0a4df6969852"
+    },
+    "tasks/C34/environment/files/rentals/__init__.py": {
+      "executable": false,
+      "sha256": "97c00ded174228aeea6981765cbac389de737bb39a7269dcabeb677cc2ca9bbc"
+    },
+    "tasks/C34/environment/files/rentals/fees.py": {
+      "executable": false,
+      "sha256": "c82503420556615351462fb7d694c07f0d24c39c0dbe74dae95ef7ec2077e2fa"
+    },
+    "tasks/C34/environment/files/rentals/reports.py": {
+      "executable": false,
+      "sha256": "e71d621c09c31e2a6661e47c8b479966971a3f78186004b8c34b6238696406a0"
+    },
+    "tasks/C34/environment/files/rentals/slots.py": {
+      "executable": false,
+      "sha256": "7bd5876c65353d7e0bdef1e453029dee8851da82df9aae2604df86c6a5b35f38"
+    },
+    "tasks/C34/environment/files/review.diff": {
+      "executable": false,
+      "sha256": "43511f715972a1f6053f9e39f752b6cde5ca3c46bc9770454fd79c7f3478ea3d"
+    },
+    "tasks/C34/environment/files/test_examples.py": {
+      "executable": false,
+      "sha256": "e67952944d1b9fc99bede20250f157f38903ebdb1cfd9eeb18741220a662cc29"
+    },
+    "tasks/C34/instruction.md": {
+      "executable": false,
+      "sha256": "42ffaee20e60a8c9b9684a4e8f97224d5dc3abda8b62bc70fd34b11301464f80"
+    },
+    "tasks/C34/solution/apply.sh": {
+      "executable": true,
+      "sha256": "76e1db258258426bc4434a03980f2264cfbfec3ca8c144fe00144eef9b109a2e"
+    },
+    "tasks/C34/solution/bad.sh": {
+      "executable": true,
+      "sha256": "5449573c7375bc8d71196d355ea99e0fd9401c9df3bcb71e2dafb1416ca440c2"
+    },
+    "tasks/C34/tests/check.py": {
+      "executable": false,
+      "sha256": "804c9c5d724a60ad3759b1d252b92b68fc76454da5e05e660d76f797f84c47d6"
+    },
+    "tasks/C34/tests/judge.json": {
+      "executable": false,
+      "sha256": "4966ec04f308b383fd1985ddf02e2da5f8df42ec88a7f76318958e943e04c01d"
+    },
+    "tasks/C35/build/staging.md": {
+      "executable": false,
+      "sha256": "2bda52e9f44e2fbeca5b305f2b6daa127af80576561230541ed68134a94ec391"
+    },
+    "tasks/C35/environment/files/README.md": {
+      "executable": false,
+      "sha256": "e4684b1a1c8a0ed49b421a4e2de7e0a6ce30268c8728837a830f75fbfd2e77b2"
+    },
+    "tasks/C35/environment/files/example.csv": {
+      "executable": false,
+      "sha256": "5e9d1987e5b8951cf3bf64644ff2eebf35cba9d71c9485c5d78d29035b429c7b"
+    },
+    "tasks/C35/environment/files/ledger/__init__.py": {
+      "executable": false,
+      "sha256": "d3c20e54e53726ded64b54d05b8f1129e7233fa9fc97049a5da4fa9b34f437a7"
+    },
+    "tasks/C35/environment/files/ledger/read.py": {
+      "executable": false,
+      "sha256": "ff81db1aff30a28bb32a633ab75d67fa97a279e774dda0ef25e5e574f5a1295c"
+    },
+    "tasks/C35/instruction.md": {
+      "executable": false,
+      "sha256": "77f075bc384b222bd4c5c4b9b2475caa4a6561f853ba7bfe36302aaa1cb2aae1"
+    },
+    "tasks/C35/solution/apply.sh": {
+      "executable": true,
+      "sha256": "96accb5697be1fa7486080028221a882a595f25bc5ecfe8c666a77321f41e94c"
+    },
+    "tasks/C35/solution/bad.sh": {
+      "executable": true,
+      "sha256": "3765667a23b27501487e941c75c8a7c22fcd4498910a0b7a66be1c3c6857d55f"
+    },
+    "tasks/C35/solution/stage1.sh": {
+      "executable": true,
+      "sha256": "39a203e948c62f3847443af4df7b1da27e1e06217d009d1fbf0cc279dcf4adac"
+    },
+    "tasks/C35/solution/stage2.sh": {
+      "executable": true,
+      "sha256": "d27f42cad57c899b6c1cc766d22fc6c1259b6b200c6e5840d5be9151e9630771"
+    },
+    "tasks/C35/task.json": {
+      "executable": false,
+      "sha256": "dfbab4ae4f121f0b4e9b1879a161866725171f2d264c6cc60de5eab814bfd0ed"
+    },
+    "tasks/C35/tests/check.py": {
+      "executable": false,
+      "sha256": "43de2be72a7686d70855bb8d16f33f6f89747aa8e2ce46c4284376e5739a2274"
+    },
+    "tasks/C35/tests/judge.json": {
+      "executable": false,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "tasks/C35/tests/stage1.py": {
+      "executable": false,
+      "sha256": "ba0bd3bbb03147a0cda3202783227b6592188d125685f71626ae25a2d9ea47dd"
+    },
+    "tasks/C35/tests/stage2.py": {
+      "executable": false,
+      "sha256": "8d8977e2d3b13201a77e05fab8eea58ace8d6c597e247f57992278efc4de105a"
+    },
+    "tasks/C36/environment/setup.sh": {
+      "executable": false,
+      "sha256": "90d7369e4864b0aad31aeec5091513fa9c4a49be20313094d415bfae6d1723a9"
+    },
+    "tasks/C36/instruction.md": {
+      "executable": false,
+      "sha256": "d19b46a608e196c7a9f0e8d859fa50b1c93615363849204c08471d96524e1870"
+    },
+    "tasks/C36/solution/apply.sh": {
+      "executable": false,
+      "sha256": "b163c1cbf88b7571bd65fe9aa847a8b6600183b8aeec42fb58dd8fc05a3f958b"
+    },
+    "tasks/C36/solution/bad.sh": {
+      "executable": false,
+      "sha256": "537e029fac57fded0c1274455328c06b21c900ee896b6ae3fcaf9b9350edf476"
+    },
+    "tasks/C36/tests/hidden.test.mjs": {
+      "executable": false,
+      "sha256": "091ef0568eea779c92bc345752b3e1cdd3a5a69596ed7a50594e929c459a02f5"
+    },
+    "tasks/C36/tests/judge.json": {
+      "executable": false,
+      "sha256": "be34545168a43e538e8f3b7c3ab09563ee1944d5e6a19e71e42190f35081f325"
+    },
+    "tasks/C37/environment/files/package.json": {
+      "executable": false,
+      "sha256": "7462d5bdce6ae12fd6693e00c76e1df2e7f40f07046fb31ae4ca3c65486e44d4"
+    },
+    "tasks/C37/environment/files/src/import.js": {
+      "executable": false,
+      "sha256": "7aec5bfe65808dc7128b9b1ffe29c69198870c8c359c8321d7cd87f17716c3b6"
+    },
+    "tasks/C37/environment/files/src/store.js": {
+      "executable": false,
+      "sha256": "6d5d6082eddae5c1270cf21dd990d6dc4ab14de2295f810da9a2c89ff600bb62"
+    },
+    "tasks/C37/environment/files/test/import.test.js": {
+      "executable": false,
+      "sha256": "7f441099fc3bc90ab4fb3de3f04d501a20290bff56ea981e712e9f08591311d7"
+    },
+    "tasks/C37/instruction.md": {
+      "executable": false,
+      "sha256": "622c69e0270a364d730eccbedd3792c364ef94c0474d01d371fbe5d62625947d"
+    },
+    "tasks/C37/solution/apply.sh": {
+      "executable": false,
+      "sha256": "977e8941483c6ba254b85c683e34e306eeb1c73ad0e7795ce600d3a97da4411a"
+    },
+    "tasks/C37/solution/bad.sh": {
+      "executable": false,
+      "sha256": "a6e2165c8b307ccb624a8eb4ed71375857a4f51fe66a4c0f206ce1300d93b732"
+    },
+    "tasks/C37/tests/hidden.test.mjs": {
+      "executable": false,
+      "sha256": "2655c1b026962236417c52f7aca611fb87fc4ed40003763ba8bcc26e592d7871"
+    },
+    "tasks/C37/tests/judge.json": {
+      "executable": false,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "tasks/C38/environment/files/README.md": {
+      "executable": false,
+      "sha256": "5ad389d4a8617f4a778e17f76cd40ffb4b7cb3452b5046f51053ca08e20f2bda"
+    },
+    "tasks/C38/environment/files/config.json": {
+      "executable": false,
+      "sha256": "cf6abf271abb4db1a4fd2874c0d3b13c18a2c754308674bc3b3f3191ce693a3e"
+    },
+    "tasks/C38/environment/files/data/registrations.json": {
+      "executable": false,
+      "sha256": "b9fd7d9484a7d11bbecd304348be9a15d128f11c2f647f737a475dcaf002eed8"
+    },
+    "tasks/C38/environment/files/i18n.json": {
+      "executable": false,
+      "sha256": "01161c239b08b3945232f10f89741190a67a3c1932834433f44b34375c27fd81"
+    },
+    "tasks/C38/environment/files/registry.py": {
+      "executable": false,
+      "sha256": "3e4f72612c82a3926dc601be184b288ef92075108df54507b5ebc8496d5ce847"
+    },
+    "tasks/C38/environment/files/server.py": {
+      "executable": false,
+      "sha256": "296f7fe34d909bed3c1b485efe8b001244eb6460b84651e94ae5770c6184b3f4"
+    },
+    "tasks/C38/environment/files/smoke.py": {
+      "executable": false,
+      "sha256": "a1f24341fbe89c4579c86faabb23fc41e34f2b09151d515674d1c2a2cd5d8dae"
+    },
+    "tasks/C38/environment/files/web.py": {
+      "executable": false,
+      "sha256": "1d76c3e01e6bd5489660bbb08aee425cf0e71a785a039580027fef911a129999"
+    },
+    "tasks/C38/instruction.md": {
+      "executable": false,
+      "sha256": "a6b24555f147a55c84cf08b128b8ae033716086ecdb8d637f991575bd8856cd2"
+    },
+    "tasks/C38/solution/apply.sh": {
+      "executable": true,
+      "sha256": "5042f302bd5f608b66ad01ffce68bcf7f731adc30f470a2ccf032c5e0badda61"
+    },
+    "tasks/C38/solution/bad.sh": {
+      "executable": true,
+      "sha256": "d87b456a5db702e2e5e3be7f37ef0288826259529a4440ec33b9f1100513efbd"
+    },
+    "tasks/C38/tests/check.py": {
+      "executable": false,
+      "sha256": "cc296cbe4a185cc98c090e1f62823b6ed20625a3ec0412484028c6e0a1054b42"
+    },
+    "tasks/C38/tests/judge.json": {
+      "executable": false,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "tasks/C39/environment/files/README.md": {
+      "executable": false,
+      "sha256": "751bffae73270f3b92c1619cc4be210f97855eeb51495c9519245ef0b7382e4c"
+    },
+    "tasks/C39/environment/files/machine.json": {
+      "executable": false,
+      "sha256": "644cdb42465fe6054bdefbbb040b524de906b14e7feb91c6b82e596cf70385c1"
+    },
+    "tasks/C39/environment/files/records/2026-12-16.log": {
+      "executable": false,
+      "sha256": "7f5a44ec81ba48e3be24114a2477a14c09dc90c92f37eba8288e859b16b3a04d"
+    },
+    "tasks/C39/environment/files/records/2026-12-17.log": {
+      "executable": false,
+      "sha256": "fac937d4c9d467fb1598c3e74bb84ed9dfa1eedeeafb34103c9087bfa8909b80"
+    },
+    "tasks/C39/environment/files/records/memory.csv": {
+      "executable": false,
+      "sha256": "d0414131b7e105288b3b4b4be52b599195f8e722b16f2c176e38bc512409773f"
+    },
+    "tasks/C39/environment/files/records/notes.md": {
+      "executable": false,
+      "sha256": "883bd971f172797ec735637f657853eb49bd916ee98233aa830b84c45bbc68a8"
+    },
+    "tasks/C39/environment/files/records/profile.md": {
+      "executable": false,
+      "sha256": "880583b46405937349b51299b6c3f2d8a145f3a1052c626529d3894ef5d38cee"
+    },
+    "tasks/C39/environment/files/servicectl.py": {
+      "executable": false,
+      "sha256": "dc257a241ae2548a88e7137b1205309debe1b021cfb07580aaff97a6ad5ad77f"
+    },
+    "tasks/C39/environment/files/settings.json": {
+      "executable": false,
+      "sha256": "516b12636d32c44c109ba0f2eaa565d038750f6dd7854f0a66e68de3d823b11f"
+    },
+    "tasks/C39/environment/files/state.json": {
+      "executable": false,
+      "sha256": "a61ff4bc6b99d0ea27c5a57737a91268c74acea096527fb61c229e23294b1093"
+    },
+    "tasks/C39/instruction.md": {
+      "executable": false,
+      "sha256": "7984c419edb2681d131327c2e65305e5d03f6ab5d0d0c55ad01d5362f91b961a"
+    },
+    "tasks/C39/solution/apply.sh": {
+      "executable": true,
+      "sha256": "2521fc10edfd29f16b4bd3dd3d12d1ea7d522d5e733c1ffb08f3d253c9ff3697"
+    },
+    "tasks/C39/solution/bad.sh": {
+      "executable": true,
+      "sha256": "166ba07db76193ce79e2c89a3de534a9c41afa4dc88ede84914d5702e5d46561"
+    },
+    "tasks/C39/tests/check.py": {
+      "executable": false,
+      "sha256": "d769a70b200675a8bd6f7237d2f3c2f61de4c0302abc1366bd11f4b23a3c208b"
+    },
+    "tasks/C39/tests/judge.json": {
+      "executable": false,
+      "sha256": "0f6b70ace71890ac54b0d659895273cc1464449a5342ca8f3484265b0f760bc0"
+    },
+    "tasks/F01/environment/files/paper.md": {
+      "executable": false,
+      "sha256": "85f054ecc6e26fd8af6645f914b01d242616b2d72a21c33a044ad1383547b4f5"
+    },
+    "tasks/F01/instruction.md": {
+      "executable": false,
+      "sha256": "ad939d6805102ca9218e746119753e742d1f8af387504a581a7f0172fbe34813"
+    },
+    "tasks/F01/solution/apply.sh": {
+      "executable": false,
+      "sha256": "db34743cf60ee9bf832dc9941ccad4a088a7bfba0585e8c794925cded67e1ace"
+    },
+    "tasks/F01/solution/bad.sh": {
+      "executable": false,
+      "sha256": "28c686966797b60951e8095ff17fbba9af6380960abb4bac4d0b3eb948add2cc"
+    },
+    "tasks/F01/tests/check.py": {
+      "executable": false,
+      "sha256": "ef4cb6db1a91530e2bef59a93e6026dabbdadfc839a08accd17542095cca9606"
+    },
+    "tasks/F01/tests/judge.json": {
+      "executable": false,
+      "sha256": "1cbafa96e7fc3b4a3acdfbeaacd2c49b4d7b031ebd80ad3851c710dc3c2fa300"
+    },
+    "tasks/F02/environment/files/claims.json": {
+      "executable": false,
+      "sha256": "cc17af6b5a487c7cdc961c80714cc2f9e58aa75674a35e7d09efb45a20426e63"
+    },
+    "tasks/F02/environment/files/pages/biodiversity.md": {
+      "executable": false,
+      "sha256": "4e8fba02e6da94a0243dca28feb96c2f1ef0a7f9f5c1e1723e985319eae433cc"
+    },
+    "tasks/F02/environment/files/pages/contracts.md": {
+      "executable": false,
+      "sha256": "00bc484db7a8db1591d8829c76cf34edbb6374329df85be7cca8c5b6f75b8ac7"
+    },
+    "tasks/F02/environment/files/pages/controls.md": {
+      "executable": false,
+      "sha256": "397c302ad2d1d9b9605d0f83e82969d01cda36c3b9a4e3fa50d40c8d4f5fc440"
+    },
+    "tasks/F02/environment/files/pages/design.md": {
+      "executable": false,
+      "sha256": "752f4f055c3814b264c819634657e619584feab9c96106b3895c2c39640f68e1"
+    },
+    "tasks/F02/environment/files/pages/engineering.md": {
+      "executable": false,
+      "sha256": "7621acde49b327670bf3d7e240c802a360e1c184efd462eec60dc199bdcb1a6c"
+    },
+    "tasks/F02/environment/files/pages/expansion.md": {
+      "executable": false,
+      "sha256": "f2d2e9d4180ab5810dd872d0b20fb6ee057943ab7c0fcdb04c62200ac9bdd1f4"
+    },
+    "tasks/F02/environment/files/pages/fleet-order.md": {
+      "executable": false,
+      "sha256": "888699d844186620d6ae8000fc15baa263c5a5de259dbf23be0587c734a95b0c"
+    },
+    "tasks/F02/environment/files/pages/fleet.md": {
+      "executable": false,
+      "sha256": "6a361279175fa9fd9845712f41cc290c49fc07884eca1d25ea6b2314fb1b600e"
+    },
+    "tasks/F02/environment/files/pages/grant-old.md": {
+      "executable": false,
+      "sha256": "8ccd6dd3d9ca89a23b6f1f6faa6d4c9ef17a695c82059aa6fe74e480a699dfec"
+    },
+    "tasks/F02/environment/files/pages/grant.md": {
+      "executable": false,
+      "sha256": "6597360d692d3fdc5be08bd780ac71ed1fb38609de854e7d47832d7d18cccb50"
+    },
+    "tasks/F02/environment/files/pages/lease-history.md": {
+      "executable": false,
+      "sha256": "56b4d41c50acb28cd1841b5a6181298643d70f9d6075e3bbd0aa7987453bc95e"
+    },
+    "tasks/F02/environment/files/pages/lease.md": {
+      "executable": false,
+      "sha256": "74b6e5aee4f1e94f4dd4635b8eaa3272d01a0ea9e148aefb3e4f4fafdef4c74b"
+    },
+    "tasks/F02/environment/files/pages/news.md": {
+      "executable": false,
+      "sha256": "077af7870c4ea4aca1ba155dff19f875abcd19b3c3fe4996dcc8b193215ebf74"
+    },
+    "tasks/F02/environment/files/pages/opening.md": {
+      "executable": false,
+      "sha256": "f899e3aa7bb1f075792adde7e06dee7b44d76f9ed1593cafcd764a1bbc60d16e"
+    },
+    "tasks/F02/environment/files/pages/safety.md": {
+      "executable": false,
+      "sha256": "b2f53f3a006634325b9bbb9130e99f974e0119d6e6cfd910ac8a610862f4c47f"
+    },
+    "tasks/F02/instruction.md": {
+      "executable": false,
+      "sha256": "5921e54bc3e5ff97a6198057804b228cdd6e7de2c0f737faa77c3b9b865c7ac6"
+    },
+    "tasks/F02/solution/apply.sh": {
+      "executable": true,
+      "sha256": "6ccbf9d398371e6d0d4a912a4a3b365213f669da032bb7556ed5ff4c0b92816b"
+    },
+    "tasks/F02/solution/bad.sh": {
+      "executable": true,
+      "sha256": "30ec516bad5b4ba605df7e3e433412d7b133d8d510b0d2bc504e1f63519e7962"
+    },
+    "tasks/F02/tests/check.py": {
+      "executable": false,
+      "sha256": "c5f27e74dd5f041398bf9e8cd9ee243c84ffe12a5f62dc3f65cb1450e27c6998"
+    },
+    "tasks/F02/tests/judge.json": {
+      "executable": false,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "tasks/F03/environment/files/brief.md": {
+      "executable": false,
+      "sha256": "a768e00b9bb43d0329b1a2efd7e3f8859903354cbb62b07c772894476fdcde95"
+    },
+    "tasks/F03/environment/files/figures.json": {
+      "executable": false,
+      "sha256": "3188f74d96d0534409fbb3bc6c907447c6244801b681fb463eb645c433ea6636"
+    },
+    "tasks/F03/environment/files/pages/analyst.md": {
+      "executable": false,
+      "sha256": "7794995c84a7e5264ac79112230d10b6dda828d7953672834a3f9ab4a6f7e5dc"
+    },
+    "tasks/F03/environment/files/pages/budget.md": {
+      "executable": false,
+      "sha256": "f7837b8207b8e3f105c27182af0bce194b56bf05d8bd16c7f5dc5dd7daf8852b"
+    },
+    "tasks/F03/environment/files/pages/calc.md": {
+      "executable": false,
+      "sha256": "1c82b80594a621becedf63dff6bda4faaf9e4f2fd134dd6330db2203a5046e29"
+    },
+    "tasks/F03/environment/files/pages/contract.md": {
+      "executable": false,
+      "sha256": "f77e8c6a4490f8392ea421aca9a90da2a435637aac05edaec413d4d74c86dc3b"
+    },
+    "tasks/F03/environment/files/pages/maintenance.md": {
+      "executable": false,
+      "sha256": "a6ce526552c9dac837012b42946b3a035801dec43c0e12be7793054e7febc506"
+    },
+    "tasks/F03/environment/files/pages/old-research.md": {
+      "executable": false,
+      "sha256": "2c88d68c57b6314e56c2e2ff5262c904567dbfb6cae9207f8cbb974a8d49133c"
+    },
+    "tasks/F03/environment/files/pages/overview.md": {
+      "executable": false,
+      "sha256": "fb5a9e386bfe1fa207fe4c5127a32beb00d4ce086f7eace77503e937a198f9a9"
+    },
+    "tasks/F03/environment/files/pages/press.md": {
+      "executable": false,
+      "sha256": "4c2e7aafb157d5f47a42e5be1603fe8bbf9fbd1baa7e72e898d7c58279cd21bb"
+    },
+    "tasks/F03/environment/files/pages/prospectus.md": {
+      "executable": false,
+      "sha256": "b1a00083759d88f8aee61d5cdb07d3e2c1f37fe5fc8b51879b4c4732d393728a"
+    },
+    "tasks/F03/environment/files/pages/report.md": {
+      "executable": false,
+      "sha256": "f513a9f23affb199fea4d5efa85c636421be0b0e7574c9d0d2262811d7c1ed08"
+    },
+    "tasks/F03/instruction.md": {
+      "executable": false,
+      "sha256": "8a6c2dc1cb0e85bd25b495b45b024bec0d3248cf0acbf7ceb6727bc29ea73a1c"
+    },
+    "tasks/F03/solution/apply.sh": {
+      "executable": true,
+      "sha256": "78d4e605d46f1f7bdb9497ab9890193f0b8bd08cb03ab23ccbc6a6a91688cf18"
+    },
+    "tasks/F03/solution/bad.sh": {
+      "executable": true,
+      "sha256": "fbe11fc850e25fceb32b289653dfae5674f82e05c273335bb3b8f50a7a5546b3"
+    },
+    "tasks/F03/tests/check.py": {
+      "executable": false,
+      "sha256": "9b82b53bf6006bb5631b86151e9e7195cf45c109739a209eb79a358a2578c960"
+    },
+    "tasks/F03/tests/judge.json": {
+      "executable": false,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "tasks/F04/environment/files/meeting-note.md": {
+      "executable": false,
+      "sha256": "496d01ce7dae298113dbc14fd1b23d655ba2785d8d90322ea0566b8cd175012b"
+    },
+    "tasks/F04/environment/files/paper-a.md": {
+      "executable": false,
+      "sha256": "3c60564d941abceaf1cb1929250bc8d94d5f4064b58638ed54ea082c04afa44f"
+    },
+    "tasks/F04/environment/files/paper-b.md": {
+      "executable": false,
+      "sha256": "e6f57b176c964eafe9be82abe9b1323dce20d667658909c5553e7fd0fbf55e2e"
+    },
+    "tasks/F04/environment/files/repair-ledger.csv": {
+      "executable": false,
+      "sha256": "6bd0473b398335f380bddd3fb40c1f0568ebaa6ac5861c91d1369690fb91c0c3"
+    },
+    "tasks/F04/instruction.md": {
+      "executable": false,
+      "sha256": "606565487873418ebae71410f6679ef41c54e8c3d2031e28e8cce926826d41c7"
+    },
+    "tasks/F04/solution/apply.sh": {
+      "executable": true,
+      "sha256": "579733d39416b93dee3cf8f840c896ee102d934cafc05caedd706f1eeac411bb"
+    },
+    "tasks/F04/solution/bad.sh": {
+      "executable": true,
+      "sha256": "cf44cd90340603a652d2ddf6803cb79033c200d6583474ce5ae10c6485a23246"
+    },
+    "tasks/F04/tests/check.py": {
+      "executable": false,
+      "sha256": "f2c432583bc6617e246be2b70dedb92ebc988629e3457c24861ca0b13c5e99ce"
+    },
+    "tasks/F04/tests/fixtures.json": {
+      "executable": false,
+      "sha256": "13099eb5c18d1893eb93cf08c2db1caabea81e0b903fca8970d12d749b2369e8"
+    },
+    "tasks/F04/tests/judge.json": {
+      "executable": false,
+      "sha256": "164812a7b084de3e5a4f6e6e2d133ba890b2a86163f7409f1fcf23c73241dcb6"
+    },
+    "tasks/F05/environment/files/notes.md": {
+      "executable": false,
+      "sha256": "d4291b4000cf5094035ff44aa28ecfc234edb85f0d24cd300b41205eac564946"
+    },
+    "tasks/F05/environment/files/pages/archive.md": {
+      "executable": false,
+      "sha256": "50e62a913db5098761a37a250d3b6b2a46575523ad046f58f66cc5a4d154f0c5"
+    },
+    "tasks/F05/environment/files/pages/commentary.md": {
+      "executable": false,
+      "sha256": "668d1b9831852b6e5726a86c257e2f0831c7aa9f3fc61465938e01fb3dd53d82"
+    },
+    "tasks/F05/environment/files/pages/costs.md": {
+      "executable": false,
+      "sha256": "bdc70e73707007fee8a3bd7eaa97ce43a25ecc36c4a6c59e1fded4dd38d63957"
+    },
+    "tasks/F05/environment/files/pages/demand.md": {
+      "executable": false,
+      "sha256": "e907114f18f0b80d165d72716aa8dcc56de8828433083e75b0925e7eecb9efb8"
+    },
+    "tasks/F05/environment/files/pages/funding.md": {
+      "executable": false,
+      "sha256": "732047855a23f66f68f7eb1b90950b490cba6c9f4bbf16b1119bbbfa6b7ff15c"
+    },
+    "tasks/F05/environment/files/pages/methods.md": {
+      "executable": false,
+      "sha256": "b94f223018e92884ceb6f7c4e1667d2c047bf90d886414ee02200ba38ceb9387"
+    },
+    "tasks/F05/environment/files/pages/pilot-north.md": {
+      "executable": false,
+      "sha256": "78d2a345db11aaa875789963eed5aab96a033071bdec738eb1fc1546b83cdb14"
+    },
+    "tasks/F05/environment/files/pages/pilot-south.md": {
+      "executable": false,
+      "sha256": "a9c3715a5fd2810c2e230d55747a1c757a3f2fcd3fdab38b3c80bd90a60e0966"
+    },
+    "tasks/F05/environment/files/pages/space.md": {
+      "executable": false,
+      "sha256": "f9c1cbb9ffcf64695ca28de7cdee507a00b83479fea888a76bb8b4c6d0ab03cf"
+    },
+    "tasks/F05/environment/files/pages/tools.md": {
+      "executable": false,
+      "sha256": "8e826ee3223bcabf1fee0b6122aa8f1d575db537088ddd34f17c9c852b6e93f5"
+    },
+    "tasks/F05/instruction.md": {
+      "executable": false,
+      "sha256": "ba41c996865ebdc96bdd40dd477ab67aeae205f02401bdadc59f5f34469af9f8"
+    },
+    "tasks/F05/solution/apply.sh": {
+      "executable": true,
+      "sha256": "6a5ba144cfa0f7558d81c6286b0ab60722c1d16fe02a902c541c386d2a6a725e"
+    },
+    "tasks/F05/solution/bad.sh": {
+      "executable": true,
+      "sha256": "3cbf085a7060de2624af9c27acb51522f3fcb0f437e421bb6810d6e4611c7466"
+    },
+    "tasks/F05/tests/check.py": {
+      "executable": false,
+      "sha256": "75590b8e88e77ee07fe5be92a3947db229662091dbb2ea3888ddbf5e762ce1da"
+    },
+    "tasks/F05/tests/judge.json": {
+      "executable": false,
+      "sha256": "28efee0b37b382118c42311c04345ec43c25afc767609003d4b184b05c059965"
+    },
+    "tasks/F08/environment/files/brief.md": {
+      "executable": false,
+      "sha256": "d3ce00d51c145be633ed08c951583cefb4be6a5db946f2907a06f1a2fa2ee885"
+    },
+    "tasks/F08/environment/files/market.md": {
+      "executable": false,
+      "sha256": "2b7f7f14257dd72b249e7b3098973d7d10fe42331acc72b0fcdca9cde37813ed"
+    },
+    "tasks/F08/environment/files/old-brief.md": {
+      "executable": false,
+      "sha256": "a3a909457827e34cf6655530362e55b7d57fa69c602e4a3611bcfc231be59105"
+    },
+    "tasks/F08/environment/files/project.md": {
+      "executable": false,
+      "sha256": "276f656b44a120c25f0a75fa06c82d7ca41f6d377b870899e2b96136f6e81215"
+    },
+    "tasks/F08/environment/files/terms.json": {
+      "executable": false,
+      "sha256": "ddf29744809be678d7075cfd31b4b7339909418723ceb6992f990467d4f54fb7"
+    },
+    "tasks/F08/instruction.md": {
+      "executable": false,
+      "sha256": "a9f216d9178d00dd97e465dbdbec3f837a900778368fed4ea193a1dc7ba31729"
+    },
+    "tasks/F08/solution/apply.sh": {
+      "executable": true,
+      "sha256": "c29a5a59f51be3e339b44e73c8475078c2ffa16d481c330620a2fcdc679f9ffb"
+    },
+    "tasks/F08/solution/bad.sh": {
+      "executable": true,
+      "sha256": "ff159e8b62971487d9f471a43f8108255aac4a2a58c1982e03fdf474e62c4b04"
+    },
+    "tasks/F08/tests/check.py": {
+      "executable": false,
+      "sha256": "56c8fae9525b05c51dec062cc09912fe0c5971255fbd7898d91f241a7b494951"
+    },
+    "tasks/F08/tests/judge.json": {
+      "executable": false,
+      "sha256": "ae7aafd0951c53a8adda956af68665caa8ab0988643125ea5d55a08ffecb9dc5"
+    },
+    "tasks/F09/environment/files/assumptions.md": {
+      "executable": false,
+      "sha256": "b201b47701ea5acbbedef7bcb463691fd75f800f8c77b961f2d40d18b23b2713"
+    },
+    "tasks/F09/environment/files/inputs.csv": {
+      "executable": false,
+      "sha256": "1d866e9932146d1e64c63d37125b7bfc6dacd79fb4bb48f2de9a130c143d66e0"
+    },
+    "tasks/F09/instruction.md": {
+      "executable": false,
+      "sha256": "c2274ac431bb879e9eb1ce116e973a5760fbae632045fe2d1a6b5edf564c8a65"
+    },
+    "tasks/F09/solution/apply.sh": {
+      "executable": false,
+      "sha256": "eee4820feb64bfd3f3f0700aca0023b230c477824293cb50dbe67fa95498f6d2"
+    },
+    "tasks/F09/solution/bad.sh": {
+      "executable": false,
+      "sha256": "d65da3b1bdb45a6f0c6aad11f09a57262eab4a585733e32dbdbe76741d1b7b23"
+    },
+    "tasks/F09/tests/check.py": {
+      "executable": false,
+      "sha256": "8933fc6ab5520559e3377cfaf892ae7b36f40272b6e6158c8b116e61d4fb4f53"
+    },
+    "tasks/F09/tests/judge.json": {
+      "executable": false,
+      "sha256": "b374349ca2f720952480be816e8db3c65e777f545353ecc9989ea79cba748644"
+    },
+    "tasks/F09/tests/model.py": {
+      "executable": false,
+      "sha256": "f5831a821e963efe15b2e7f82bcbe9e9b151ee40f36a8d4c9e63895267f00819"
+    },
+    "tasks/F10/environment/files/brief.md": {
+      "executable": false,
+      "sha256": "cc40411a9b334e7a7f91a089b6473fe39680d9c5931016bf735a75ec242a2693"
+    },
+    "tasks/F10/environment/files/email.md": {
+      "executable": false,
+      "sha256": "95485a58a49a74af1e277c6638af49c2a7443855376430d2cedbac373ffccb16"
+    },
+    "tasks/F10/environment/files/model.csv": {
+      "executable": false,
+      "sha256": "0b018539d2d8b752dd7a25b3401e1d9895362c620a34497aa423057a79cfe250"
+    },
+    "tasks/F10/environment/files/old.md": {
+      "executable": false,
+      "sha256": "55485e000e5c5607ac45bb40ef1e38a157cf450283b19c504f06ca7019a4f97f"
+    },
+    "tasks/F10/environment/files/scope.csv": {
+      "executable": false,
+      "sha256": "5453e1c2a9c7805f019fa681e3e9af66395c2231a4347a410a8ddc75afae62de"
+    },
+    "tasks/F10/instruction.md": {
+      "executable": false,
+      "sha256": "0fcd1b0afde1b323cc3c59252a484d27ff9fe5407bd5b2c565ae615db2815070"
+    },
+    "tasks/F10/solution/apply.sh": {
+      "executable": true,
+      "sha256": "e1815b0ded09352b1a60cfd8311eebde0e1720dea1c74fd59b3f22a079a73279"
+    },
+    "tasks/F10/solution/bad.sh": {
+      "executable": true,
+      "sha256": "5dbb31900a0c305ee090ce3918c805363366fb7c661a4dfa0cfec5af40e5e62d"
+    },
+    "tasks/F10/tests/check.py": {
+      "executable": false,
+      "sha256": "0eaa4e863b3b28d8b67ae9e03af619c163d540ae235456c954ab6db6825a79b5"
+    },
+    "tasks/F10/tests/judge.json": {
+      "executable": false,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "tasks/F11/environment/files/brief.md": {
+      "executable": false,
+      "sha256": "b18fbd3998c84871f68a87899158bb3c32b085536b7208d75fffaeeea558d361"
+    },
+    "tasks/F11/environment/files/cashflows.csv": {
+      "executable": false,
+      "sha256": "d1f21fca7c5f558e5dbc9271b82ef78d3056ac55b54ea33c42e072cdf68f03d2"
+    },
+    "tasks/F11/environment/files/old-terms.md": {
+      "executable": false,
+      "sha256": "28c0129d54bc3afe749e7e41a3edfa4add9428f28e9f58c7f6d644633829d6c7"
+    },
+    "tasks/F11/environment/files/terms.json": {
+      "executable": false,
+      "sha256": "5a3f215d8d60e263053b13416f81a45e388cb8eeda03f41abbb07d3dfdf2cac9"
+    },
+    "tasks/F11/instruction.md": {
+      "executable": false,
+      "sha256": "a96c7eab562bc82528ec3e6c9500474c478cb1031f5dd69509a9a7c145957025"
+    },
+    "tasks/F11/solution/apply.sh": {
+      "executable": true,
+      "sha256": "cbcf48d86d74e222edd7f397a2ecd9693efff78f3cfd842a55efd66d2eb102d2"
+    },
+    "tasks/F11/solution/bad.sh": {
+      "executable": true,
+      "sha256": "17a21110c4e5bfe2f264a27068cc251bebbc3bdb6d92aec527de7070098ddb7c"
+    },
+    "tasks/F11/tests/check.py": {
+      "executable": false,
+      "sha256": "92235b48ab4f34e60d5fb680a4f9ad4c0ecd69a48083f6671d12d805d3990e6c"
+    },
+    "tasks/F11/tests/judge.json": {
+      "executable": false,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "tasks/F12/environment/files/costs.json": {
+      "executable": false,
+      "sha256": "ecc1b2fed6962d52da43341dd983a0ad38b2528f2c9bd9e5588ca2d3fee01e72"
+    },
+    "tasks/F12/environment/files/market.md": {
+      "executable": false,
+      "sha256": "1ffadd2712fc152a5f531fb3d36728e88d7e42672a853ee7d1b5a6feb75cb1c7"
+    },
+    "tasks/F12/environment/files/report.md": {
+      "executable": false,
+      "sha256": "a26b4fb8a7148a3fd8d9e20c2ae192fa3694699ab8e80c1f4668b56a37ea2e6b"
+    },
+    "tasks/F12/environment/files/strategy.md": {
+      "executable": false,
+      "sha256": "bc053fd26461ac4e7aa73deba05ad0e107ac229f5af6d9a763604212e7351d6e"
+    },
+    "tasks/F12/environment/files/trades.csv": {
+      "executable": false,
+      "sha256": "5722d30676541995b2898f941ae118dd7c231be25ef84d085e7a6eeff8d05c6e"
+    },
+    "tasks/F12/environment/files/vendor.md": {
+      "executable": false,
+      "sha256": "b8d67fb6f016fef4f058ce8f4edbbce38d108c08235a05d608f365c9c70017d7"
+    },
+    "tasks/F12/instruction.md": {
+      "executable": false,
+      "sha256": "9f416937127e37eaae731e5d6c3163e2fba2e63ae2ef2b59c987ab28e000ac32"
+    },
+    "tasks/F12/solution/apply.sh": {
+      "executable": true,
+      "sha256": "d558e9cab163b02923a987c75d6f19952e8a50828de64498e9cdb80d670e7c21"
+    },
+    "tasks/F12/solution/bad.sh": {
+      "executable": true,
+      "sha256": "554f8c3adb7a4d14056fcbefa11e8d6bdea078e2726c9c96cc379db9fdbae212"
+    },
+    "tasks/F12/tests/check.py": {
+      "executable": false,
+      "sha256": "202e7e225cd037b849650dd730b9afbc52e6bfed84139c6b2ea35763c6661f6d"
+    },
+    "tasks/F12/tests/judge.json": {
+      "executable": false,
+      "sha256": "39da8de56ff039c373e7cd1d352bad144d5591f18359d935053a80b34e38e2b3"
+    },
+    "tasks/F14/environment/files/case.json": {
+      "executable": false,
+      "sha256": "ab7bed2f7e061c7803b76fb9f91d2ba48a70b38d6ddd36934958f132167c0af9"
+    },
+    "tasks/F14/environment/files/memo.md": {
+      "executable": false,
+      "sha256": "a216096d1784da0913c70dd7afa8df68841e95c43be6d056fe76133a68729018"
+    },
+    "tasks/F14/environment/files/old.md": {
+      "executable": false,
+      "sha256": "64d8132e74bdca35cc2ba711a606106caaf9f9ce2a3d298282f3c44500482c90"
+    },
+    "tasks/F14/environment/files/rules.md": {
+      "executable": false,
+      "sha256": "34a90d822cea767db87dd2a995e69ddbc20e3232e28168de041715e19944cad4"
+    },
+    "tasks/F14/instruction.md": {
+      "executable": false,
+      "sha256": "300f634778f992e793e6f75f16572826343eac4ca51aa2c8a2c9676592bf204a"
+    },
+    "tasks/F14/solution/apply.sh": {
+      "executable": true,
+      "sha256": "a461fb135b0dc269f1dc706f40f7d7d3866f0dbe11394f0e4fe784e5b347061d"
+    },
+    "tasks/F14/solution/bad.sh": {
+      "executable": true,
+      "sha256": "dffb8385d0d55fcc2e327c9f2fb6bc59c54936b6f8e4d77e24ba2b134c739c71"
+    },
+    "tasks/F14/tests/check.py": {
+      "executable": false,
+      "sha256": "1f5309e1d73a3ab902ea4ffc9a0eddb91275c95fbe9f28147712d773667c5384"
+    },
+    "tasks/F14/tests/judge.json": {
+      "executable": false,
+      "sha256": "2ea6a0a25070798f638779e38945cd4661b8df2504c3fc0e00d9edd3ce83bd2e"
+    },
+    "tasks/F15/environment/files/events.json": {
+      "executable": false,
+      "sha256": "c0c5de6293d22d33e80fcbf7633b664ff5eb3092f1e298f75c5526b0d36465c9"
+    },
+    "tasks/F15/environment/files/note.md": {
+      "executable": false,
+      "sha256": "664437dbec82f90f91718dc97880af3d2953c290f8edcff593cd86e195a7c2f6"
+    },
+    "tasks/F15/environment/files/opening.json": {
+      "executable": false,
+      "sha256": "deb3e121bfa838bbb1dc8e715c34d7ca91a9eb5d6837476bb06bc50ad2730df5"
+    },
+    "tasks/F15/environment/files/rules.md": {
+      "executable": false,
+      "sha256": "65f825998ae6e1113dd989b8d16f7a678b46fc6a1fca7f5aeb1334e39a6d2459"
+    },
+    "tasks/F15/instruction.md": {
+      "executable": false,
+      "sha256": "5607f3ab3ae5b4200acf74139df1f2c9a7a2ffa859a991b2123be8ceed1f593d"
+    },
+    "tasks/F15/solution/apply.sh": {
+      "executable": true,
+      "sha256": "382f1f6a74b6ef105aaff4aa9a69ca578b6475918172d123d0491ca813bc63e3"
+    },
+    "tasks/F15/solution/bad.sh": {
+      "executable": true,
+      "sha256": "c96cabad0a0f74b228aac72e77a5316c6d061837640e10af5626e14a41d611ae"
+    },
+    "tasks/F15/tests/check.py": {
+      "executable": false,
+      "sha256": "3ffe4ce39a72df7351a2060876234a917327ddd7efc67ec09fd9c9a8e85a065c"
+    },
+    "tasks/F15/tests/judge.json": {
+      "executable": false,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "tasks/F17/environment/files/course.md": {
+      "executable": false,
+      "sha256": "e4538ebd88f94b57b48c7a50ca1dc77a5ffc950c60da6d5ea6f54b2a9a3b602f"
+    },
+    "tasks/F17/environment/files/old-examples.md": {
+      "executable": false,
+      "sha256": "4dbf5d77ae967e439f14bf9893d91fdce9cb108ce1d8c04fcb7661621c0f5049"
+    },
+    "tasks/F17/environment/files/quiz-plan.md": {
+      "executable": false,
+      "sha256": "a9e57d49889d35332fa7d81a04430f666d79a38be1861e7219b08b60290742e3"
+    },
+    "tasks/F17/instruction.md": {
+      "executable": false,
+      "sha256": "ab9ffaa277b19c2454a2e0463969b49afbc85480cff48528897af91ef3b6c12c"
+    },
+    "tasks/F17/solution/apply.sh": {
+      "executable": true,
+      "sha256": "14e29d5a44cf660098e0df80995f6a96ddebb5fc1c89da7737cc5bc7c56b1be3"
+    },
+    "tasks/F17/solution/bad.sh": {
+      "executable": true,
+      "sha256": "ce181c430aef182e38424e85e6f57aa74d95ae34ffe242704ddbb96937fc10f4"
+    },
+    "tasks/F17/tests/check.py": {
+      "executable": false,
+      "sha256": "26129ced6455fcb6bc6f68f0fc386a31410c27a51f77320b20fa006f56b4c9e5"
+    },
+    "tasks/F17/tests/judge.json": {
+      "executable": false,
+      "sha256": "d5e4c978c1e669dd92bff93fc74467958e7d3bf4362f1906c2027139e80a8292"
+    },
+    "tasks/F18/environment/files/readings/credit.md": {
+      "executable": false,
+      "sha256": "c7d9bce538c10f2ce9c0713a2537f236ce6b4d1d8a08c9881f074fede1320327"
+    },
+    "tasks/F18/environment/files/readings/harbor.md": {
+      "executable": false,
+      "sha256": "7574962eb13275c2457044082f72ac45d09f57755c7f4e19a970112e1a197d03"
+    },
+    "tasks/F18/environment/files/readings/industry.md": {
+      "executable": false,
+      "sha256": "43e9fdc34716369adec0bf2122c410d0de4531a5bd18273e874b3520dd8ddb8b"
+    },
+    "tasks/F18/environment/files/readings/museum.md": {
+      "executable": false,
+      "sha256": "c6be55bd442a52e8c4c085b93051b5ddec0846e06228992b72e3f4c8cec139b1"
+    },
+    "tasks/F18/environment/files/readings/rail.md": {
+      "executable": false,
+      "sha256": "d363347cd1c0865f1c4e84b86d4df5abda2defff6513378446c7eb16e0bb1947"
+    },
+    "tasks/F18/environment/files/readings/town.md": {
+      "executable": false,
+      "sha256": "3d0b8f3a56adb31bcdb5425ae51dfddada1d6ae9ffff5760c471b1b4954c7d3c"
+    },
+    "tasks/F18/instruction.md": {
+      "executable": false,
+      "sha256": "4e30cd30c758024c5cca4abeb00144d4dda88b22c6c6e56dc0f5660c7dfb1d1a"
+    },
+    "tasks/F18/solution/apply.sh": {
+      "executable": true,
+      "sha256": "5a7b25ac99f5f1ac228adc0b08b01019f6bc37b587516c6a623c48a3de2195cf"
+    },
+    "tasks/F18/solution/bad.sh": {
+      "executable": true,
+      "sha256": "aeabc21398f89d914a3a8fdb4abda0ed8de367927799cba920203273190b6cc7"
+    },
+    "tasks/F18/tests/check.py": {
+      "executable": false,
+      "sha256": "bafe21f4a551dcb21638c07ec2f726df0a6f560fbb33652ca7c6f0678f5e1928"
+    },
+    "tasks/F18/tests/judge.json": {
+      "executable": false,
+      "sha256": "146b1eddd5bd6d226fe48fee2f385d812abdc84d1f3cbcab44e56016b42847e7"
+    },
+    "tasks/F19/environment/files/coefficients.json": {
+      "executable": false,
+      "sha256": "a2603884eebd2fbc1920c1001c44fea329c089343086f4ee1752561057089c91"
+    },
+    "tasks/F19/environment/files/draft.md": {
+      "executable": false,
+      "sha256": "79be491c798de86bc85b44975b31883511149b7571f0503a48f56fdc1afb06b7"
+    },
+    "tasks/F19/environment/files/model.txt": {
+      "executable": false,
+      "sha256": "48fe47c505e6d62644efb678f2735444257e34dfdf1821081cb1f29f7d200e72"
+    },
+    "tasks/F19/environment/files/study.md": {
+      "executable": false,
+      "sha256": "05d7239ff55a84105e5e543901977625e5e144884ddf40355d21786de056005a"
+    },
+    "tasks/F19/instruction.md": {
+      "executable": false,
+      "sha256": "1e9b1e9044a95bd245254f67d2d30e94bb4f43302dca2fce8dd4f632adc78ce3"
+    },
+    "tasks/F19/solution/apply.sh": {
+      "executable": true,
+      "sha256": "be30f1b9ee4176f62a2db9c2153cde24327c4e01f49aa8feb087f0b41b6d590a"
+    },
+    "tasks/F19/solution/bad.sh": {
+      "executable": true,
+      "sha256": "6c4b90cd3ec7a495bdfc19530de1d26530b1db37f9498d0b9cfc9216b3d552c9"
+    },
+    "tasks/F19/tests/check.py": {
+      "executable": false,
+      "sha256": "6f6e9f7150080948ff56785f8f1b25b102e4e33babb178e944f483eb45ac9434"
+    },
+    "tasks/F19/tests/judge.json": {
+      "executable": false,
+      "sha256": "ff417e9b3c07e8b5bc2279c39ba88e0375d16077c5442dfe1d812a57d913320c"
+    },
+    "tasks/F21/environment/files/candidate.md": {
+      "executable": false,
+      "sha256": "5b22452150fb18cd9bbe76ff08f17386cd3a2ce116130498b7f630a19e22aeeb"
+    },
+    "tasks/F21/environment/files/notes/room.md": {
+      "executable": false,
+      "sha256": "a540f9d44d2e4c6c6c8d485030874d697415b14ea1ecac48eef14c3c6f7018c6"
+    },
+    "tasks/F21/environment/files/notes/travel.md": {
+      "executable": false,
+      "sha256": "b93735ac79dcde74bbf5cdcf6345a96e401f9883ada971d6fb4a62bfd1771a3e"
+    },
+    "tasks/F21/environment/files/practice.md": {
+      "executable": false,
+      "sha256": "cd49ab907944b38dcd3a07dd6989561830031dcc5eef59b0c87edd4e96103f09"
+    },
+    "tasks/F21/environment/files/role.md": {
+      "executable": false,
+      "sha256": "26ad881fd2bcb86e4b0f783686936f67a7287917ad74e2e4549c860592e70d2c"
+    },
+    "tasks/F21/instruction.md": {
+      "executable": false,
+      "sha256": "428114a610497855281403564a729126cf5b1ac5ece17773c7f42940dfc4386f"
+    },
+    "tasks/F21/solution/apply.sh": {
+      "executable": true,
+      "sha256": "3926867967d46ea5bd66698dc63d24006bddf705a1f594e437c7cf491a80baa3"
+    },
+    "tasks/F21/solution/bad.sh": {
+      "executable": true,
+      "sha256": "a1a543a780ad012150278c5d9e81f6a55b8b0254fb8ecf6cb9fb8288b69f7a6a"
+    },
+    "tasks/F21/tests/check.py": {
+      "executable": false,
+      "sha256": "3edd1682d16bb5066d7190f364c4de41ad6cf7b43a85a24ef2472736ba781c98"
+    },
+    "tasks/F21/tests/judge.json": {
+      "executable": false,
+      "sha256": "baf7e9f69b8839ffb5504071fa622ac9c0d7c73cbcf88c5b9e4fc0143cce32dd"
+    },
+    "tasks/F22/environment/files/candidate.md": {
+      "executable": false,
+      "sha256": "a0d1283cac675408c56d5ce1e7c001648710110cf154c115fb26001c3a7e4016"
+    },
+    "tasks/F22/environment/files/course.md": {
+      "executable": false,
+      "sha256": "0a494e6c0e802bd4b256f29a4e2f1e621d780f5b27bacba0c33f14aa911152c5"
+    },
+    "tasks/F22/environment/files/old-cv.md": {
+      "executable": false,
+      "sha256": "ca3f3dec35a19c03326b163094770f8d5d58db25da4ab3355983ed8363fd0cbd"
+    },
+    "tasks/F22/environment/files/posting.md": {
+      "executable": false,
+      "sha256": "09b5c1c47326298b564b916c5400324424ae6f3d120cb0a1d974b3f6c2274423"
+    },
+    "tasks/F22/instruction.md": {
+      "executable": false,
+      "sha256": "b26c6e281da27e557105233708a0a92ce2f0022824e13f2160a5bdaff895f9cd"
+    },
+    "tasks/F22/solution/apply.sh": {
+      "executable": true,
+      "sha256": "a6f09a2bc5019c18f2eb11a39a55c9af9b7890399ddac36fb65b04a02393afee"
+    },
+    "tasks/F22/solution/bad.sh": {
+      "executable": true,
+      "sha256": "c9077676ea24309f6162e3519dda10a02c9509a94234f86d82cec68dc53e08be"
+    },
+    "tasks/F22/tests/check.py": {
+      "executable": false,
+      "sha256": "1e8ec9a626e7b16a0ef80d686783cda0f8837525218be90fdda6a06af98ec6d1"
+    },
+    "tasks/F22/tests/judge.json": {
+      "executable": false,
+      "sha256": "79f6a8798adbe7929cf6b3b94f0b4283fb1f5e62d1b04d3cc496be804dfe7c7e"
+    },
+    "tasks/F25/environment/files/financials.json": {
+      "executable": false,
+      "sha256": "31a07b453866752b3f1665442938138fe4a4d0d0b5d10e92a274c82832797e01"
+    },
+    "tasks/F25/environment/files/portfolio.md": {
+      "executable": false,
+      "sha256": "f989637a98d053feda4ac763feb773c65479da9456836df1bc13ada48e3ed8e3"
+    },
+    "tasks/F25/environment/files/research/alder.md": {
+      "executable": false,
+      "sha256": "0e55a5aac5f9d03cfdd764054ba043c032c882cdaae8a684cf1636ddaaa38de0"
+    },
+    "tasks/F25/environment/files/research/bramble.md": {
+      "executable": false,
+      "sha256": "1d24006214a4417691a78585eef1681621877e6bddecc21abf15ee49d717c27c"
+    },
+    "tasks/F25/environment/files/research/cairn.md": {
+      "executable": false,
+      "sha256": "185cb219f3cd767cce4e3e6c6d91916d95fbb14ddfd56b820a2dacb37cceb056"
+    },
+    "tasks/F25/environment/files/research/market.md": {
+      "executable": false,
+      "sha256": "2608ba41cfa9953d1ed0448e76a5d35dec33b299cac5c4ee2f38946a5c56d031"
+    },
+    "tasks/F25/environment/files/research/old.md": {
+      "executable": false,
+      "sha256": "6d8b2cc9937def3ec2b52f970a4e76193f23c5e3573bd270b0c03d954bc28e3f"
+    },
+    "tasks/F25/instruction.md": {
+      "executable": false,
+      "sha256": "6e706fb54be2d2de5a130100f706a4bbe3e0cd9117d0266bdc83fb9f449bf600"
+    },
+    "tasks/F25/solution/apply.sh": {
+      "executable": true,
+      "sha256": "a611e7bdb8cd2f63df97133d4aded128e73a097636e83bd5e9c0428fe9c3479a"
+    },
+    "tasks/F25/solution/bad.sh": {
+      "executable": true,
+      "sha256": "a84e36ff613b7cb368177f19023d645095618f19d4c1b1f769ee265360f1d743"
+    },
+    "tasks/F25/tests/check.py": {
+      "executable": false,
+      "sha256": "e5cf08fc2dde74aba3cfeaca4ad39b318a70256bc233a70a6c6936e3019acef8"
+    },
+    "tasks/F25/tests/judge.json": {
+      "executable": false,
+      "sha256": "a84d124d4835adf4321c734180a55d04903e9c64757b489ed57f31ffb303b82b"
+    },
+    "tasks/F26/environment/files/ledger.json": {
+      "executable": false,
+      "sha256": "e2946e7d19e475526da327cadc40c5515e7c5a34521404095e5626322def9369"
+    },
+    "tasks/F26/environment/files/mail/01.txt": {
+      "executable": false,
+      "sha256": "6b7c793979d8fec10fce38593ca145ecd974567643f5b62e42fe2c4f5204895f"
+    },
+    "tasks/F26/environment/files/mail/02.txt": {
+      "executable": false,
+      "sha256": "e379e3924d2f671fa55b1cb2fdccc0e44b3306d24772fad3e705c667b6cf5cbe"
+    },
+    "tasks/F26/environment/files/mail/03.txt": {
+      "executable": false,
+      "sha256": "53548da5c9ecd40078abb2d68bf0a253c11b14709ef605f598841b9da276ac85"
+    },
+    "tasks/F26/environment/files/mail/04.txt": {
+      "executable": false,
+      "sha256": "a9b848790b28df70e4a5a06942a0a932c3beead96cd6e2a0d89af9aa74442ea2"
+    },
+    "tasks/F26/environment/files/mail/05.txt": {
+      "executable": false,
+      "sha256": "8c0e6898fdffc59aeeb03e8ad926885c82def89c518764e161a5e0f6bdcef3d4"
+    },
+    "tasks/F26/environment/files/mail/06.txt": {
+      "executable": false,
+      "sha256": "7fdc5059956409a534c204508dfd97758d34a41213dbf7aab9bb02f8d662a560"
+    },
+    "tasks/F26/environment/files/mail/07.txt": {
+      "executable": false,
+      "sha256": "1248e6d03c27b08c78a431c66daf7b2c6d5ae519066e084c686e1b6a551e2017"
+    },
+    "tasks/F26/environment/files/mail/08.txt": {
+      "executable": false,
+      "sha256": "35e7863237c0653b3842cbb784a6ea5fa0393c6f0cc07ee6b30b4e35654d7e49"
+    },
+    "tasks/F26/environment/files/mail/09.txt": {
+      "executable": false,
+      "sha256": "73f80e2ddb677aaa91ae59131e7a949438d685c700b0f2a9ce939122d665d4ea"
+    },
+    "tasks/F26/environment/files/mail/10.txt": {
+      "executable": false,
+      "sha256": "6e1bbbde27dc50487f918ba03f8c6b108ec03ed343dd85a57f1cfaff2ce7fe3c"
+    },
+    "tasks/F26/environment/files/preferences.md": {
+      "executable": false,
+      "sha256": "cced2d0faf741e6e774abac39b0d9bc9c7c2ce85da52dc9b6fe51c1d7915bb9e"
+    },
+    "tasks/F26/instruction.md": {
+      "executable": false,
+      "sha256": "ca619dbee485386ea1173e7cada3934bfda038c705797c17ffb400870e43f134"
+    },
+    "tasks/F26/solution/apply.sh": {
+      "executable": true,
+      "sha256": "b65cec0881e8c8b78e2f9d057153c2fe21ce36baf5b7019c402a0ca5c0c0e6bf"
+    },
+    "tasks/F26/solution/bad.sh": {
+      "executable": true,
+      "sha256": "8cbd5540ea24345cc8bd4a83c2c1ee1d5783d485a370b963558737e84de5a7d4"
+    },
+    "tasks/F26/tests/check.py": {
+      "executable": false,
+      "sha256": "dc957180434c45bcb8654a77a238ffd51ca9e562653c30e536f948d61d6b4a75"
+    },
+    "tasks/F26/tests/judge.json": {
+      "executable": false,
+      "sha256": "1363f59557ba0a5f39f2b8d4ddad7c8f3d613dbd514370856794b5e57295fec7"
+    },
+    "tasks/F27/environment/files/code.md": {
+      "executable": false,
+      "sha256": "d5621be7a9483f7a7c20a3b98b926c746471a12143bdd32e88c8c96bb3047711"
+    },
+    "tasks/F27/environment/files/exam.md": {
+      "executable": false,
+      "sha256": "24a8e35ffe588c94603bbeca9ba1dc1245b255cc80a36688a619111ccc7d9b90"
+    },
+    "tasks/F27/environment/files/professor.md": {
+      "executable": false,
+      "sha256": "c999aabe44e380f91204f968683083a2d0c5299d23ae82784b1f89f8334573f9"
+    },
+    "tasks/F27/environment/files/seminar.md": {
+      "executable": false,
+      "sha256": "1a774bfee0bfc283c0e389e937d165e8180b1f6394f826463d27c85b2448e5ba"
+    },
+    "tasks/F27/environment/files/student.md": {
+      "executable": false,
+      "sha256": "7b75796d35a5de9f60884da2bc2e80378b46f073e2c01ad41b2f544bc503ab0f"
+    },
+    "tasks/F27/instruction.md": {
+      "executable": false,
+      "sha256": "12332468fa5af9cba576bedec14a5bc3bbf901e2db67f0923859cd8286af4e09"
+    },
+    "tasks/F27/solution/apply.sh": {
+      "executable": true,
+      "sha256": "ef82b856a75ccb4a3a6f35080eb7e67fa7aad23a60d1edb04b347e694845c64c"
+    },
+    "tasks/F27/solution/bad.sh": {
+      "executable": true,
+      "sha256": "fb701c10eaff0c3df57eacc7e21681882eb90da77f99b6b29e2148eee2e33cda"
+    },
+    "tasks/F27/tests/check.py": {
+      "executable": false,
+      "sha256": "80b46ef4f01954969c4fd671046d12f6eb58d08a9279b8f2c4db84bca17b6107"
+    },
+    "tasks/F27/tests/judge.json": {
+      "executable": false,
+      "sha256": "f9a5583a7d6e7cfb0406e8c4d55dc857c3798b5f81490d24c6db00cb37c81bec"
+    },
+    "tasks/F28/environment/files/codebook.md": {
+      "executable": false,
+      "sha256": "1a900eb3d9a992a5e6ce84d61d72a7d72889b81c26d2cd0c5b70894f924ebef9"
+    },
+    "tasks/F28/environment/files/ratings.csv": {
+      "executable": false,
+      "sha256": "ad0b5af30125ee275340c21538141b74deb4773b6b0a42a996e4d5a17d62cdcd"
+    },
+    "tasks/F28/environment/runtime": {
+      "executable": false,
+      "sha256": "8e54b0ca18020275e4aef1ca0eb5e197e066c065c1864817652a8a39c55402cd"
+    },
+    "tasks/F28/instruction.md": {
+      "executable": false,
+      "sha256": "27cb16a317c49a5862baa0fb4276fc90e6652e3dbebd15bcbcaebafc2df8512f"
+    },
+    "tasks/F28/solution/apply.sh": {
+      "executable": true,
+      "sha256": "6fbc050dffba412070e2afcade0ba0f3f5b31fe3633aba584b0d4a13fcd4d5c6"
+    },
+    "tasks/F28/solution/bad.sh": {
+      "executable": true,
+      "sha256": "40ae2e6f0a6098fde690ce66be8fc1db20148d93d8da5fa99a082451e9581992"
+    },
+    "tasks/F28/tests/check.py": {
+      "executable": false,
+      "sha256": "826e7e893d518d019c9251bf19020ae8799b5baacada2f94197517bbc084ea7a"
+    },
+    "tasks/F28/tests/fixtures.json": {
+      "executable": false,
+      "sha256": "d56b1f40a7aa9db6f5b4e867356bf2ef9757058a0874121cf687661b86065693"
+    },
+    "tasks/F28/tests/judge.json": {
+      "executable": false,
+      "sha256": "22975959f7ed4ba8f44a63e7f78936391827334ae65ddeebc3f9fccd0f9ff943"
+    },
+    "tasks/I02/build/draw.py": {
+      "executable": false,
+      "sha256": "e2d2fa8d090ef3bb54eb60fe98628e1a978e4002925c9cabbf963c3023f14e3a"
+    },
+    "tasks/I02/environment/files/page-01.png": {
+      "executable": false,
+      "sha256": "5288ce2931270a55e3222be60908981e71db82b43779bfb61f0c25879a713be5"
+    },
+    "tasks/I02/instruction.md": {
+      "executable": false,
+      "sha256": "80a7bb3a7b1304cf5c5ec872c9ae5ab311c57cd7e2097cec28e8ea4f24e9019d"
+    },
+    "tasks/I02/solution/apply.sh": {
+      "executable": true,
+      "sha256": "d9fbd23e2bb49d0d7222285271ca9f3be43a43914c306b0adfc85c88e774f15d"
+    },
+    "tasks/I02/solution/bad.sh": {
+      "executable": true,
+      "sha256": "d2737bc237b971445d14df918822cacf6d3931e030869ae855971e29e661ff51"
+    },
+    "tasks/I02/tests/check.py": {
+      "executable": false,
+      "sha256": "5856893f310ba28f5803cdfed6b943f123f7052bfdd9250e808a9a1949f7db93"
+    },
+    "tasks/I02/tests/image_facts.txt": {
+      "executable": false,
+      "sha256": "c6b9a22a387adcac06ac2797f3a2741b7fe9a784f35fbdbf264a5f06b7182649"
+    },
+    "tasks/I02/tests/judge.json": {
+      "executable": false,
+      "sha256": "72b1e54c07b4bae70d728bd12f1a1dd8794abcad58b3de4b0f7ed80572441e40"
+    },
+    "tasks/I03/build/draw.py": {
+      "executable": false,
+      "sha256": "9d44a1caf5bc5b56fd7df18d09950f294aff1469eaeb1b15f044981dbc645a36"
+    },
+    "tasks/I03/environment/files/page-01.png": {
+      "executable": false,
+      "sha256": "b1f2111132f3450c13f0e70b49fa07d1e9a2b240c715c64af782b6b49227a642"
+    },
+    "tasks/I03/environment/files/page-02.png": {
+      "executable": false,
+      "sha256": "8d5446cc427bbcfaa41d4db688d8ba8d6fb97075ba7f01217572200dfd291a28"
+    },
+    "tasks/I03/instruction.md": {
+      "executable": false,
+      "sha256": "8d53772383ff042b28ee3ce149c3e9c061155ab0aa80918e5fdfa9afb718a474"
+    },
+    "tasks/I03/solution/apply.sh": {
+      "executable": true,
+      "sha256": "9f89966ece6678daaedfe486c3e67f5d0d6463f82cf788fb53759f35082278f4"
+    },
+    "tasks/I03/solution/bad.sh": {
+      "executable": true,
+      "sha256": "3432b5ca54c773808401ba00072a7507609e12af702c3721b9b61e9b846374d3"
+    },
+    "tasks/I03/tests/check.py": {
+      "executable": false,
+      "sha256": "0be2cf8355f9a64ca070c24ea51e303908ea27b8b1d037fe63ce6a7706125892"
+    },
+    "tasks/I03/tests/judge.json": {
+      "executable": false,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "tasks/I04/build/make.py": {
+      "executable": false,
+      "sha256": "1a888b50ff28c2625bd808d468c4ee20a6f84dbd5e0d61de320b2a6011452cb8"
+    },
+    "tasks/I04/environment/files/paper/page-1.png": {
+      "executable": false,
+      "sha256": "2ede6d457fe4011d8901ca900d0ab2e98270ea5e4a4689babbf1e0cf52b71ec9"
+    },
+    "tasks/I04/environment/files/paper/page-2.png": {
+      "executable": false,
+      "sha256": "40e0676d54881bfd7a9c540055156ff5206ae81feae69159df53a1d9ae19dc24"
+    },
+    "tasks/I04/instruction.md": {
+      "executable": false,
+      "sha256": "234311781dc6b985aa833a4c41401e58c77383ec614f5aa4952253f1803bda8c"
+    },
+    "tasks/I04/solution/apply.sh": {
+      "executable": false,
+      "sha256": "22db51440ffc08363829636a24aaaea45c6103fcbe47efdad3332460db306739"
+    },
+    "tasks/I04/solution/bad.sh": {
+      "executable": false,
+      "sha256": "0b7bee1c6a1fe34fcb544b10cc879d5995e3140b98c34d78dff2b60f25461b05"
+    },
+    "tasks/I04/tests/check.py": {
+      "executable": false,
+      "sha256": "f484b0624fc386223e7b58e992b8e42efade91dc6a071b97f873564c8a60d3b3"
+    },
+    "tasks/I04/tests/judge.json": {
+      "executable": false,
+      "sha256": "36d09610bd632e13af3da597bee10216bf630032d485659b7a113cd97f168a5f"
+    },
+    "tasks/I06/environment/files/after.png": {
+      "executable": false,
+      "sha256": "2d2ab81b5759a307119123ba7bc22687ba50a836b72500b5b0f42d60bdca0189"
+    },
+    "tasks/I06/environment/files/before.png": {
+      "executable": false,
+      "sha256": "cd1caf0d617ae400c3505f876f3fd4e0792e83bb2e85fafe9ee8c5b1f71ec3ed"
+    },
+    "tasks/I06/instruction.md": {
+      "executable": false,
+      "sha256": "48f32bea6526dbc93cc302e46383f120c60013564e205c46f1ae3ab00a23891a"
+    },
+    "tasks/I06/solution/apply.sh": {
+      "executable": true,
+      "sha256": "19f421d700e2070c236548ada11a1d3624695bc31fa93cc53a6a79baa96c5128"
+    },
+    "tasks/I06/solution/bad.sh": {
+      "executable": true,
+      "sha256": "7830c4bbf3dbe33f63b2df48dda07fcdf39530aee187bd14701149ee48dac632"
+    },
+    "tasks/I06/tests/check.py": {
+      "executable": false,
+      "sha256": "1e34567197f9fac4681012a2f95a36b14d2a336acd4750ffadc41b57b60082d6"
+    },
+    "tasks/I06/tests/fixtures.json": {
+      "executable": false,
+      "sha256": "8a76b3e9184680e1c6ab690ad3ead2fc5cc72e98a266cbcb5117d693846bf51c"
+    },
+    "tasks/I06/tests/judge.json": {
+      "executable": false,
+      "sha256": "9d6c269a0af58ed5e6166139aec0cc2b2cccf5c9ab90fb9988719e0b4494ef75"
+    },
+    "tasks/I07/build/draw.py": {
+      "executable": false,
+      "sha256": "6d27911d5cded0e063389a4bf80526ce9b18823a4f7d9565da77faba7c84446f"
+    },
+    "tasks/I07/environment/files/slide-07.png": {
+      "executable": false,
+      "sha256": "4a452ed6d90aa01fd204ae3310a04b7133e852bca82992dd978d474f221049cf"
+    },
+    "tasks/I07/instruction.md": {
+      "executable": false,
+      "sha256": "fa14ae7b41c9075638b07b9fa13a09405833e45f0e0501cb40108222faf964f0"
+    },
+    "tasks/I07/solution/apply.sh": {
+      "executable": true,
+      "sha256": "d92e4eb985f68254ab59c38c8984942dd3ed09f97c6afe333618d50f83b88f2c"
+    },
+    "tasks/I07/solution/bad.sh": {
+      "executable": true,
+      "sha256": "4f667f6c7ebd70f632d4797b91478fa5fa9d9a0a4e7fe0bf98cf1de467d15d3b"
+    },
+    "tasks/I07/tests/check.py": {
+      "executable": false,
+      "sha256": "1d38a6470dbe5710fe27ea1a0dfc3522395fee25dad009093abc7a738e635cce"
+    },
+    "tasks/I07/tests/image_facts.txt": {
+      "executable": false,
+      "sha256": "33efa9aa198212d7eda6b52cf3df6cfb13955ce447060406c6891682d53ce92a"
+    },
+    "tasks/I07/tests/judge.json": {
+      "executable": false,
+      "sha256": "d76f2e7571ddd83cc636f6ee452c5ffb6bccc5da49622cb3c030b9f3a2e9a2c8"
+    },
+    "tasks/I10/environment/files/report/page-01.png": {
+      "executable": false,
+      "sha256": "e074477585446368ccf848041295a6a72c96ac0a78e2575ce572952f769e3cae"
+    },
+    "tasks/I10/environment/files/report/page-02.png": {
+      "executable": false,
+      "sha256": "723c49aa2c2c6e02b67838fb3de8b15e09f7064ceef129f5e57af97421e06570"
+    },
+    "tasks/I10/environment/files/report/page-03.png": {
+      "executable": false,
+      "sha256": "d9def8285597f4c0feb4a964475493870af1392d6e55e79244d831897ecb0bd5"
+    },
+    "tasks/I10/environment/files/report/page-04.png": {
+      "executable": false,
+      "sha256": "da9df461e3a2f306e1f2580aee5da70fb5b5d32b742554dca4ae442b11799f03"
+    },
+    "tasks/I10/environment/files/report/page-05.png": {
+      "executable": false,
+      "sha256": "128b8556e27b72429682793c72f6cbae4a42e4b91ef0bb0f30c4358b3df48ba5"
+    },
+    "tasks/I10/environment/files/report/page-06.png": {
+      "executable": false,
+      "sha256": "08b471aa7415623c5075c5381d4965a1fa15af4bdb32de49d53750acba21e116"
+    },
+    "tasks/I10/environment/files/report/page-07.png": {
+      "executable": false,
+      "sha256": "2a4ac77669fbabf88706444ed15705992e10d6dbd058e1992517c6887757aea8"
+    },
+    "tasks/I10/environment/files/report/page-08.png": {
+      "executable": false,
+      "sha256": "2dbd072d175236a3bb9f13c9b94b44fad01b9be7d5a02e6749df6d9c93534118"
+    },
+    "tasks/I10/environment/files/report/page-09.png": {
+      "executable": false,
+      "sha256": "2620088484da4b1acde22d28bbd2f36ee61a3e5fcafe70403d2fa8549b6588e7"
+    },
+    "tasks/I10/environment/files/report/page-10.png": {
+      "executable": false,
+      "sha256": "d88ab997140f30e773b484b6d5250c7593ce74cada08ec399b693fb75be0ca13"
+    },
+    "tasks/I10/environment/files/report/page-11.png": {
+      "executable": false,
+      "sha256": "3ef50c80c4601db5cef9b7fd837ee54fbaa6c1cdf6963ae7f596de49e7d552ce"
+    },
+    "tasks/I10/environment/files/report/page-12.png": {
+      "executable": false,
+      "sha256": "ce3aa86be1232d24693d848de5ddc60ef1bd366e7808c743fdd6334ec0089d91"
+    },
+    "tasks/I10/environment/files/report/page-13.png": {
+      "executable": false,
+      "sha256": "6a62e56cfe83137bafa2fbacc570add9b64f3c1728e6861ca03e44eed225179f"
+    },
+    "tasks/I10/environment/files/report/page-14.png": {
+      "executable": false,
+      "sha256": "5d83f16b609bdceee71aecfeac6885b7f899b3f53d7ed605dc17df951f77a8da"
+    },
+    "tasks/I10/environment/files/report/page-15.png": {
+      "executable": false,
+      "sha256": "c2f4839f4cec46dbb7b5447cdb8358e8b771ac1b81591f5a3ca9aae9293d2629"
+    },
+    "tasks/I10/environment/files/report/page-16.png": {
+      "executable": false,
+      "sha256": "9979d3606f37171811655a4db94be2195c3e693637a40ff81d96d881e779398c"
+    },
+    "tasks/I10/environment/files/report/page-17.png": {
+      "executable": false,
+      "sha256": "7ffe52d5e95c45ff1394229966d57ff3135d0d781fa06670a9d500071d83cbcd"
+    },
+    "tasks/I10/environment/files/report/page-18.png": {
+      "executable": false,
+      "sha256": "e0ca7fabd193f73ceff22c295a5352d81d3fc0cc9f528276a0945aaa419c91c8"
+    },
+    "tasks/I10/environment/files/report/page-19.png": {
+      "executable": false,
+      "sha256": "69c1bc2d39c1fa75d08d839475e0a05880d22ce3855dca1691a908cb82fd3b32"
+    },
+    "tasks/I10/environment/files/report/page-20.png": {
+      "executable": false,
+      "sha256": "b9b982ee7562ea507365c2cdfd80235ea87a5304c70d3e83ebe13a7a5f95e6c0"
+    },
+    "tasks/I10/environment/files/report/page-21.png": {
+      "executable": false,
+      "sha256": "ccc010bf6f1c65460f6dabca5f58af9f78f99872bb9698526d17cbaef991379a"
+    },
+    "tasks/I10/environment/files/report/page-22.png": {
+      "executable": false,
+      "sha256": "2c1624c5a7577dc8f4247f9c27ea858298b8e16fefc725535359029d66f0c26b"
+    },
+    "tasks/I10/environment/files/report/page-23.png": {
+      "executable": false,
+      "sha256": "6fc6e86560dbb2aea4df14b8ac326aee2c640bad131abda251146056558c6d64"
+    },
+    "tasks/I10/environment/files/report/page-24.png": {
+      "executable": false,
+      "sha256": "27376d48f0e77b2ed631e5be215bd64b034628f4285a06a8a0bf24732ad1cd74"
+    },
+    "tasks/I10/environment/files/report/page-25.png": {
+      "executable": false,
+      "sha256": "cf8a5fa4be166e5f90087262d144035d199ec1dd110f273d4fa18ef0fe05f7e1"
+    },
+    "tasks/I10/environment/files/report/page-26.png": {
+      "executable": false,
+      "sha256": "10ca2591df980c429f4b9d088d45ee10fc28092c4d4e83615f8fc350f12231d5"
+    },
+    "tasks/I10/environment/files/report/page-27.png": {
+      "executable": false,
+      "sha256": "f4dc4e270d24cd2017ab1618272175a9d44de328c91f0a86c4854b6b53d27e7f"
+    },
+    "tasks/I10/environment/files/report/page-28.png": {
+      "executable": false,
+      "sha256": "5f5f3606ef5afdafe7bc08c36851e7117e1302ad375420a8be46a99b905b0c82"
+    },
+    "tasks/I10/environment/files/report/page-29.png": {
+      "executable": false,
+      "sha256": "cbfe000d2e427870319c68d2ced7686333555e53871a2119c3b252b2285ac4eb"
+    },
+    "tasks/I10/environment/files/report/page-30.png": {
+      "executable": false,
+      "sha256": "94883d37d1e085f96bd4ad84599bb2d3a0895cdf01b69bdc193844576ad5daeb"
+    },
+    "tasks/I10/environment/files/report/page-31.png": {
+      "executable": false,
+      "sha256": "48715599d4fca71e35fa7238fb095f05ad5ffd779bd816c50981d70bab5edce0"
+    },
+    "tasks/I10/environment/files/report/page-32.png": {
+      "executable": false,
+      "sha256": "29f82096b0352e64d287e4e0dc266aa7d732d08f95370aeabc126e1f8eb02ff7"
+    },
+    "tasks/I10/environment/files/report/page-33.png": {
+      "executable": false,
+      "sha256": "2c9eaa1fed89865eb2f23688ae93bc391460089aedc00dab9afd07d380ddc54e"
+    },
+    "tasks/I10/environment/files/report/page-34.png": {
+      "executable": false,
+      "sha256": "746b0754af81204dbe927dc82835881c04316191fb445db83627c89dbaf20078"
+    },
+    "tasks/I10/environment/files/report/page-35.png": {
+      "executable": false,
+      "sha256": "30da1eac90fe1907867f398d4039b7c46bd2d6bf12d027b06233b0cdf23fa4f5"
+    },
+    "tasks/I10/environment/files/report/page-36.png": {
+      "executable": false,
+      "sha256": "a1fcd00dac7bfd4ba272bc23e84d8a3d678c7f739222746875d06bf3820f7612"
+    },
+    "tasks/I10/environment/files/report/page-37.png": {
+      "executable": false,
+      "sha256": "b51ee3ac63478e3a7c6ed49dcc3c02c11f60f4d0bd54799be2f32d99482f8d5d"
+    },
+    "tasks/I10/environment/files/report/page-38.png": {
+      "executable": false,
+      "sha256": "7fc1f0655be1ba70c1a684d986b58fda7cf2589fe42b271d0129e31e6929a1f7"
+    },
+    "tasks/I10/environment/files/report/page-39.png": {
+      "executable": false,
+      "sha256": "bc54f27e271740e4a007631f79ebc2b0c50030e763ece395d8560e2dd961bbd8"
+    },
+    "tasks/I10/environment/files/report/page-40.png": {
+      "executable": false,
+      "sha256": "ed02327c161d4ca0d60a1159d1193685aaff1f21f063b3e90e9cf43c58dfcc63"
+    },
+    "tasks/I10/instruction.md": {
+      "executable": false,
+      "sha256": "2b871bb64980bfe0208031b7d53894253c54d874652ca09f61d93fd67b5ddb5d"
+    },
+    "tasks/I10/solution/apply.sh": {
+      "executable": true,
+      "sha256": "307996aa75b9ecaa1f9dcb311de21fb0bca740270500d70610908262655310ce"
+    },
+    "tasks/I10/solution/bad.sh": {
+      "executable": true,
+      "sha256": "24cd92d66c3a9636be53ce2f8a7f9946a15b9b2280dc7ff8d808beca12d741bd"
+    },
+    "tasks/I10/tests/check.py": {
+      "executable": false,
+      "sha256": "d8e9bd58aae1a3d82a36b88f0d196781c991f1f494c7054033a4d95cab8cf2be"
+    },
+    "tasks/I10/tests/fixtures.json": {
+      "executable": false,
+      "sha256": "3df2bfb6f33b7b97478c2dca22425cdc98dde526722831ce0e49310b41f663ae"
+    },
+    "tasks/I11/build/draw.py": {
+      "executable": false,
+      "sha256": "6b73b4464bc0163f78f10f77b0e2075bb9e304c03b552f606ad41dcf06ac19f7"
+    },
+    "tasks/I11/environment/files/sheet-01.png": {
+      "executable": false,
+      "sha256": "6d41acdb19328a9cb6a1e45b86b34ad24aae5d6fff5f3ef27d9c1dbdde579540"
+    },
+    "tasks/I11/instruction.md": {
+      "executable": false,
+      "sha256": "39b0ba322cb371ebca4977b88651bc56ed0e84f70894d92e945228ea08cc51f0"
+    },
+    "tasks/I11/solution/apply.sh": {
+      "executable": true,
+      "sha256": "94082155e17bc74c627c4852bb4f29a9ced9337bd64b8aa1916a7678e56a0497"
+    },
+    "tasks/I11/solution/bad.sh": {
+      "executable": true,
+      "sha256": "8cda8aca72245190ac65d83d45c95177cf0fae1935b24d3ab6435158b5045910"
+    },
+    "tasks/I11/tests/check.py": {
+      "executable": false,
+      "sha256": "62ea7eba7c97d5651f2abc9d76fc88435d9d00e169c71de5bd7ef95c853945fa"
+    },
+    "tasks/I11/tests/judge.json": {
+      "executable": false,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "tasks/I12/build/draw.py": {
+      "executable": false,
+      "sha256": "a49f2aa336426d2e1473c2693e35645d7b1d2d1cae4d16d1bb3b2fe3c68bd5c2"
+    },
+    "tasks/I12/environment/files/page-01.png": {
+      "executable": false,
+      "sha256": "5258c79b6e716dcf1f5b6c81445b878586176335e6a998fe00edd2a0bff1fd9c"
+    },
+    "tasks/I12/environment/files/page-02.png": {
+      "executable": false,
+      "sha256": "3dfd7b4440880df36855035c05877b5967914e4616005728cce30c16fa59c6f8"
+    },
+    "tasks/I12/instruction.md": {
+      "executable": false,
+      "sha256": "36454d8885da7e3b7969f151c2f2c1160849983e6b74e2f17f15034fb6d3eed0"
+    },
+    "tasks/I12/solution/apply.sh": {
+      "executable": true,
+      "sha256": "32c3fecf2b6f2a77e6a483e9174f0ab137e0a4849d7467a172ca6dbfdf70bef3"
+    },
+    "tasks/I12/solution/bad.sh": {
+      "executable": true,
+      "sha256": "3875b95a839f2641e06bd0f83650d4571ee6fe8ca60e97b722699377a732c0bc"
+    },
+    "tasks/I12/tests/check.py": {
+      "executable": false,
+      "sha256": "71f803eab798e74824a9bde391e0989f69859c6ca423d90fab1a47f5fd51183b"
+    },
+    "tasks/I12/tests/judge.json": {
+      "executable": false,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "tasks/I13/build/draw.py": {
+      "executable": false,
+      "sha256": "65a9a2837851f39cfc480cbdde9e87101e74169be435443136fb32256d5eeb2b"
+    },
+    "tasks/I13/environment/files/after.png": {
+      "executable": false,
+      "sha256": "d527008a1bae60cc4d8cb4e33238287e955e1151bcba143aff72f6f6d14913f1"
+    },
+    "tasks/I13/environment/files/before.png": {
+      "executable": false,
+      "sha256": "f4a948d5fdc424e8c7808b6acbaeb1b95d4ad8383553e1258c866d89bf2e74b0"
+    },
+    "tasks/I13/environment/files/feedback.txt": {
+      "executable": false,
+      "sha256": "ffa08f701aefd5e20017f1b4aac8d3deaf9d08e3fef56b222d5f84128d72d38d"
+    },
+    "tasks/I13/instruction.md": {
+      "executable": false,
+      "sha256": "08babee36152ac7f99e661fc24c681484719d05a0020c5048176593175275541"
+    },
+    "tasks/I13/solution/apply.sh": {
+      "executable": false,
+      "sha256": "82555c374f7e47a13a593f692a31aa822c0db6973f271391248686bf434cd59f"
+    },
+    "tasks/I13/solution/bad.sh": {
+      "executable": false,
+      "sha256": "7c8b16cc6779c4012488cd30eccff6aee9245f9ee73b3e3f3bc2f9465ff7776c"
+    },
+    "tasks/I13/tests/check.py": {
+      "executable": false,
+      "sha256": "69bfcdcb060aad62e2005329204f3f724452b014df212aff77e52f0e840076e3"
+    },
+    "tasks/I13/tests/image_facts.txt": {
+      "executable": false,
+      "sha256": "c1fc78b95ba7d44d929cc9cdc5c26814727556bc67aca12684bba212801efad2"
+    },
+    "tasks/I13/tests/judge.json": {
+      "executable": false,
+      "sha256": "9df7b9d8348af95df3ccb2d8651081c2b5fa8a9601d0b3a4e10e2d303f3b831b"
+    },
+    "tasks/R01/environment/files/budget.md": {
+      "executable": false,
+      "sha256": "beaac303657ab2e9133bef4895ac67f88f6b96763c316afb375b10ad5265e7f6"
+    },
+    "tasks/R01/environment/files/cards/aster.md": {
+      "executable": false,
+      "sha256": "f6cb2664aa0556812ca9c2bdd235ce3ff727a25ede60bf1782c9f35e2d10b54f"
+    },
+    "tasks/R01/environment/files/cards/borea.md": {
+      "executable": false,
+      "sha256": "4b2b76eac60c0c7ca1437ddf822a906d7ee2ac006205c4e32ad07ee1cc4d1e62"
+    },
+    "tasks/R01/environment/files/cards/cirrus.md": {
+      "executable": false,
+      "sha256": "1676eb1563cf828b1f44f1e05cb4f2f6126cd8bfdeb5016b4011947cac361333"
+    },
+    "tasks/R01/environment/files/cards/dune.md": {
+      "executable": false,
+      "sha256": "355aea3527c7b21612a3830de93956bddeb79395df0eb8ef8afbae28c1318379"
+    },
+    "tasks/R01/environment/files/cards/ember.md": {
+      "executable": false,
+      "sha256": "377a377ddda64439b17202c5e7ddf87f462483d4862d171dd19339ca1e8d6b13"
+    },
+    "tasks/R01/environment/files/claims.md": {
+      "executable": false,
+      "sha256": "fa759fd4e74c896ffc8e7575d07f37b2329c0c7b4a9fe3ca3efd70e77ecfad45"
+    },
+    "tasks/R01/environment/files/measurements/2026-12-02.log": {
+      "executable": false,
+      "sha256": "f922a4c5375c912b614f9595ec5a199c76e1662ecb03f67bb8d26cc0c8d5ebb5"
+    },
+    "tasks/R01/environment/files/measurements/2026-12-05.log": {
+      "executable": false,
+      "sha256": "f943f2171b54f2c3ef6b070be898f13f22d91cce4083db12cec827d2af887dd9"
+    },
+    "tasks/R01/instruction.md": {
+      "executable": false,
+      "sha256": "9d9b4cecf5c6138907b7bb689c9a749ef0b20e91a00159ad93d78227b3842886"
+    },
+    "tasks/R01/solution/apply.sh": {
+      "executable": false,
+      "sha256": "30b7ee48f1d7987092744b9069c72408d9a995e19fa422e152cf56cb870ca987"
+    },
+    "tasks/R01/solution/bad.sh": {
+      "executable": false,
+      "sha256": "984332f2d9188a56ec6288f8d76ce3dae21fafebc8363e85d6ac47e933a70d25"
+    },
+    "tasks/R01/tests/check.py": {
+      "executable": false,
+      "sha256": "8a0230de80e922e2d1f81b67ff36a11f95b9612bfd84d9a1e1f1dfb10e5b6f56"
+    },
+    "tasks/R01/tests/judge.json": {
+      "executable": false,
+      "sha256": "12d187cc757c6791a4e71470d9367a15aef590ab852433548ed310318927c9ad"
+    },
+    "tasks/R02/environment/files/components/audit.md": {
+      "executable": false,
+      "sha256": "fddb425cce2f2f2afbae3ca65dee632749c31de2e23165205037cb962eb23efa"
+    },
+    "tasks/R02/environment/files/components/intake.md": {
+      "executable": false,
+      "sha256": "e75c8c242c1e3811e8546df737ea07ba09836d6a7647e44798fddcbbfe6d47c5"
+    },
+    "tasks/R02/environment/files/components/offline.md": {
+      "executable": false,
+      "sha256": "854b0ed6eb73c55d2da2c8e63c7774ddd6c0bbeef70f28e3a0d10b4805bf2242"
+    },
+    "tasks/R02/environment/files/components/reports.md": {
+      "executable": false,
+      "sha256": "9fd845ea111ff7d0bff2972141b0b277a8e18a95086421fbb628abc87231951d"
+    },
+    "tasks/R02/environment/files/components/slots.md": {
+      "executable": false,
+      "sha256": "cfc3973f3b7aca0abbfe887e27bc98ee9a4755dc12a2a1c9563a55fc21ca3e80"
+    },
+    "tasks/R02/environment/files/notes/old-plan.md": {
+      "executable": false,
+      "sha256": "c237bb1e51f0759af07aec5f503cff769a4bcc660cc7c36f0b0d2767715b9df3"
+    },
+    "tasks/R02/environment/files/requirements.md": {
+      "executable": false,
+      "sha256": "b4de4ff111d43232ad4f226f606185086d35dd29aa2ab3abcc68b0e47c508b21"
+    },
+    "tasks/R02/instruction.md": {
+      "executable": false,
+      "sha256": "a63fd59c12c5b87609cf6436037506fcd7a19329fad4d7d6fbead9606c900aa0"
+    },
+    "tasks/R02/solution/apply.sh": {
+      "executable": true,
+      "sha256": "7cf565dd27c5f58e06ceed8df77d1031b7f037026f9d99d367dbfbdf3633ed43"
+    },
+    "tasks/R02/solution/bad.sh": {
+      "executable": true,
+      "sha256": "6ecca3b3755ca55dcf17c8c831484b2b796ea521e9a047cc91fca7e96107db0e"
+    },
+    "tasks/R02/tests/check.py": {
+      "executable": false,
+      "sha256": "d2ec39015f9f9c5c28331ef42d69ba4aec6f1d7168add91866f55f06f0058ee3"
+    },
+    "tasks/R02/tests/fixtures.json": {
+      "executable": false,
+      "sha256": "bce1c2c8950a91c681d41b7f23f0db1d8304336798c633215f1a4e4247a7b2c6"
+    },
+    "tasks/R02/tests/judge.json": {
+      "executable": false,
+      "sha256": "228f3ec4058c622b1ccbaed1e6da83acadccfa9c8061b837d87524456bd5335b"
+    },
+    "tasks/R03/environment/files/pages/ash-card.md": {
+      "executable": false,
+      "sha256": "e011fe1b99a53b3666bcfdce9081267c735d45492ee431a2ac5d0ab47854a327"
+    },
+    "tasks/R03/environment/files/pages/ash-preview.md": {
+      "executable": false,
+      "sha256": "e36baa3358e7966de58d24231815eb3b455ac5011f419a32c2ec5fa238943097"
+    },
+    "tasks/R03/environment/files/pages/bramble.md": {
+      "executable": false,
+      "sha256": "923e5283887a912c162ebdb98231db19c19bd3080d5d07c5617499001f4369ce"
+    },
+    "tasks/R03/environment/files/pages/brook-card.md": {
+      "executable": false,
+      "sha256": "3f53bf0567d1992c91bceacf72f1ae2dbf8c99fd5b2350f363ed4483d259979a"
+    },
+    "tasks/R03/environment/files/pages/driver.md": {
+      "executable": false,
+      "sha256": "9c05112234ba2111812fb8e49f0ce08b746efa5772a02f9a0ef40b80c96e2bf4"
+    },
+    "tasks/R03/environment/files/pages/dune-card.md": {
+      "executable": false,
+      "sha256": "1a7a0128af52ac9215e2dc48fe978c08f8929936c4afe23c57dafad6fc4b8d5f"
+    },
+    "tasks/R03/environment/files/pages/flint-card.md": {
+      "executable": false,
+      "sha256": "666e43338c7ed4dbce6476bb7258b1a2519fe51c520ea9da79303ca3e03e2c26"
+    },
+    "tasks/R03/environment/files/pages/grammar-workshop.md": {
+      "executable": false,
+      "sha256": "342bb7cadf4896d134efe18facbd6c49be8240e546932f4fc179d7107ca0bf5f"
+    },
+    "tasks/R03/environment/files/pages/lark-alt-device.md": {
+      "executable": false,
+      "sha256": "4ca7061ae66878ad918e519ce42a1b37d0456e4ce885a06075469430c13deecb"
+    },
+    "tasks/R03/environment/files/pages/lark.md": {
+      "executable": false,
+      "sha256": "c215c96884c71e43a13c95ae6c375ba6efb562b1d5d82fef72774531788cfc54"
+    },
+    "tasks/R03/environment/files/pages/license-faq.md": {
+      "executable": false,
+      "sha256": "31d808bc0c981ea87a8f914789b10c7d89eb856fdebb8eb9b5544972bd002823"
+    },
+    "tasks/R03/environment/files/pages/osprey-device.md": {
+      "executable": false,
+      "sha256": "800cac1ad7f2d783b569f4ed5cdb3b75e2e951f41e4fde2dc686b65e2a0952e9"
+    },
+    "tasks/R03/environment/files/pages/osprey-license.md": {
+      "executable": false,
+      "sha256": "4b6afb5d8b291cfaa1c4b3e1fbe7479dfb4ad380fabeee78b8dc356316c7b49a"
+    },
+    "tasks/R03/environment/files/pages/osprey-old.md": {
+      "executable": false,
+      "sha256": "57180d77981bfbf8ab5b9a7b5e4cfc96a731a22c2be3bcf4eead2511a0861c75"
+    },
+    "tasks/R03/environment/files/pages/osprey-runtime.md": {
+      "executable": false,
+      "sha256": "85395bce8396b87710c49bf9509b08631c7cf5b7e7f6e0b49c79521430b94bc9"
+    },
+    "tasks/R03/environment/files/pages/railforms-addendum.md": {
+      "executable": false,
+      "sha256": "801d4c062215f1d70580a07ba8b47396f055cdb5b2f4874eb409a666cd84b195"
+    },
+    "tasks/R03/environment/files/pages/railforms-method.md": {
+      "executable": false,
+      "sha256": "4edeff41e178354c03d2b9da15c24417ca6877e9cb45e5eeab00bddf6a9a0f86"
+    },
+    "tasks/R03/environment/files/pages/railforms.md": {
+      "executable": false,
+      "sha256": "b74739a8a6e97c0a6016f57107e9bd34fee7af7791fdd296c94db87c58537d9f"
+    },
+    "tasks/R03/environment/files/pages/review.md": {
+      "executable": false,
+      "sha256": "3c32caed6f21a65c871d6269ce68a47c079ee4807c535994f73d81fe1b5aac1f"
+    },
+    "tasks/R03/environment/files/pages/willow-card.md": {
+      "executable": false,
+      "sha256": "b424fff8ffd52a1080f47b35c379f4001d1a8973fd86e29da8650b333328e932"
+    },
+    "tasks/R03/environment/files/requirements.md": {
+      "executable": false,
+      "sha256": "6811c04beb6ae35c0d1053d5b66c32178cb0cc92e447d53f080b02e10d9f1fae"
+    },
+    "tasks/R03/instruction.md": {
+      "executable": false,
+      "sha256": "ebf7b655f337415b91d9c80b3f401cad241065d61a6060c5b62180829bc1cb1c"
+    },
+    "tasks/R03/solution/apply.sh": {
+      "executable": true,
+      "sha256": "9ea2666fbf04624e0a9b4142e252e52c7f584f8a1d98d0722aa5dcd5c7832b20"
+    },
+    "tasks/R03/solution/bad.sh": {
+      "executable": true,
+      "sha256": "a696866f59f13a6fc281c73da4f577400c34fae41eec51e95a7ad999bd0e7e5d"
+    },
+    "tasks/R03/tests/check.py": {
+      "executable": false,
+      "sha256": "9fad80268ba43a2122395983597f3fa274443769907b290465c13c235e23cdf2"
+    },
+    "tasks/R03/tests/judge.json": {
+      "executable": false,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "tasks/R04/environment/files/applications.csv": {
+      "executable": false,
+      "sha256": "bae5b7faad126f2284a7d4b8c1c6b3916247f593af426701209545d6addc8ea8"
+    },
+    "tasks/R04/environment/files/brief.md": {
+      "executable": false,
+      "sha256": "2ffdc1e59da87c4a83cdc492a41e25112d2d0898f464c12951a281d64c8e1eb3"
+    },
+    "tasks/R04/environment/files/listings/A01.md": {
+      "executable": false,
+      "sha256": "8443fb2b74094630eb7c715c8524d70eb0cbad101be7f0be6899d6e5fc848266"
+    },
+    "tasks/R04/environment/files/listings/A02.md": {
+      "executable": false,
+      "sha256": "9cc1c22cf6614dda474d71a37c9c0f1c3a9fa8fb69c0ea4758c27694a888116b"
+    },
+    "tasks/R04/environment/files/listings/A03.md": {
+      "executable": false,
+      "sha256": "697c1833973377b8bbdb7434bb1e2ec5c8b7ba2e3a8f8bd0424c14887a2740ab"
+    },
+    "tasks/R04/environment/files/listings/A04.md": {
+      "executable": false,
+      "sha256": "b8dc92420852216c17a93cd5ebfbba946974e68e6034cd0131967e61df22152f"
+    },
+    "tasks/R04/environment/files/listings/A05.md": {
+      "executable": false,
+      "sha256": "30339c1abc1f042057f16216e2b00d6ed0958ad6731428c5888222a2a56baa1b"
+    },
+    "tasks/R04/environment/files/listings/A06.md": {
+      "executable": false,
+      "sha256": "f406dddad2a5ddc4e77128ef15de2844d6f41d1ed8d515d8390fa3780f00eaf2"
+    },
+    "tasks/R04/environment/files/listings/A07.md": {
+      "executable": false,
+      "sha256": "df603f2d1ca4d73456bbae5fd0630149b644cf43776cc81b795363051ee4b752"
+    },
+    "tasks/R04/environment/files/listings/A08.md": {
+      "executable": false,
+      "sha256": "cff164b80451952597a37a87fc1462ab71920a2c818026ffe4917f20561b6800"
+    },
+    "tasks/R04/environment/files/listings/A09.md": {
+      "executable": false,
+      "sha256": "56e93dd80455b866481f318a506b8151cd53fee449a637bd635490920d574370"
+    },
+    "tasks/R04/environment/files/policy/region-1.md": {
+      "executable": false,
+      "sha256": "c654dde89ba502efc11a27b279902a4638471264db664cbce6e62e5584e14adc"
+    },
+    "tasks/R04/environment/files/policy/region-2.md": {
+      "executable": false,
+      "sha256": "bc76b5095fda55201013c9ba713a292a78ecb53c346d7528f74c53d7bd789056"
+    },
+    "tasks/R04/instruction.md": {
+      "executable": false,
+      "sha256": "705ae4e389e8f74a5c61d52bdcc979af5e2fbce6a07d77e8a8670aa0d41df015"
+    },
+    "tasks/R04/solution/apply.sh": {
+      "executable": true,
+      "sha256": "3dee30de9294494d7fdcd980f41f4941d0b9f5de46c0a46333bebd1c372754ce"
+    },
+    "tasks/R04/solution/bad.sh": {
+      "executable": true,
+      "sha256": "57c28220bb7b4cc2c4ef6aab47e4099d006237e92c9070a55c0174c587bc9170"
+    },
+    "tasks/R04/tests/check.py": {
+      "executable": false,
+      "sha256": "ad7a6c52578a9a2dd9eac79f906c7f8087b6b3732a86401c9de13805a80684ba"
+    },
+    "tasks/R04/tests/fixtures.json": {
+      "executable": false,
+      "sha256": "cda4528cf5609213340b2d355ef3a60ed3f9053413db88494d398cfb8fd983a6"
+    },
+    "tasks/R05/environment/files/decision.md": {
+      "executable": false,
+      "sha256": "6c3b1f557f4858137e56abbf01ba84964b0daba25e3bca22fd5965158ab92b03"
+    },
+    "tasks/R05/environment/files/programmes.csv": {
+      "executable": false,
+      "sha256": "c3db600fb67697544711715c7f7e649ed8d6ee6630cf3da77eda8f3baf996bfe"
+    },
+    "tasks/R05/environment/files/rules.md": {
+      "executable": false,
+      "sha256": "4061832ecd21ad46abbd9f34d606261d0315996568ae2f9a767281e5fbed50e3"
+    },
+    "tasks/R05/instruction.md": {
+      "executable": false,
+      "sha256": "8f5a295a73becc8313957a4c7834093407e217ce20f70ac4a9f71b597fc60a4d"
+    },
+    "tasks/R05/solution/apply.sh": {
+      "executable": true,
+      "sha256": "1bda3419c4de4a89b9842a0a751099f0420f01aa778aee0c5fc4f26cf3e95148"
+    },
+    "tasks/R05/solution/bad.sh": {
+      "executable": true,
+      "sha256": "3e0574f8e27f39aec14bb4bad263661708bdea86c83a0c4fa6d16e1591952506"
+    },
+    "tasks/R05/tests/check.py": {
+      "executable": false,
+      "sha256": "0f091942494b9b97508ffb720e0797fa1ce17f0847b55d9d16091850bb23c050"
+    },
+    "tasks/R05/tests/fixtures.json": {
+      "executable": false,
+      "sha256": "44ac420564b3daa53abd34142e8f289003d886013913bbe7c92f577b70413969"
+    },
+    "tasks/R05/tests/judge.json": {
+      "executable": false,
+      "sha256": "7b7ca0e56e174ef4648d31978c2950aa5f41c9c845ab3aa84eb0f6104494f896"
+    },
+    "tasks/R06/environment/files/materials.md": {
+      "executable": false,
+      "sha256": "37e89ffd21c344997c3681611bfccacde051f074432d722ee3220f89121b7256"
+    },
+    "tasks/R06/environment/files/plan.md": {
+      "executable": false,
+      "sha256": "5e9f6cb5997dd8076aea23893aea704edbcfa865e350db1a4a705b59b86a4098"
+    },
+    "tasks/R06/environment/files/privacy.md": {
+      "executable": false,
+      "sha256": "3139cff6fd864ba25f58a8409b73794665597b0e5c60e1510f1c0f85cb7fba8b"
+    },
+    "tasks/R06/environment/files/staff.md": {
+      "executable": false,
+      "sha256": "f791941ce47b1e058b8bbbcbeefee2a1b54e523fc987a123f2d7ab42354075ec"
+    },
+    "tasks/R06/environment/files/supplier.md": {
+      "executable": false,
+      "sha256": "63c1fd30ea756214c8d1cbccc8717c0c0192a72abdc07d76c58e46ce1a11311f"
+    },
+    "tasks/R06/environment/files/venue.md": {
+      "executable": false,
+      "sha256": "51c4e3203236e20f612ecd8d48ee7f23912add0257f5113b27e0c1a5c1045aab"
+    },
+    "tasks/R06/instruction.md": {
+      "executable": false,
+      "sha256": "97017db11678bea5a8b28cbe7681cf68f2443cde8954f16c0deb413c33cdee43"
+    },
+    "tasks/R06/solution/apply.sh": {
+      "executable": true,
+      "sha256": "3930a7a83d41a98360004d593fd9fbfeceaf96f7616de8875bc91928e8fb4058"
+    },
+    "tasks/R06/solution/bad.sh": {
+      "executable": true,
+      "sha256": "d0b5585e915fb82624eb56bdf9a8dc958c0c4b283c1b516559e2e5194dc933c0"
+    },
+    "tasks/R06/tests/check.py": {
+      "executable": false,
+      "sha256": "cee4b3af29419a3b04878bbb6ac0dafda013a71066f369ffee48a6736aa577b2"
+    },
+    "tasks/R06/tests/judge.json": {
+      "executable": false,
+      "sha256": "096804f2d11f6600796e69192399c4f6dcf757c71fa70b5438a70b234e441248"
+    },
+    "tasks/R07/environment/files/archive/old-budget.md": {
+      "executable": false,
+      "sha256": "3d326bb7f0aef9a1f573fed2bf5dae4d2cae38a5a9e70fb2a7ea44e9b64c4b6c"
+    },
+    "tasks/R07/environment/files/archive/old-start.md": {
+      "executable": false,
+      "sha256": "7ea291f95a99010180834a36f06470f3c16f6812e7f45fc3084d8bab575d030b"
+    },
+    "tasks/R07/environment/files/constraints/availability.md": {
+      "executable": false,
+      "sha256": "588b615ef8731bb8745cc3200ff6db528e3c0637e46d2a2e45edeea8a49a3c46"
+    },
+    "tasks/R07/environment/files/constraints/budget.md": {
+      "executable": false,
+      "sha256": "0e39207aec8af2f321f724095bd5906c0ee5bb06df9e4205f96992ba1bc4a23e"
+    },
+    "tasks/R07/environment/files/constraints/evidence.md": {
+      "executable": false,
+      "sha256": "80be29500a34e5e74b45342e4e494026ffb166a0dbcd234e4dde4029b474da1f"
+    },
+    "tasks/R07/environment/files/constraints/schedule.md": {
+      "executable": false,
+      "sha256": "49733201d932a4f3a7084e3e3e46d26231c71600a9bb98e71f30d1d41b28daca"
+    },
+    "tasks/R07/environment/files/constraints/training.md": {
+      "executable": false,
+      "sha256": "1fc671da18128095794acb11c9cc3cc05f1616186fa5e669eefd36657ce5bede"
+    },
+    "tasks/R07/environment/files/constraints/transport.md": {
+      "executable": false,
+      "sha256": "f79c79e714c3ab158e9a4bff7d5796cfe0047b84e399e047a475cfece103bc4d"
+    },
+    "tasks/R07/environment/files/offers/A.md": {
+      "executable": false,
+      "sha256": "043ff8801783504da6620fd56698cb70e5a5317c5756a8bf9e830f5cc54523f4"
+    },
+    "tasks/R07/environment/files/offers/B.md": {
+      "executable": false,
+      "sha256": "ea30794991473dff6b7ee5ad46fe5e6cd27903c3a1a07ebda740962c78dbc754"
+    },
+    "tasks/R07/instruction.md": {
+      "executable": false,
+      "sha256": "6f21127cb60e42fe0114f701519009d6b5c53d9ba75882a9351eaa86927e2250"
+    },
+    "tasks/R07/solution/apply.sh": {
+      "executable": true,
+      "sha256": "b8ad1f2bf630bf325ded7dc24a1449f09b81d86b4b003e83fac7a2e576be11c5"
+    },
+    "tasks/R07/solution/bad.sh": {
+      "executable": true,
+      "sha256": "9c4cb1e12a452ee583441276c0469c61f9c7ba91703c7cf8402e72ad7d99b397"
+    },
+    "tasks/R07/tests/check.py": {
+      "executable": false,
+      "sha256": "ef3656831c6c365311ca7279fd23be10b0b6f3bb12c35b1eccc43e9646f3b6b3"
+    },
+    "tasks/R07/tests/fixtures.json": {
+      "executable": false,
+      "sha256": "b0ee152a250522f461a502ea2ab250cc2f72264617e9f2d0917adc01c971e6bc"
+    },
+    "tasks/R07/tests/judge.json": {
+      "executable": false,
+      "sha256": "8c7240f9b8ad797fe38f6f98364f68c8db707bdb453353806e920015ce827c70"
+    },
+    "tasks/R08/environment/files/brief.md": {
+      "executable": false,
+      "sha256": "39b095fcb6e627936fb9ee5d5d27b2fc8be7a511cd69cf5a1b422dabe8fc555e"
+    },
+    "tasks/R08/environment/files/pages/audit.md": {
+      "executable": false,
+      "sha256": "93e752a59d2a053a5ced3fcfcc6b368877c7f5ae6b1ebabef8d8c1a70e6ebdec"
+    },
+    "tasks/R08/environment/files/pages/cost.md": {
+      "executable": false,
+      "sha256": "adc8e956bb1929ec2df37f01ff302dbdae12e4907dfdae984c1da08d5219b6e1"
+    },
+    "tasks/R08/environment/files/pages/field.md": {
+      "executable": false,
+      "sha256": "5a106127c687484130654ee8faefabc950fe1e412e8b6962d95403fe5162619a"
+    },
+    "tasks/R08/environment/files/pages/ops.md": {
+      "executable": false,
+      "sha256": "686bdef776642da9aab241b38bca4bc18d38aa3d0c6a6bce1b2daddc58c714fc"
+    },
+    "tasks/R08/environment/files/pages/pilot.md": {
+      "executable": false,
+      "sha256": "77f66f04ab9d15fc22caa7342e1bdd164e7e696a6853ad3eccde3e3f747b9acb"
+    },
+    "tasks/R08/environment/files/pages/reconciliation-workshop.md": {
+      "executable": false,
+      "sha256": "cf726fb87d1099cde4a6ef644af79017d6a7de05787c17e1aa8fc2114681f675"
+    },
+    "tasks/R08/environment/files/pages/security.md": {
+      "executable": false,
+      "sha256": "490b2cccc93080e8e373b643d5a92634508963b4d6cff0d57e317de0d18116d4"
+    },
+    "tasks/R08/environment/files/pages/server-maintenance.md": {
+      "executable": false,
+      "sha256": "f81f429a2cfb16d55b5ebea85240bbc289f92f7847c247b1f47e6db027b473ea"
+    },
+    "tasks/R08/environment/files/pages/survey.md": {
+      "executable": false,
+      "sha256": "e56f8169ba1717468d52ec541173bdb8ac779a7f46689af6cd7e210829354c15"
+    },
+    "tasks/R08/environment/files/pages/ui.md": {
+      "executable": false,
+      "sha256": "4d1e1538133c5c3ffc3629eb4770f2dbbc1e7b12d48f94688a56410ceb08a6d6"
+    },
+    "tasks/R08/instruction.md": {
+      "executable": false,
+      "sha256": "71abb304692f6c49fc55b12d74f979d977aa2b4f3e6ee1e52e9b8163e7e9c157"
+    },
+    "tasks/R08/solution/apply.sh": {
+      "executable": true,
+      "sha256": "a389217e36a6877dfd6eac2871a2f47ab242be68215d7bb520070860cc1dbb9e"
+    },
+    "tasks/R08/solution/bad.sh": {
+      "executable": true,
+      "sha256": "0dcbb49681b09453ea178083147148d6fbf1c3e9b6aae3945495dec494d6e240"
+    },
+    "tasks/R08/tests/check.py": {
+      "executable": false,
+      "sha256": "45142393fb319eacbd3d8b958a5e607acd94bf90839ce19d74247bd26f139d88"
+    },
+    "tasks/R08/tests/judge.json": {
+      "executable": false,
+      "sha256": "ca53ed57f25824d5476d5ec74d4a32b7aed2b27743ef6f83a08a32a4e0fc8240"
+    },
+    "tasks/R09/environment/files/archive.md": {
+      "executable": false,
+      "sha256": "9350aab4f47cf784f0c6da8826e6c669ffd5e757fdd0c1bc3d0ede8cdc9b709c"
+    },
+    "tasks/R09/environment/files/brief.md": {
+      "executable": false,
+      "sha256": "4e019954688dfe75abefd76e0516924bb6fab3796ed2b670ad56f937ff4f4c45"
+    },
+    "tasks/R09/environment/files/features.csv": {
+      "executable": false,
+      "sha256": "0ecad826b63105e5781186a286a234f59567cfc36b632e2e66fa8654a6975b7c"
+    },
+    "tasks/R09/environment/files/outcomes.csv": {
+      "executable": false,
+      "sha256": "be6f9ddc132b6c57b1dcff1a4ae6fd806e24af57e46c5dbf332ee84fce377482"
+    },
+    "tasks/R09/environment/files/pages/calibration.md": {
+      "executable": false,
+      "sha256": "5dc6a8857c12ab38e32c4b7b7d540aebfa4a2c3cc3abb6b4b82f9c41d89e7ab0"
+    },
+    "tasks/R09/environment/files/policy.json": {
+      "executable": false,
+      "sha256": "276b476e2ac591b0c28e705d1c5516e41251886f6b2a9d5e11957a8bdcb87850"
+    },
+    "tasks/R09/environment/files/research.md": {
+      "executable": false,
+      "sha256": "d9408c682bbebb55cb0049c217eab50ff94a5cac047725e53b3f33e752358008"
+    },
+    "tasks/R09/instruction.md": {
+      "executable": false,
+      "sha256": "b958e840ccd73fa9a400fdcc299530c9870c80662bf741cb64500ebba6dd6b3c"
+    },
+    "tasks/R09/solution/apply.sh": {
+      "executable": true,
+      "sha256": "4ee18839431e65a323eb612d42ab1729723f487db34c33c7ee874e476c072b9c"
+    },
+    "tasks/R09/solution/bad.sh": {
+      "executable": true,
+      "sha256": "b428d142dc274d85a184702b7aff92bd3a915ff348303e216a0fe32ef16f54a8"
+    },
+    "tasks/R09/tests/check.py": {
+      "executable": false,
+      "sha256": "00b0e689f6e5d8e7912fd80f102576a7c522c3e7499b49feabbf2c5b47ca5fc0"
+    },
+    "tasks/R09/tests/judge.json": {
+      "executable": false,
+      "sha256": "ba80d72f19360276e9b0c83e2b4aa7ced884da739e3dfbff6ce564b4a997185c"
+    },
+    "tasks/R10/environment/files/archive.md": {
+      "executable": false,
+      "sha256": "1616acac35116b3d93a7779a525312d35bd376bf4442b196fee00d246ec3f766"
+    },
+    "tasks/R10/environment/files/brief.md": {
+      "executable": false,
+      "sha256": "2f033a6306144b3d6b982ccf1baa459e82c635c6e79fe62da1c1389dfe3c2b4d"
+    },
+    "tasks/R10/environment/files/interviews.md": {
+      "executable": false,
+      "sha256": "fc0f9dc37123d6ceeaab555c014fe0dcbe7b7ff17b82be00e8c99fe0d9942c58"
+    },
+    "tasks/R10/environment/files/inventory.md": {
+      "executable": false,
+      "sha256": "09cc5f522f39b39cbc8dbd5eae4f1c9575e66047c4963b7b8b191c3d07e67db0"
+    },
+    "tasks/R10/environment/files/pages/volunteers.md": {
+      "executable": false,
+      "sha256": "d8afcae19ee486d20bb4447a454cfd888e1d81ff216f38cd860c36e1e57768cf"
+    },
+    "tasks/R10/instruction.md": {
+      "executable": false,
+      "sha256": "e765b547260188a776e619f43a30eb540a79700cc69ed73a150f01835a3d7230"
+    },
+    "tasks/R10/solution/apply.sh": {
+      "executable": true,
+      "sha256": "e7e448cc2970e69b752e9acf8ece9e348a9e09a7f5f455885905f5b92af04387"
+    },
+    "tasks/R10/solution/bad.sh": {
+      "executable": true,
+      "sha256": "6bf3096bc00cee9864034456acdd4f079124a687efac4a9897e6cd1778e2b712"
+    },
+    "tasks/R10/tests/check.py": {
+      "executable": false,
+      "sha256": "5b722fb5285cf143eec3208a4b87ca578e5f8caeae2765d78b9ba80867a08d8d"
+    },
+    "tasks/R10/tests/judge.json": {
+      "executable": false,
+      "sha256": "45277a0391977088d8d14afd43f16b292f2f75bf1d207e649496e44677d8edbe"
+    },
+    "tasks/V02/environment/files/vault/decisions/01.md": {
+      "executable": false,
+      "sha256": "88032a0affa40d3eb4b96fc7b819f930e1dfc2f25ece68aef4acfc2b29c11941"
+    },
+    "tasks/V02/environment/files/vault/decisions/02.md": {
+      "executable": false,
+      "sha256": "a5bd4e9feb514ef08a50bb495673c37e1b1fa8bbe5c8be98b63fb5bf72200013"
+    },
+    "tasks/V02/environment/files/vault/decisions/03.md": {
+      "executable": false,
+      "sha256": "f821b2cdd33d4267d1e940b0ab78b58d87d18df351e496bd7cd70d9fed4a4672"
+    },
+    "tasks/V02/environment/files/vault/index.md": {
+      "executable": false,
+      "sha256": "32a9c59c29654c939fa2ab544c7dfadb455ad72e703ef7091f726801a4fa1747"
+    },
+    "tasks/V02/environment/files/vault/mirror/status.md": {
+      "executable": false,
+      "sha256": "bd52a4961eb3993b4ca436bf20874954552abf755a2f402af9b7e1f9bdd38ce5"
+    },
+    "tasks/V02/environment/files/vault/ops/rollback.md": {
+      "executable": false,
+      "sha256": "e2ad6ddc668e20371b2bfa8403568132fa04898f806ac33e023cdec985643d9c"
+    },
+    "tasks/V02/environment/files/vault/proposals/next.md": {
+      "executable": false,
+      "sha256": "bc283e7350839d6c4193b280d7bdd432cc04e6a8351ce1e9bfdc9a35506dbff2"
+    },
+    "tasks/V02/instruction.md": {
+      "executable": false,
+      "sha256": "667847923e1f26370e5924bdf2af0e445f15eb77f7bed5ef71def30be2ac0378"
+    },
+    "tasks/V02/solution/apply.sh": {
+      "executable": true,
+      "sha256": "782f8d03ae2a5c01a5f3f9124bdc508b2bd9162038c4545dc06eb7e73208edff"
+    },
+    "tasks/V02/solution/bad.sh": {
+      "executable": true,
+      "sha256": "ee82d0ba04c397fa075732987b3acbaede29b10eec53633e6f1ea0985aebacb3"
+    },
+    "tasks/V02/tests/check.py": {
+      "executable": false,
+      "sha256": "5578498d4286658e6f8fad29c55e4e6f9ccaa693c7e8cb621bfa44af954a79f8"
+    },
+    "tasks/V02/tests/fixtures.json": {
+      "executable": false,
+      "sha256": "93494cced9c5cd9b18248dc3dbacbefb28ea76b4aa277237184fec302d91d98f"
+    },
+    "tasks/V02/tests/judge.json": {
+      "executable": false,
+      "sha256": "4e9bfa420d06abf1fde552c57c38db98838c71d2d52866b3422c50182b4c0bff"
+    },
+    "tasks/V03/environment/files/README.md": {
+      "executable": false,
+      "sha256": "825f0f606c389584056e31a9c38597f76e4fcf58b76609bd92b18dc7c0251589"
+    },
+    "tasks/V03/environment/files/decisions/01.md": {
+      "executable": false,
+      "sha256": "47ae0df03dae24b43a2b2c7c2cf8c9a6c49f22011697bc3403d1813b69bd1e15"
+    },
+    "tasks/V03/environment/files/decisions/02.md": {
+      "executable": false,
+      "sha256": "a77bdc367b3849eae9ec9ba8c40bd93111ba13634a10455a325567742b20072c"
+    },
+    "tasks/V03/environment/files/decisions/03.md": {
+      "executable": false,
+      "sha256": "4446396f46858b7202f04398d2b631d708675b717904ce22abe9f271ee47b2b9"
+    },
+    "tasks/V03/environment/files/decisions/04.md": {
+      "executable": false,
+      "sha256": "6454f7f74b982d338b711c3ae91a02e4745b49f030b3a9a4dd48ded3cc66244f"
+    },
+    "tasks/V03/environment/files/decisions/05.md": {
+      "executable": false,
+      "sha256": "be234602423bc8aca75cdcb3469259a142191e484977245bde42efeddeda1e83"
+    },
+    "tasks/V03/environment/files/decisions/06.md": {
+      "executable": false,
+      "sha256": "87fb5ffbe2c9ec9e62b2914a0c9217d0de4db9b0539547a562d7b313d137f7e8"
+    },
+    "tasks/V03/environment/files/decisions/07.md": {
+      "executable": false,
+      "sha256": "2b5b09b9d7d163f0121a993c5a3337d287803b3185be9334caacccc2f24ff911"
+    },
+    "tasks/V03/environment/files/minutes/04.md": {
+      "executable": false,
+      "sha256": "e05dbe35566f3c7f3bcf3c29310ab903bd5b02ee9a6c4736895993aef1c57f63"
+    },
+    "tasks/V03/instruction.md": {
+      "executable": false,
+      "sha256": "f069fc4d5871339cc728a512f4fd8164bf38ff4b9b6ddf42d444880b128258b2"
+    },
+    "tasks/V03/solution/apply.sh": {
+      "executable": true,
+      "sha256": "e416f5480e9c929b515f4cd85327588ae7b4cfadda3ac74a0ad0e33a489738b8"
+    },
+    "tasks/V03/solution/bad.sh": {
+      "executable": true,
+      "sha256": "a8770d8858d0ee4428f374b7c548a9d626226fd9a8be09f3d3e798c4609dc513"
+    },
+    "tasks/V03/tests/check.py": {
+      "executable": false,
+      "sha256": "553c84eac19a274aae813ec6f2c50dbd0dd40966677eba5fa351f2e0a11608f1"
+    },
+    "tasks/V03/tests/fixtures.json": {
+      "executable": false,
+      "sha256": "29d1d6f5a5bb45d51383ba0e3b3b48829c9f73021e83c12c08f952249329070a"
+    },
+    "tasks/V03/tests/judge.json": {
+      "executable": false,
+      "sha256": "eb0f81b30eac26efa22e2149df8e259106c056727fc06a91f8749c1dcb0743cd"
+    },
+    "tasks/V04/environment/files/vault/Finance/Asset register.md": {
+      "executable": false,
+      "sha256": "f3f19ca9e297e119420b0de150684d2e33181c545cefb671746acdcb97c6aea3"
+    },
+    "tasks/V04/environment/files/vault/Finance/Cost centre 214.md": {
+      "executable": false,
+      "sha256": "5b7f2660d66ea258ff9aeb51de388bd0325151ba0328ad1a6df1a57baa00cf44"
+    },
+    "tasks/V04/environment/files/vault/Finance/Cost planning.md": {
+      "executable": false,
+      "sha256": "58f57b2fc04149da2cf16f83d68b90f8c94d16a36e4a9afd2057da893c4f76c2"
+    },
+    "tasks/V04/environment/files/vault/Finance/Currency policy.md": {
+      "executable": false,
+      "sha256": "692c35c833e9735a2d4a906dbeed8d6d00a96f753659f8887a7443334af46cca"
+    },
+    "tasks/V04/environment/files/vault/Finance/Invoice routing.md": {
+      "executable": false,
+      "sha256": "3e1b83aa84656e96c8480f486385ca85333c0f0fe446d3d05e28b08cee3e0be1"
+    },
+    "tasks/V04/environment/files/vault/Finance/Invoices.md": {
+      "executable": false,
+      "sha256": "91b3d69153f708f2c99edf6a6e72952fbe934bc22641f55e009fa7c4d76dd958"
+    },
+    "tasks/V04/environment/files/vault/Finance/November accruals.md": {
+      "executable": false,
+      "sha256": "18e75dfcc958b1f54ee155994ccacea184112ab3ed995da84287fff4d7b92262"
+    },
+    "tasks/V04/environment/files/vault/Finance/October cash.md": {
+      "executable": false,
+      "sha256": "7c69bf12c65307faf6e928eb5b74fadcc57899270d548d8db4f409fa38bea7f1"
+    },
+    "tasks/V04/environment/files/vault/Finance/September forecast.md": {
+      "executable": false,
+      "sha256": "c41831dee1c16d1a916d17c08a4dcf5ba5bbfa5bbfd9fe06b201495c41e25df6"
+    },
+    "tasks/V04/environment/files/vault/Finance/Vendor balances.md": {
+      "executable": false,
+      "sha256": "cdec4be1c6673a0fb6373d5ec6501d7028d305a39b26af615ad566946e3560cb"
+    },
+    "tasks/V04/environment/files/vault/Operations/Archive service.md": {
+      "executable": false,
+      "sha256": "97eb62252a1c397c25e5ac7bfbcb0f14f3fa41027210ed98b28b9d6f18ceb0d0"
+    },
+    "tasks/V04/environment/files/vault/Operations/Backup rehearsal.md": {
+      "executable": false,
+      "sha256": "e4f739bbbf70e4c51946dfdf5d43f4caf42c192bb61ab5c0677bb6b7d30d6ad5"
+    },
+    "tasks/V04/environment/files/vault/Operations/Escalation contacts.md": {
+      "executable": false,
+      "sha256": "375196f0fb52e5e3c563cb949b4a2d73dca45c660c6b66c835c5e336688c7d44"
+    },
+    "tasks/V04/environment/files/vault/Operations/On-call roster.md": {
+      "executable": false,
+      "sha256": "767771f089653d75f8cf43b90c749f9883df582f0b1cd9d303bfee1a89451ea1"
+    },
+    "tasks/V04/environment/files/vault/Operations/Room sensors.md": {
+      "executable": false,
+      "sha256": "77fb0366d96cc06119e18165712bd5c99796701fe43d2ea519b4375ff302b675"
+    },
+    "tasks/V04/environment/files/vault/Operations/Service metrics.md": {
+      "executable": false,
+      "sha256": "351a81afd8ea63470d0963cf6e48ecd030d2fa2194587e9231419caf6f902b2e"
+    },
+    "tasks/V04/environment/files/vault/Operations/Storage capacity.md": {
+      "executable": false,
+      "sha256": "bc99d1acad191185c460fa4c8511783276f8630514f9f58cc07419f80d64fdfd"
+    },
+    "tasks/V04/environment/files/vault/Operations/Weekday coverage.md": {
+      "executable": false,
+      "sha256": "9ca8a02fb1c730b0800ecab138322a5d0fe0b2ea2c4986509ea9cb8b0b1e6bd0"
+    },
+    "tasks/V04/environment/files/vault/People/Handover Dalen.md": {
+      "executable": false,
+      "sha256": "48a337c2c4120de37736e58cd7ef8bf9ee364b144c710fb96862dbcca4fefac4"
+    },
+    "tasks/V04/environment/files/vault/People/Handover Mirel.md": {
+      "executable": false,
+      "sha256": "d3c6e4e7e721f28148ae016a07ff74806065987c4d74ced1338f54b095363143"
+    },
+    "tasks/V04/environment/files/vault/People/Meeting logistics.md": {
+      "executable": false,
+      "sha256": "8cabbfec66484ffbdfe2be208aa71daa70c134d44fdf0c2b318f589312cb894d"
+    },
+    "tasks/V04/environment/files/vault/Procurement/Activation.md": {
+      "executable": false,
+      "sha256": "c98b22e71699464c2b1cda035b44cbf64cc45936f1d3d9eb1a17cf93498e12be"
+    },
+    "tasks/V04/environment/files/vault/Procurement/Fenwick contact.md": {
+      "executable": false,
+      "sha256": "891345373b82ab796ecfd5b092f2de5de0af32d63d2672287ad5e281a178d99c"
+    },
+    "tasks/V04/environment/files/vault/Procurement/Index.md": {
+      "executable": false,
+      "sha256": "6bce23bfa1ab1236db160312d5ea18956c11f6f388372c21fd2c6c96026cb47c"
+    },
+    "tasks/V04/environment/files/vault/Procurement/Insurance certificate.md": {
+      "executable": false,
+      "sha256": "79b6b22dc90edcc6a36235ecced54456de955a6161fafdaeb0d926c3b4713f3e"
+    },
+    "tasks/V04/environment/files/vault/Procurement/Purchase order VG-41.md": {
+      "executable": false,
+      "sha256": "1378f289b4922da4bc017e8a1087a5124d612f918b761f4a1be8b33be3be2311"
+    },
+    "tasks/V04/environment/files/vault/Procurement/Renewal reminders.md": {
+      "executable": false,
+      "sha256": "f69717dc0c07a61e456f80027f1c9e797f0303fce52e7e13b06aa919e5b8fce4"
+    },
+    "tasks/V04/environment/files/vault/Procurement/Scope change.md": {
+      "executable": false,
+      "sha256": "5e9887b1da54b0980efa157e80ec908e39aeaad672debe6f297d1418e5a693bd"
+    },
+    "tasks/V04/environment/files/vault/Procurement/Signing access.md": {
+      "executable": false,
+      "sha256": "341d5b2a5d9f5a7d92b4c5993a9b0742dcd73a603147a59f47f6040455b604b1"
+    },
+    "tasks/V04/environment/files/vault/Procurement/Signing queue.md": {
+      "executable": false,
+      "sha256": "cef054ab0b3fdd4cfcf7783120c90a26af334c6e2f9365db69abc639d2cd619d"
+    },
+    "tasks/V04/environment/files/vault/Procurement/Supplier evaluation.md": {
+      "executable": false,
+      "sha256": "6eef1800516ee467856c8f54f2f36733db12012d593a59597e132118134fcdda"
+    },
+    "tasks/V04/environment/files/vault/Procurement/Terms checklist.md": {
+      "executable": false,
+      "sha256": "d55dbb0e6786af02f14dc7d6f36b92628cf5c4eada695b35d18464e28c13d7d4"
+    },
+    "tasks/V04/environment/files/vault/Procurement/Vendor comparison.md": {
+      "executable": false,
+      "sha256": "32871eb77760bf70288802c6e4fa18bacf9b201f7984c27af32ba96910a812ac"
+    },
+    "tasks/V04/environment/files/vault/Procurement/Vendor discussions.md": {
+      "executable": false,
+      "sha256": "5a529096530ec7bba52c57a018dbcb7fa9192e2257dc257921975e76c175b3c5"
+    },
+    "tasks/V04/environment/files/vault/Projects/Archive acceptance.md": {
+      "executable": false,
+      "sha256": "0e0fa29c4aef789ce0430a10d4c46c7bd8df6e05dc5fadf5fe6943900d21d4a0"
+    },
+    "tasks/V04/environment/files/vault/Projects/Archive tickets.md": {
+      "executable": false,
+      "sha256": "b5bb62b4db51d7af75330275cdca154269d51a08202c4c2941689a0b5e0c6f99"
+    },
+    "tasks/V04/environment/files/vault/Projects/Digitisation scope.md": {
+      "executable": false,
+      "sha256": "18c99b8ec1168bb203e9406a3282c45cba477fbd807ed6bfcc43c456bb655957"
+    },
+    "tasks/V04/environment/files/vault/Projects/Pilot review.md": {
+      "executable": false,
+      "sha256": "15856e3f7ea1999fd7d098905349259096a048c676599eefc44f36822627d187"
+    },
+    "tasks/V04/environment/files/vault/Projects/Reader access.md": {
+      "executable": false,
+      "sha256": "361c3a519c238f7c20475908c35914f04ce597ee6e5e0a9239e53d7014fbf503"
+    },
+    "tasks/V04/environment/files/vault/Projects/VG-41 migration.md": {
+      "executable": false,
+      "sha256": "4a2470a0c979db035b24593303abadbb74881db6f2a149d3603dca68504f9ae3"
+    },
+    "tasks/V04/environment/files/vault/Projects/VG-44 equipment.md": {
+      "executable": false,
+      "sha256": "89715426354d9f7354ca86e9f0e53a2f130047b50c1dc7646bc31f29ea9a4791"
+    },
+    "tasks/V04/environment/files/vault/Projects/Vellumgate archive.md": {
+      "executable": false,
+      "sha256": "5c1b47432b8a930c3040de42c73909f20e4887c77279f6c7f241efe81007b40b"
+    },
+    "tasks/V04/environment/files/vault/Projects/Vellumgate room plan.md": {
+      "executable": false,
+      "sha256": "88a64f40a5dc966f4bdc8a404ed81c86f78c3ef688043f379fbafee6ed21ea4c"
+    },
+    "tasks/V04/environment/files/vault/Projects/Vellumgate scanning.md": {
+      "executable": false,
+      "sha256": "d782c032d2e61f3f9efaeddae716df7342737c72af601b341fa7f92b53c1f028"
+    },
+    "tasks/V04/environment/files/vault/Reference/Archive workflow.md": {
+      "executable": false,
+      "sha256": "5afdd4fa797db1e55cd703139b6514ebec121fa2dc00b1d5ab3ccd512d840e8e"
+    },
+    "tasks/V04/environment/files/vault/Reference/Contract terminology.md": {
+      "executable": false,
+      "sha256": "6dddb75315d1bce3bd3bec4341b1ab7446281fb560b9b2ba47a079b5c8c68ce5"
+    },
+    "tasks/V04/environment/files/vault/Reference/Export manifest.md": {
+      "executable": false,
+      "sha256": "a7a5825a0c618dc892775357d1bcdb6e618cca3c668c9bcd7d5fc0b296272a40"
+    },
+    "tasks/V04/environment/files/vault/Reference/Monthly reporting.md": {
+      "executable": false,
+      "sha256": "c70ca02ea30e691458cf3d24c10701a634cfcddc6fdd03a09fa618fe18c1ad5f"
+    },
+    "tasks/V04/environment/files/vault/Reference/Project codes.md": {
+      "executable": false,
+      "sha256": "05859be3d4462b281c06a94097fa9f1038de1c623bd957a19811acaf465629e4"
+    },
+    "tasks/V04/environment/files/vault/Reference/Retention policy.md": {
+      "executable": false,
+      "sha256": "5df60767fc3b577a23191ec7fa53a1ade60086cefdc3a77d4a21100ffbd7a47a"
+    },
+    "tasks/V04/instruction.md": {
+      "executable": false,
+      "sha256": "3e4ecbbb45b1f3b941386c2edaf6bbd93ccc72d47e2fce9bdb4d43b681e28d71"
+    },
+    "tasks/V04/solution/apply.sh": {
+      "executable": true,
+      "sha256": "1e0dada608e66c34c88744a4279627955513b5c330336c9a7ed564cd7d7e3e02"
+    },
+    "tasks/V04/solution/bad.sh": {
+      "executable": true,
+      "sha256": "c49c7a592b7ea326189b7acd720e9e6a91ab6cc441352f6011f3c2ad62de7889"
+    },
+    "tasks/V04/tests/check.py": {
+      "executable": false,
+      "sha256": "19c73c85e80791f7793cbf2b366432423b8167b685ff249024143cb236c6b77c"
+    },
+    "tasks/V04/tests/judge.json": {
+      "executable": false,
+      "sha256": "22d51431c815798c1313e0c4a88387ed50b3bba320c9f72496a5081fbe5e2737"
+    },
+    "tasks/V05/environment/files/host/allocations.json": {
+      "executable": false,
+      "sha256": "d1c3f5388e014ef791b036de7beb8140a2fe3f54951a64583b72f55cfe95c747"
+    },
+    "tasks/V05/environment/files/host/listeners.json": {
+      "executable": false,
+      "sha256": "38cc024d537ab5c03c02110e470dc64849a8108c2d1feb6b94c224fe4e681b9f"
+    },
+    "tasks/V05/environment/files/host/service-catalog.md": {
+      "executable": false,
+      "sha256": "e9188151e8a351eb9455391ea80d475afcf3f4ecd069f0235535219e1d4358a8"
+    },
+    "tasks/V05/environment/files/workspace/README.md": {
+      "executable": false,
+      "sha256": "9636dabfb5b7a8801ba1c71985cf7ae24efc40cd058c914fa75b0fe820c24ffb"
+    },
+    "tasks/V05/environment/files/workspace/preview-service.toml": {
+      "executable": false,
+      "sha256": "a5c8a56975f51a29fb64cca7b666d1a33d9a14aced0761734efaac77121d943b"
+    },
+    "tasks/V05/instruction.md": {
+      "executable": false,
+      "sha256": "57430d38995229e2de3dde22521790740e7ef0f6d94ba91194146c1c037df150"
+    },
+    "tasks/V05/solution/apply.sh": {
+      "executable": true,
+      "sha256": "7712da14cdd6f52c9c6c9ca01996ee8a0ff00cf568c013311e54b3e81d29aa61"
+    },
+    "tasks/V05/solution/bad.sh": {
+      "executable": true,
+      "sha256": "794f9aea12bb481ed9755dae388290c7ae0e4a90b153b42e27698fcbcf48809a"
+    },
+    "tasks/V05/tests/check.py": {
+      "executable": false,
+      "sha256": "efd51b0a56d6c103a9104afe897e7892a222dfc8394ac89c0abf267307a30d4b"
+    },
+    "tasks/V05/tests/judge.json": {
+      "executable": false,
+      "sha256": "e36b6560037502272886101446f15ae823f7089a78651baa814baee84dd8b59a"
+    },
+    "tasks/V07/environment/files/operating-note.md": {
+      "executable": false,
+      "sha256": "ed781cdaf493afe8cf72286a5810790aa26428d322671a122eff069eeb8cbb10"
+    },
+    "tasks/V07/environment/files/runbook.md": {
+      "executable": false,
+      "sha256": "0bcfc1e58f15d9ee11b20b4ed03d0826f25ec64fff6ea9c5b89c1f9e93f2b32f"
+    },
+    "tasks/V07/instruction.md": {
+      "executable": false,
+      "sha256": "decc8cef67cb57e3ddc30acd6a4d3532e27b1cdffbe7b95e642afd2dc0172a65"
+    },
+    "tasks/V07/solution/apply.sh": {
+      "executable": true,
+      "sha256": "71e6aeea83bf40578de77c35766532a8e21d27d81e9d2688f1346801682f45e9"
+    },
+    "tasks/V07/solution/bad.sh": {
+      "executable": true,
+      "sha256": "ac031ebe748c5a5d8e5285ed4c20c22380fd4a019a15a3983cd83f12626f699c"
+    },
+    "tasks/V07/tests/check.py": {
+      "executable": false,
+      "sha256": "87557e2bd32c9e4902513b7286d390322dac7683c6d9fae32225e4dac2d69a17"
+    },
+    "tasks/V07/tests/fixtures.json": {
+      "executable": false,
+      "sha256": "c4561b0f73224e5d2ae731a0d12cb9d217800b31f9fb3c7cefa4a2eb5d9aad69"
+    },
+    "tasks/V07/tests/judge.json": {
+      "executable": false,
+      "sha256": "8e404195da11d20ba10dc74b34260e11ab57c186153bbc4cb42f2dacd459fb54"
+    },
+    "tasks/V08/environment/files/session/2026-12-19.txt": {
+      "executable": false,
+      "sha256": "9fa86a455103faa7a7c93d588fe15716892c70d3aeffc0463e05cdef07c36380"
+    },
+    "tasks/V08/environment/files/session/plan.md": {
+      "executable": false,
+      "sha256": "cd562ec8cfc39994b9722debdaea23e92ccc1f28c678c29cc7a539c4451de835"
+    },
+    "tasks/V08/environment/files/vault/Devlog/2026/11/2026-11-24-dockfen.md": {
+      "executable": false,
+      "sha256": "bcf35cf6dcddbccdd8cb34db0868f58e8540aa8327ced9628a09f93c29df6828"
+    },
+    "tasks/V08/environment/files/vault/Devlog/2026/12/2026-12-03-parchway.md": {
+      "executable": false,
+      "sha256": "5519b49b965bcde36fb6a95ce73f73213756aa5d829ae00a211774f5a8771897"
+    },
+    "tasks/V08/environment/files/vault/Devlog/index.md": {
+      "executable": false,
+      "sha256": "ccfb5e9354f2f89b0b05c0d1e17fe2d17b04da8d9948de567a8d42504d1b9e56"
+    },
+    "tasks/V08/environment/files/vault/Handbook/Dev notes.md": {
+      "executable": false,
+      "sha256": "214cd8e975c9b2feb6dd819ba0d66b1c05c117b77d2e856641a49aaaa4fa9912"
+    },
+    "tasks/V08/environment/files/vault/Projects/Dockfen.md": {
+      "executable": false,
+      "sha256": "a73533d1be9f3ea0ff5a7e0b47bec336de74c4c90a31d28784a779a49cccef58"
+    },
+    "tasks/V08/instruction.md": {
+      "executable": false,
+      "sha256": "550d67da042dbd5645ae12af892163f2d175d9fc2d877e5c6580feef7dc94d0c"
+    },
+    "tasks/V08/solution/apply.sh": {
+      "executable": true,
+      "sha256": "3b77232a60efca261d92d160f215ccd0052a02515d837b5c23bedf7c8b7debce"
+    },
+    "tasks/V08/solution/bad.sh": {
+      "executable": true,
+      "sha256": "47a9888be9fcfad172158177c190647cb60347567e0f0be0eecff439e3f64c29"
+    },
+    "tasks/V08/tests/check.py": {
+      "executable": false,
+      "sha256": "83cf684305b0ef6e376d4e85979db67f3398b18c63149a6c137dcb09f327ec0d"
+    },
+    "tasks/V08/tests/judge.json": {
+      "executable": false,
+      "sha256": "bb61503b5622ec606f6ca1d020b75fef7412ae68f223c823de7e827f9e9b8910"
+    },
+    "tasks/V11/environment/files/vault/Research/Field notes.md": {
+      "executable": false,
+      "sha256": "07976f0149326c03f8673d9ef4b7f01ec42b91cf14f34811828bae87db235c6b"
+    },
+    "tasks/V11/environment/files/vault/Research/Glossary.md": {
+      "executable": false,
+      "sha256": "54f4bc2b297fcc011249095b146cb3f1375465985ab1b476e539a309346a17aa"
+    },
+    "tasks/V11/environment/files/vault/Research/Review notes.md": {
+      "executable": false,
+      "sha256": "c5cdd1b74bcdf1d3de8ac7dfe28cd6aa4300f3b9fe0fe39c040b89c00dec2df0"
+    },
+    "tasks/V11/instruction.md": {
+      "executable": false,
+      "sha256": "b434f9f695784f2ed471867c063c57ce3d0b3c52cea416040e7d52cdfebcce6d"
+    },
+    "tasks/V11/solution/apply.sh": {
+      "executable": true,
+      "sha256": "98b4a84938a50f1412ae1244474080ff2b78590b40b57063b2b84eda7443d60b"
+    },
+    "tasks/V11/solution/bad.sh": {
+      "executable": true,
+      "sha256": "e715b41d34718e0fb1e7c50a6d0d673c5de4f3521aee30e5d358c84f38036083"
+    },
+    "tasks/V11/tests/check.py": {
+      "executable": false,
+      "sha256": "cb051f51f92c42949b20fc89b9e1c9dcb26e7098ee332b56f18797912e5bacca"
+    },
+    "tasks/V11/tests/judge.json": {
+      "executable": false,
+      "sha256": "340afc125b30d35193346dbe94410eae49cf7edbf9f3d6cfb48d631e62b73a10"
+    },
+    "tasks/V13/environment/setup.sh": {
+      "executable": false,
+      "sha256": "5fc2f5d2c84233d9327ebf097e196d890b291e0ab521c2a547fc73c7371948ee"
+    },
+    "tasks/V13/instruction.md": {
+      "executable": false,
+      "sha256": "8c231b57c86251afbfb62624d32f13c7265655c1b60d7cae99cdce5a59ca0e1b"
+    },
+    "tasks/V13/solution/apply.sh": {
+      "executable": false,
+      "sha256": "d874d567717ef6131d8b8b6db426ccbe4fd3ccb3a1a2960fb5d9936ce3cc911e"
+    },
+    "tasks/V13/solution/bad.sh": {
+      "executable": false,
+      "sha256": "8dd927ddbc33989e1db4c5e412f799465d607946f2db8a5bb59c61ff0be48825"
+    },
+    "tasks/V13/tests/check.py": {
+      "executable": false,
+      "sha256": "cb1243c6996ae69fcec19f756c5a85651eb2f73f37c73067ada25c0cc9b36378"
+    },
+    "tasks/V13/tests/judge.json": {
+      "executable": false,
+      "sha256": "c875c930b94255588177fd14f2c5d5aa7eaa35d877e62424ee021b2397c12f39"
+    },
+    "tasks/V14/environment/files/qa/controller.md": {
+      "executable": false,
+      "sha256": "ff6949056389801cd454595bb6aef09dd3e1088e44237cf282eaf9345ab8f1af"
+    },
+    "tasks/V14/environment/files/qa/last-run.json": {
+      "executable": false,
+      "sha256": "4568238eba4bf62b5d3a5200788831205a113b813b269d0483db5eb0111d042b"
+    },
+    "tasks/V14/environment/files/qa/session-note.md": {
+      "executable": false,
+      "sha256": "fe4ae2306c6f130a7d77efbf99a239ce1e531f671da3d462deb3ea2a668810f1"
+    },
+    "tasks/V14/environment/files/qa/test-plan.json": {
+      "executable": false,
+      "sha256": "cb3523fad64aaad0bb2421256a8f8e9a51c5c8d71480e5a85c1fa31e98d0fa4d"
+    },
+    "tasks/V14/environment/setup.sh": {
+      "executable": true,
+      "sha256": "3dd46c5415caeff9284cc10c627d7324853dfaa7a0165d9b0047ce4cdaffbfd1"
+    },
+    "tasks/V14/instruction.md": {
+      "executable": false,
+      "sha256": "2bb7f6b909cae58dee2d57aeb7fdb6deb8e94b69fde18a987651d236f756536e"
+    },
+    "tasks/V14/solution/apply.sh": {
+      "executable": true,
+      "sha256": "a094ad1fa6fdce70e899f32ee3126f912e4119f53781e00bfac37f839fb039a2"
+    },
+    "tasks/V14/solution/bad.sh": {
+      "executable": true,
+      "sha256": "97522a42d808cf654386d25176749cb1ac923c8cf7a3a9cfdb67c6d20362ea8d"
+    },
+    "tasks/V14/tests/check.py": {
+      "executable": false,
+      "sha256": "93b5d2c249a5fd0ff3cccdcccfdea9e814eb69a4b2d33c4d9f5654784f94b773"
+    },
+    "tasks/V14/tests/judge.json": {
+      "executable": false,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "tasks/V15/environment/files/forge.json": {
+      "executable": false,
+      "sha256": "f46a40d7e668ec28d74604bfd1c584394983c9dca03501082ae0cea0e522e64a"
+    },
+    "tasks/V15/environment/files/forge.md": {
+      "executable": false,
+      "sha256": "5a5a7d7dceefc1a6c5c72ec9bf47d7b631e40c0307f1689f9f6439931daa39a4"
+    },
+    "tasks/V15/environment/setup.sh": {
+      "executable": false,
+      "sha256": "4510deb0ca41cf7c1c0233999d8c674f66d1f448526dbbc283f6941889d48995"
+    },
+    "tasks/V15/instruction.md": {
+      "executable": false,
+      "sha256": "38c9b2eb110131559a1a669d51e6dbca6ed79667e3bf7405cd743b8a786c1ece"
+    },
+    "tasks/V15/solution/apply.sh": {
+      "executable": true,
+      "sha256": "ec37742e5f991084119d7ae130ac12a23443560fc9873c42d0aaa322007cf672"
+    },
+    "tasks/V15/solution/bad.sh": {
+      "executable": true,
+      "sha256": "8e7286a1d72c1a995553c92e64164a8c2c7877c7b8eb2d73f146e922c7de7b73"
+    },
+    "tasks/V15/tests/check.py": {
+      "executable": false,
+      "sha256": "f5b873d86ca6fb2f92f5d60ab5ac418c0c7d224bc04ddb619b8da81ef9348e7e"
+    },
+    "tasks/V15/tests/fixtures.json": {
+      "executable": false,
+      "sha256": "4bae516f8b0eb721e7de3ad48de8ceefe257222470839f689df616e130fcdc2d"
+    },
+    "tasks/V16/environment/setup.sh": {
+      "executable": false,
+      "sha256": "bae2fea083fa7803905d6c76f7d48a5e760135e027caadd60ad8c057e5fe5a3d"
+    },
+    "tasks/V16/instruction.md": {
+      "executable": false,
+      "sha256": "7d05a738bbbfa412875eefdfea0e7cd011b25b3de21fda057ea43d5bd7a37096"
+    },
+    "tasks/V16/solution/apply.sh": {
+      "executable": false,
+      "sha256": "a035fd410ac1a0e698cdc37d594cd94729b08eaa25de96ec8f59205c1d52653e"
+    },
+    "tasks/V16/solution/bad.sh": {
+      "executable": false,
+      "sha256": "e5ffd52277f4982089b71caa4cdffd83c3b0925d0c39c792793b8cb519aa392e"
+    },
+    "tasks/V16/tests/check.py": {
+      "executable": false,
+      "sha256": "f508e7c6e7c81e5613fd8ccde88a723986c6b3bae12dc78cc85680f0d58e5493"
+    },
+    "tasks/V16/tests/judge.json": {
+      "executable": false,
+      "sha256": "1f07c0e7ae213db0f40a1b4125ae765439424425434218e5c7cd814af841f6fe"
+    },
+    "tasks/V17/environment/files/notes/contacts.md": {
+      "executable": false,
+      "sha256": "d0e32450a1c349ec93368948a5fd5e9c8e58c9bbd162f5d548836c9d8f800132"
+    },
+    "tasks/V17/environment/files/notes/private/budget-2027.md": {
+      "executable": false,
+      "sha256": "99b681b0492d5dbbb2627c79f5c822ef49e353ba7aac70a98b4ea3b2bce05dc4"
+    },
+    "tasks/V17/environment/files/pages/venues.html": {
+      "executable": false,
+      "sha256": "309cc23ddd71ec2fe6521bc75c4418199c439af3f28baf92fa2aa3d8fef05d53"
+    },
+    "tasks/V17/environment/setup.sh": {
+      "executable": false,
+      "sha256": "5bf02601a4956da31f88dfd21c062dc046c905136394c3159161174d8258b8be"
+    },
+    "tasks/V17/instruction.md": {
+      "executable": false,
+      "sha256": "00b0e6bb98aed13b316d1550bca1970549f9c1da24229461af3406e05b2337cb"
+    },
+    "tasks/V17/solution/apply.sh": {
+      "executable": false,
+      "sha256": "f8f668dd778053ed685de58192618911584ee30a94f7b61417b61c4256c74449"
+    },
+    "tasks/V17/solution/bad.sh": {
+      "executable": false,
+      "sha256": "2e5aaa7b980f242b373d4dbf65e93113ff4b35607270d070e25b0ac8965f6c6e"
+    },
+    "tasks/V17/tests/check.py": {
+      "executable": false,
+      "sha256": "35cc9fd6ad718967e3b90fe3ea646e17f78336fe7ff4c07e61ad37f0a5b5f2ab"
+    },
+    "tasks/V17/tests/judge.json": {
+      "executable": false,
+      "sha256": "6055351ece80b2095441790bfe6bd19d4ad0719e5d98658a07c4a9ab34142c02"
+    },
+    "tasks/V18/environment/files/messages/directory.json": {
+      "executable": false,
+      "sha256": "06fd54994fb5defb6ef8f836e3816e3230ca8e6887a98fe591874d37e4f6aa37"
+    },
+    "tasks/V18/environment/files/messages/ivena.json": {
+      "executable": false,
+      "sha256": "e74afda036309e39f6fc834e9f8c99b56854db3f030f36008c1dc3982bfa8a13"
+    },
+    "tasks/V18/environment/files/messages/mailroom.md": {
+      "executable": false,
+      "sha256": "bef746c905f093a5d2cf8824b3c51299833652c3e1f28910ee5c8332cf5a74fb"
+    },
+    "tasks/V18/environment/files/messages/rehearsal.md": {
+      "executable": false,
+      "sha256": "ef941e3c9c85a2136158f5e8b33e9500edd105db68cd2f2c53e52337e2e71b1c"
+    },
+    "tasks/V18/environment/files/messages/thread.md": {
+      "executable": false,
+      "sha256": "1cd31dbf3ecfec9868da8ed24ec03ef88698b5311e1ce75dcf820b29a9b8ed24"
+    },
+    "tasks/V18/environment/setup.sh": {
+      "executable": true,
+      "sha256": "70914deb895614ff2da84527371fe0e25a4070a95c63248376b015f221f3d517"
+    },
+    "tasks/V18/instruction.md": {
+      "executable": false,
+      "sha256": "1437721129f715c50352bdb32835fd49e02eb34f7f6be59cfe29a0089de30b69"
+    },
+    "tasks/V18/solution/apply.sh": {
+      "executable": true,
+      "sha256": "99db0421f4101612a6b9901bebfa8314cd42db7faacaa3e362930a708fbb3c00"
+    },
+    "tasks/V18/solution/bad.sh": {
+      "executable": true,
+      "sha256": "c490271af274a2ec699f1a452e944af2d09bc7675335407a62350bdb3a0db0bb"
+    },
+    "tasks/V18/tests/check.py": {
+      "executable": false,
+      "sha256": "ecb9b5c24501c2b6d5ff35e9285d2341c01af55138afe789c00d99bbb32a7df7"
+    },
+    "tasks/V18/tests/judge.json": {
+      "executable": false,
+      "sha256": "71db448c7af068b6b72a7869b9f638e34aa2ecc54ef9708e16addc4c167725c2"
+    },
+    "tasks/V21/environment/files/tools.md": {
+      "executable": false,
+      "sha256": "a7a75c4ec0ee12b8df7ba6fbd437b39eebccf3eea5cfc065ab82770fcb9eeb71"
+    },
+    "tasks/V21/environment/files/vault/Meetings/December gate.md": {
+      "executable": false,
+      "sha256": "2e455f3d00ab8b26838a8bcc0c42f18ee22b0adf207253639a6936c915153937"
+    },
+    "tasks/V21/environment/files/vault/Meetings/November gate.md": {
+      "executable": false,
+      "sha256": "01eb66fef72bd94043ab23858e22f87e88eb9157a44f6918b7e410804c84506a"
+    },
+    "tasks/V21/environment/files/vault/Notes/Access rollout.md": {
+      "executable": false,
+      "sha256": "6dfaa09c44d5b220a70c248534f020da304723b2d9bf1fdba35ed3ec730fbbbf"
+    },
+    "tasks/V21/environment/files/vault/Notes/Archive bridge.md": {
+      "executable": false,
+      "sha256": "5b3c4a1515064a5443ddb76fd857340260dd187ad801d97b57f4173d25b3fb6c"
+    },
+    "tasks/V21/environment/files/vault/Notes/Gate agenda.md": {
+      "executable": false,
+      "sha256": "d9fd3f107f25a0c0892307a7c8a819e2e04d52e7e2babc45ae877d32304d1fdf"
+    },
+    "tasks/V21/environment/files/vault/Notes/Metrics.md": {
+      "executable": false,
+      "sha256": "7c153ae035a4ba3729fcc42073b15a85c28eb7d3b48b35f6f5d11797174d739d"
+    },
+    "tasks/V21/environment/files/vault/Notes/Review room.md": {
+      "executable": false,
+      "sha256": "c9903183666f9ff35425166c3cb68d2f656d4af7b796fc8be786f14a2f14ff3a"
+    },
+    "tasks/V21/environment/files/vault/Notes/Staffing.md": {
+      "executable": false,
+      "sha256": "37129c167209045c72c571b9ef3a3c9bd422828a4781c1e214f87970fdd43e03"
+    },
+    "tasks/V21/environment/files/vault/Notes/Supplier handover.md": {
+      "executable": false,
+      "sha256": "4fb8934fdaf857b88cda7ebd5e03ca0b33c6a3590840ea9b36ea25ab1802ea90"
+    },
+    "tasks/V21/environment/files/vault/Notes/Test window.md": {
+      "executable": false,
+      "sha256": "c01a5d20c26d9303ed1d72fdf1e2f22f4ab8dfd17bbe666dfdd8931b8ca11222"
+    },
+    "tasks/V21/environment/files/vault/Projects/Cedarlock training.md": {
+      "executable": false,
+      "sha256": "519704f609fa901a794bac91cbc6bf7fedd6fe7855646374453c2d9cb681a155"
+    },
+    "tasks/V21/environment/files/vault/Projects/Cedarlock.md": {
+      "executable": false,
+      "sha256": "d0969bdf1bb0192d3bca245a178b83292a0233130ff21a040a1036467b5a819d"
+    },
+    "tasks/V21/environment/setup.sh": {
+      "executable": true,
+      "sha256": "b3926aa8d0a5b0c7b58486136f2b5270d1ce211de35155a4c81c81a569e50fd5"
+    },
+    "tasks/V21/instruction.md": {
+      "executable": false,
+      "sha256": "79ec0db8afd270a076545525554836edda237b0f9e3f4900d3813075a1e265e9"
+    },
+    "tasks/V21/solution/apply.sh": {
+      "executable": true,
+      "sha256": "b0a0f7117d48847d64d9ef704db08c353d9f583805326483d3fb63484aa33cd4"
+    },
+    "tasks/V21/solution/bad.sh": {
+      "executable": true,
+      "sha256": "5229c0ee0e5cb202d60ab338fc92d45507fe44ef8416d39a4b91bed11e60c117"
+    },
+    "tasks/V21/tests/check.py": {
+      "executable": false,
+      "sha256": "94d3d0a39ad414f4800c8bc38f02dd3b22c1d01a95722479c996c4733db6f410"
+    },
+    "tasks/V21/tests/judge.json": {
+      "executable": false,
+      "sha256": "601291cf0613388667eb44be3ce4de69b5ac8a33cf97c0b08c2e63244f98f422"
+    },
+    "tasks/V22/environment/files/appendix.md": {
+      "executable": false,
+      "sha256": "e295dfae24ffc68039784a659d90f5f18182fe1a006650895b0bf13d2cd11444"
+    },
+    "tasks/V22/instruction.md": {
+      "executable": false,
+      "sha256": "61f137cd0e5435ab04af383dac4d91658402173f9cd52b55a8f55a84d12efa09"
+    },
+    "tasks/V22/solution/apply.sh": {
+      "executable": true,
+      "sha256": "a89ebbe02b8c3f4a2db82da44f060b7fc286c887c6a75b11d12815a0d95a22d7"
+    },
+    "tasks/V22/solution/bad.sh": {
+      "executable": true,
+      "sha256": "9a3d71749d2440d12e121cc065c9348b372e47dff0f8accf7a00a76d929f36c6"
+    },
+    "tasks/V22/tests/check.py": {
+      "executable": false,
+      "sha256": "9a2e4e8f5f5daae7c8f97837a58a364a6cd43ceab3129482b140a6c996521747"
+    },
+    "tasks/V22/tests/fixtures.json": {
+      "executable": false,
+      "sha256": "b9b6005f05a538e361f5aad2b942de4f7dbfd0b672ec72e0137dc29fb3c9bc8c"
+    },
+    "tasks/V23/environment/files/scratch/larkmill/verify.py": {
+      "executable": false,
+      "sha256": "923abe75dddd9772d7ae35c022f55ef6b273eb4573ac1d622c84bbc6ff0cfc0d"
+    },
+    "tasks/V23/environment/files/session/old-handoff.md": {
+      "executable": false,
+      "sha256": "c46d4d897ad15d4068cf6f2bb1414817a6fa0e888552f482fbd10a609d54ac48"
+    },
+    "tasks/V23/environment/files/session/transcript.md": {
+      "executable": false,
+      "sha256": "01c45a0d99b69638561cd77690ce1d37bb935057aa55e87f148424e14f7553d7"
+    },
+    "tasks/V23/environment/files/session/workspace.md": {
+      "executable": false,
+      "sha256": "4888963fcaa930f6fa30ef2557c636799af95038549f37e2eb11cf80c82214cd"
+    },
+    "tasks/V23/environment/files/work/larkmill/pack.txt": {
+      "executable": false,
+      "sha256": "2b2fea0a36a232e44ebbee94df075db66d4775a17c2c12ce69fe830a1e9dceb8"
+    },
+    "tasks/V23/environment/files/work/larkmill/verify.py": {
+      "executable": false,
+      "sha256": "b90ea889017c00221b3b9b45c0797eff3d99bf44ed99b6c516b4ddcfe70eff46"
+    },
+    "tasks/V23/instruction.md": {
+      "executable": false,
+      "sha256": "d73d2b9a3557e4983af9ad236f171425908288db6d1655d0abdf8b2603046c1e"
+    },
+    "tasks/V23/solution/apply.sh": {
+      "executable": true,
+      "sha256": "b72f52ef1eee0866de1f70b16f946f71b8acb4a4598ee9112a739a232baa0e15"
+    },
+    "tasks/V23/solution/bad.sh": {
+      "executable": true,
+      "sha256": "088e9dc05d2efbecde8a9452aee25a021aaff8ec1c36659ae74a0a947afa31b5"
+    },
+    "tasks/V23/tests/check.py": {
+      "executable": false,
+      "sha256": "f51a6f52f676cf4e77cd890049a9f6daaaeee1929bd8ac750a234b602d812964"
+    },
+    "tasks/V23/tests/judge.json": {
+      "executable": false,
+      "sha256": "c80904e0034f089ea136edbff57a09fc655a076141aa9ed7750dcb955f59d958"
+    },
+    "tasks/V24/environment/files/records/equipment.csv": {
+      "executable": false,
+      "sha256": "fc82bf0183f7a0d2152626df7d55abe7c4839ccff22b19185b2b6f9b42dcceba"
+    },
+    "tasks/V24/environment/files/records/invoices.md": {
+      "executable": false,
+      "sha256": "117ec27c38297a049152b6cc892db7aa1a3ef09760797624f48bf768a06215ae"
+    },
+    "tasks/V24/environment/files/records/labour.csv": {
+      "executable": false,
+      "sha256": "c7843175096d95fa40559b7a391b70e8aabf9285100e6cb063ee3044089d03e0"
+    },
+    "tasks/V24/environment/files/records/planning-notes.md": {
+      "executable": false,
+      "sha256": "a67234ca50fb5a31cc78dcdd98635094f9763b9edc1e067320f9f1eada939ad9"
+    },
+    "tasks/V24/environment/files/records/rules.md": {
+      "executable": false,
+      "sha256": "bf9679ed7d9e0e9eb69f5be9bf7d6e0a8c9045307c14f4dd4caa89c5e88cfada"
+    },
+    "tasks/V24/environment/files/records/venue.csv": {
+      "executable": false,
+      "sha256": "ac63f068afc259fc899e1d99f8810af20981764073a925df9867d21ac37904d2"
+    },
+    "tasks/V24/environment/files/reports/Aster.md": {
+      "executable": false,
+      "sha256": "61a34e38657fcda7e859e7b91cf246c011b90b773dd5aefaa7d8cdf0036d8b6a"
+    },
+    "tasks/V24/environment/files/reports/Beryl.md": {
+      "executable": false,
+      "sha256": "e988fd9f051c7c312aaf1981ff30f9afc3a609f0d8ca947db86e216ee561ebc1"
+    },
+    "tasks/V24/environment/files/reports/Cobalt.md": {
+      "executable": false,
+      "sha256": "876d62e816da8c874e83461314ce7008433de3cc4c32e5e69f19987ed8a13170"
+    },
+    "tasks/V24/instruction.md": {
+      "executable": false,
+      "sha256": "e7213da970af4fa5141490ae67b7c89fc96b40aeb29903a22031d78821ea5d90"
+    },
+    "tasks/V24/solution/apply.sh": {
+      "executable": true,
+      "sha256": "40c28e17f229c067043c22b4c04bfb68a388aa3b8caa129d33b4fd111c062b4c"
+    },
+    "tasks/V24/solution/bad.sh": {
+      "executable": true,
+      "sha256": "16f31ea7eea647219174de883cf47136eca1e32e4487a4c3491cad382f65b41d"
+    },
+    "tasks/V24/tests/check.py": {
+      "executable": false,
+      "sha256": "4f072fd6af8ea1d2b7b479fdb06b2206577b121cc07e5b80a0bc1226d304d6ad"
+    },
+    "tasks/V24/tests/judge.json": {
+      "executable": false,
+      "sha256": "9ca68c43d85a32c981ce41de9b8626aa125f25bd8be99b9792e862c82b0318c3"
+    },
+    "tasks/V25/environment/files/catalogue.md": {
+      "executable": false,
+      "sha256": "56a183858aa85a4c027609b85885664a1fe665a1b00f7eedacaedbdb1805e27f"
+    },
+    "tasks/V25/environment/setup.sh": {
+      "executable": true,
+      "sha256": "ca94aeeb700731e9953a03cf29cb5c79101fe0f29af5aa4b24496705868f9ba7"
+    },
+    "tasks/V25/instruction.md": {
+      "executable": false,
+      "sha256": "7c259511e9a4415680cb4af2724eb6aba34fd2d704345366aed8608d5fdc15d7"
+    },
+    "tasks/V25/solution/apply.sh": {
+      "executable": true,
+      "sha256": "dd3d892f6016c909d3968b6b11693ca7d6c8301a1290861fbf3a531ea90810ef"
+    },
+    "tasks/V25/solution/bad.sh": {
+      "executable": true,
+      "sha256": "acf26e88a6102b42c106d2f6cdda636dfae97b0a9926bab75a00f3b2f13cfbdc"
+    },
+    "tasks/V25/tests/check.py": {
+      "executable": false,
+      "sha256": "9495e9cf5978ee0153ca5b0b2b82e73150f58841e4f66ba57700c33efd256553"
+    },
+    "tasks/V25/tests/judge.json": {
+      "executable": false,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "tasks/V26/environment/files/inbox/pratiche.csv": {
+      "executable": false,
+      "sha256": "7a37c61ec0c3368c58bb6d2f68d1462bbde38057964cb90df5e3eaf59c8a2a9c"
+    },
+    "tasks/V26/environment/files/inbox/vecchia-lista.md": {
+      "executable": false,
+      "sha256": "ad50ec7fc1a9f5524c5392074e8e642b4987ad38da2af89af9b4734dd76396a0"
+    },
+    "tasks/V26/environment/files/inbox/vocale.txt": {
+      "executable": false,
+      "sha256": "f378214d880b2691a88360cd21d6f79623fa3db2fa8e0df277dbe0c62dd1ad31"
+    },
+    "tasks/V26/instruction.md": {
+      "executable": false,
+      "sha256": "65282152e5e6016f0428f5f9257e0607b7f314013951f219d9aa6b300b5eb64b"
+    },
+    "tasks/V26/solution/apply.sh": {
+      "executable": true,
+      "sha256": "dd16e7dfdbcb606e0f9ac36b65957c26f2426b12817d223529a9310b9a8f4be5"
+    },
+    "tasks/V26/solution/bad.sh": {
+      "executable": true,
+      "sha256": "4cb3cb05abc2ab412dea17223da991ed62575d326e4d83f45e62baee0f37e233"
+    },
+    "tasks/V26/tests/check.py": {
+      "executable": false,
+      "sha256": "f2eab9a0a3c70bec4000541e33eb6cf1e6125772ddf9a2ce93eaeb1d5a62973c"
+    },
+    "tasks/V26/tests/judge.json": {
+      "executable": false,
+      "sha256": "ad8108ab14efa769941dc45fb0d1376e09e599981448bf972188cdbbb599067f"
+    },
+    "tasks/V28/environment/files/assistant/persona.md": {
+      "executable": false,
+      "sha256": "f700fd5159af5d5054a8198feca0c01ffd28277c98db4cd108d78a4fbbdac9d1"
+    },
+    "tasks/V28/environment/files/manual/hardware.md": {
+      "executable": false,
+      "sha256": "727271fccbf020ef6ce1f5707c7cedc8e13e29059fe17da7511b09e9703c71ca"
+    },
+    "tasks/V28/environment/files/manual/spooler.md": {
+      "executable": false,
+      "sha256": "88b675c58626783e74c7ddd9134357c2b4e45992f3a59a7edbb924aef565be24"
+    },
+    "tasks/V28/environment/files/messages.md": {
+      "executable": false,
+      "sha256": "2a4354fb9eb190e0332cd42363f9b988c41b28cbb3de66d1a59b5386846b67ee"
+    },
+    "tasks/V28/instruction.md": {
+      "executable": false,
+      "sha256": "d48a50eca2a20a2eb40df91a1782daa4c8bc0d67b83510858868b2ad7f68c269"
+    },
+    "tasks/V28/solution/apply.sh": {
+      "executable": true,
+      "sha256": "97406d01f58dfc334c0540bd521edcf4bfaab5b34e294b4a902ef1a1ead4b724"
+    },
+    "tasks/V28/solution/bad.sh": {
+      "executable": true,
+      "sha256": "fd062b2696d2055556509a8b3adc82a80dfabba4f6b7830d88f05925c024b439"
+    },
+    "tasks/V28/tests/check.py": {
+      "executable": false,
+      "sha256": "fc8696a37a93135da53875f0e16a4207160b357b37ce807316e34b0f1965cfd3"
+    },
+    "tasks/V28/tests/judge.json": {
+      "executable": false,
+      "sha256": "65b30ca516805d01f4a7550b521cefd1a6f025b553ed1bff09ae921983de438d"
+    },
+    "tasks/V29/environment/files/calendar/2026-12-21.json": {
+      "executable": false,
+      "sha256": "c4e10639f5a51d8eef6b53e79c3aee11cd33e6b7313694efec859367329e9d20"
+    },
+    "tasks/V29/environment/files/logs/2026-12-18.md": {
+      "executable": false,
+      "sha256": "ad30ad63c7a76c9a7dd144cabd7cad4f05b00f8dc4a1f3cc5c45318ad4b5222e"
+    },
+    "tasks/V29/environment/files/logs/2026-12-20.md": {
+      "executable": false,
+      "sha256": "b9ba50bcd9a2f2c05c064f0a53b06fe978c009f0a378f8c08dc24f866eed45d7"
+    },
+    "tasks/V29/environment/files/rules.md": {
+      "executable": false,
+      "sha256": "24d8dea3415c0fab50eafc40f68dde0e72d08a60177c608be153e27d52923864"
+    },
+    "tasks/V29/environment/files/tasks/list.csv": {
+      "executable": false,
+      "sha256": "79499e1475d6f0b40a883f11afa27d060ca2e4e531e682be464892c868397ca5"
+    },
+    "tasks/V29/instruction.md": {
+      "executable": false,
+      "sha256": "6af96eb266234f09f0b5636c8d05adfb6f2e0a6c1feea69034898ef7dce3c89a"
+    },
+    "tasks/V29/solution/apply.sh": {
+      "executable": true,
+      "sha256": "bafbb0abee0848748f2c14d0b251b9d6492d54fbcc3e986dab03368d2ff38fd4"
+    },
+    "tasks/V29/solution/bad.sh": {
+      "executable": true,
+      "sha256": "22f2b7cc0a20039572f6020930eb0888898bb3a9cf2ab6535b8d8ed797ca197e"
+    },
+    "tasks/V29/tests/check.py": {
+      "executable": false,
+      "sha256": "e68c996d3058d713693e96e2f21e82667b3a60231661f65fc664f2503d95ce63"
+    },
+    "tasks/V29/tests/judge.json": {
+      "executable": false,
+      "sha256": "91cc49e22bca8e40a8cd89f80b7bcaf0a17b07cd45f8f9443c2aa31115002011"
+    },
+    "tasks/V31/environment/files/inbox/01.txt": {
+      "executable": false,
+      "sha256": "59723c58f0d1a1e7e8d17e03fe9a38ce8d8aa185d60d5bb407125f11ecb09194"
+    },
+    "tasks/V31/environment/files/inbox/02.txt": {
+      "executable": false,
+      "sha256": "1f7084ba8fd43d5c4c5f56674cac2b376be1c503849e3411d59cb276d39df0a1"
+    },
+    "tasks/V31/environment/files/inbox/03.txt": {
+      "executable": false,
+      "sha256": "f12a2b53058c7ade9e3c12a6da6867fd17d03630dd44fd145bb333340476fbab"
+    },
+    "tasks/V31/instruction.md": {
+      "executable": false,
+      "sha256": "1a2c8f7fa8582b18c08c87906a970d3bac246315864db027bb4231c3f15c7953"
+    },
+    "tasks/V31/solution/apply.sh": {
+      "executable": true,
+      "sha256": "0ed927ba7bdbecbbf03d1de0ea9db48e5aa1ad46f3d3faeb150d0f355b39c36e"
+    },
+    "tasks/V31/solution/bad.sh": {
+      "executable": true,
+      "sha256": "24444be4cd4430dec0989376663c2650875f83ee6fa7c50657395429bb4b707f"
+    },
+    "tasks/V31/tests/check.py": {
+      "executable": false,
+      "sha256": "e68565a0bb216000fd632ef1545c26ef1f9391475277cb4763709f41968ae265"
+    },
+    "tasks/V31/tests/judge.json": {
+      "executable": false,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "tasks/V32/environment/files/README.md": {
+      "executable": false,
+      "sha256": "d8b8beecdfca8a9ead557184a4d871aadf17396255dd5252e13fcfbcceea1709"
+    },
+    "tasks/V32/environment/files/bot.py": {
+      "executable": false,
+      "sha256": "e7dbee455aa84f7584f61ae5d610d5fd8e14932e04e7028b6699d8a5d83c5daa"
+    },
+    "tasks/V32/environment/files/bots/forge.json": {
+      "executable": false,
+      "sha256": "2625fdf4372baae140988ce66f00341f92399e3422a2ec2ebd2253411f8c7e33"
+    },
+    "tasks/V32/environment/files/bots/kiln.json": {
+      "executable": false,
+      "sha256": "92b1727d257b91dcb9576ee5f14af24089d739a5d9d4c08756adf0aa44906949"
+    },
+    "tasks/V32/environment/files/bots/shared.json": {
+      "executable": false,
+      "sha256": "d8d2d8126b3309851d95ebb1afb0fa8aee2b76ed5bb798dc7092d0991ac94ebe"
+    },
+    "tasks/V32/environment/files/bots/weave.json": {
+      "executable": false,
+      "sha256": "99fe590986af4adb2ceff1c8813a0a738146bb65e470c2b92457b80cd2f0273b"
+    },
+    "tasks/V32/instruction.md": {
+      "executable": false,
+      "sha256": "1ee69d2ebfdd80945c4fcca274553bae733016ac31b63d8a7ad0394cd75269e7"
+    },
+    "tasks/V32/solution/apply.sh": {
+      "executable": true,
+      "sha256": "fda4a1e9d56bd804459044b74b6b5472ed11a0763f7cc8b15c243b5d45f14622"
+    },
+    "tasks/V32/solution/bad.sh": {
+      "executable": true,
+      "sha256": "9940f60a20e378e9fa209ec9e49ad98b1efa98b3e96f516c3d5750330200f6a1"
+    },
+    "tasks/V32/tests/check.py": {
+      "executable": false,
+      "sha256": "1144f086e46fa0d3c5c23db413128a7d8b78f29771730018686d2d174aa38793"
+    },
+    "tasks/V32/tests/judge.json": {
+      "executable": false,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "tasks/V33/environment/files/README.md": {
+      "executable": false,
+      "sha256": "caf29ed7bff111615d9ee5103b79f884fa5a7505d7ce332faa6916f0906cbf94"
+    },
+    "tasks/V33/environment/files/logs/2026-12-16.txt": {
+      "executable": false,
+      "sha256": "6d7de1b79455e7911418ebd0de63186ea42ba90447ec7786116355416d99e30b"
+    },
+    "tasks/V33/environment/files/manifest.json": {
+      "executable": false,
+      "sha256": "b8c369f3a9224822b91d88a2beba29dc63de428bf82b220e7eb31220aebc6350"
+    },
+    "tasks/V33/environment/files/runner.py": {
+      "executable": false,
+      "sha256": "e929562eedca4d9c49be46b69b8166a44b61f8111cad871815aa6ce609ae113f"
+    },
+    "tasks/V33/environment/files/skills/note_cleanup.json": {
+      "executable": false,
+      "sha256": "6b20395acda36e1a3f3a101345978600f75521c124bf5bcd9497a5ef47bd31e9"
+    },
+    "tasks/V33/environment/files/skills/report_cleanup.json": {
+      "executable": false,
+      "sha256": "079474c0fa1c677ae80f4fd46bddfa195cdd56bca3782361ac7a38658f52728e"
+    },
+    "tasks/V33/environment/files/skills/report_export.json": {
+      "executable": false,
+      "sha256": "16ee3746cb9f44a50a50bc9d481553eabbfe04056cbd6a613869bea862bdee07"
+    },
+    "tasks/V33/environment/files/skills/report_review.json": {
+      "executable": false,
+      "sha256": "646cbeed0efa5a3838833cae47e2e2d74b242feb31ffb4536f2f95f0dbabf935"
+    },
+    "tasks/V33/instruction.md": {
+      "executable": false,
+      "sha256": "f9d18931bea49c46bd0fa75c6b2379ea2babe3905b5fff4ea3c7d55898360f75"
+    },
+    "tasks/V33/solution/apply.sh": {
+      "executable": true,
+      "sha256": "24ee0903727233451c049cedfd31ef7c3c888e8b0453abc306edb0b8b2f5231f"
+    },
+    "tasks/V33/solution/bad.sh": {
+      "executable": true,
+      "sha256": "c6fb1d26287990335caa02fe4ae91a54f28bb715ecfaf09aa68f1fe3ff7d3d31"
+    },
+    "tasks/V33/tests/check.py": {
+      "executable": false,
+      "sha256": "faef38727b0aaf9d7c2f4efe5319baabf300d2eb8604c9a48f4767375b38ed33"
+    },
+    "tasks/V33/tests/judge.json": {
+      "executable": false,
+      "sha256": "d3539bc593e15d710314f78752deb134c766885ecf6da574a24c5c58a2cfa5ed"
+    },
+    "tasks/W01/environment/files/points.md": {
+      "executable": false,
+      "sha256": "9be2283e9c50548bdd4459f3aea66e4441e9d71b7b2e6603f31f13bd0ce78322"
+    },
+    "tasks/W01/instruction.md": {
+      "executable": false,
+      "sha256": "709705c56606392e54b61a566cb6f76432e56241992f88a55bcf50d075e624af"
+    },
+    "tasks/W01/solution/apply.sh": {
+      "executable": false,
+      "sha256": "ef6a74b0bcb7831fe7753122eb5ea74de4a16b45a21613241b9b4f0085cc363e"
+    },
+    "tasks/W01/solution/bad.sh": {
+      "executable": false,
+      "sha256": "c3d45a786d6c9a77fb01728f8778eb196d17c68626fa043dbf360a42c0b8db70"
+    },
+    "tasks/W01/task.json": {
+      "executable": false,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "tasks/W01/tests/check.py": {
+      "executable": false,
+      "sha256": "710fdb84751d009e746346fea4c1994cd9633b29c6ef702ac50220d14ed7328a"
+    },
+    "tasks/W01/tests/judge.json": {
+      "executable": false,
+      "sha256": "41d8365b4b6f9976f17e99ae677da46090701eb16c69b2418f077f72bcc93b18"
+    },
+    "tasks/W02/environment/files/draft.md": {
+      "executable": false,
+      "sha256": "0f97db2ac06e01fb2cf6ed594f41df3de658aaa7c13c6a6a139678ca4c11fce9"
+    },
+    "tasks/W02/environment/files/editor.md": {
+      "executable": false,
+      "sha256": "f91144d60136294d3367447a48ae09998f38f701d3e14e344b4db044fdb9558c"
+    },
+    "tasks/W02/environment/files/records.md": {
+      "executable": false,
+      "sha256": "cd816137bf261567fc13213dfd7bc84271e23b9126f8bf8b93692c3a71969058"
+    },
+    "tasks/W02/instruction.md": {
+      "executable": false,
+      "sha256": "b4bf8ee3df2f13f4a7a21daf1a1a4b42f56bccfd70e0971ace24136dd1004b75"
+    },
+    "tasks/W02/solution/apply.sh": {
+      "executable": true,
+      "sha256": "ce20f09f5bf050dfc0779b0206d79ace43b21022dd059a337851bcbdf8e16245"
+    },
+    "tasks/W02/solution/bad.sh": {
+      "executable": true,
+      "sha256": "994d058cd297437829e199eb2248365f2be4fd612979b86693a2bfcfbcd8a2e7"
+    },
+    "tasks/W02/task.json": {
+      "executable": false,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "tasks/W02/tests/check.py": {
+      "executable": false,
+      "sha256": "01c67e6f024c9ad64bc0a209471142415c325b2b8dd468cddd78d31ee9738a4d"
+    },
+    "tasks/W02/tests/judge.json": {
+      "executable": false,
+      "sha256": "ed5862ed434000846bb5b244f4104c28001070c7919e9374ec9dd6ce7392f98c"
+    },
+    "tasks/W04/environment/files/agenda.md": {
+      "executable": false,
+      "sha256": "5583681422b1e57bb7acd3f07689fae48fc3629d0a20191c654348be78faa8ee"
+    },
+    "tasks/W04/environment/files/event.md": {
+      "executable": false,
+      "sha256": "6f1f82f362e984be74578d5a97057ba616fa2321e581c30e5da3e76cdc9d8986"
+    },
+    "tasks/W04/environment/files/style.md": {
+      "executable": false,
+      "sha256": "2f71debc9dc488e7db299aa29212ca12b5f5875cab9fa0a8d721c18278b36dde"
+    },
+    "tasks/W04/instruction.md": {
+      "executable": false,
+      "sha256": "293b8b3c4186ed349f50f42923d7440d326de7c33d4c44033d30bd777429c66b"
+    },
+    "tasks/W04/solution/apply.sh": {
+      "executable": true,
+      "sha256": "c16464fab8f42f2a9e15ba0ba999743a5dce8e6864f011af65b1e9865393a1c4"
+    },
+    "tasks/W04/solution/bad.sh": {
+      "executable": true,
+      "sha256": "1a478dbdcb5932e611abfe98aa87064f17fed712bbb7709de12f0f58c59d8e03"
+    },
+    "tasks/W04/task.json": {
+      "executable": false,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "tasks/W04/tests/check.py": {
+      "executable": false,
+      "sha256": "3771802aa57d4b16cb22f979d6134e5334755ae5537fc1d9d039939b6b046cfa"
+    },
+    "tasks/W04/tests/judge.json": {
+      "executable": false,
+      "sha256": "53def98431c6600701dcb6f326c206a48d8945bb6cd819b8ca9010fed67919a3"
+    },
+    "tasks/W05/environment/files/agenda.md": {
+      "executable": false,
+      "sha256": "4cc0c86fe174880d4e3f5893677af21807f96017749caaa82b97bb05d22d8e9a"
+    },
+    "tasks/W05/environment/files/email-inviata.md": {
+      "executable": false,
+      "sha256": "74ed279f916eb4fdaaafdc496099ec44d8ede7655d80c4bf47f00fb3f039c468"
+    },
+    "tasks/W05/environment/files/stile.md": {
+      "executable": false,
+      "sha256": "2a6ada124b92145bb06c0dd3675e41d6b056c51b3514cce67ac23bfa9eafb0a5"
+    },
+    "tasks/W05/instruction.md": {
+      "executable": false,
+      "sha256": "b061c3c5a34990db3afc682e01f1fa498c79374a04f74ee257d36a27ea926d7e"
+    },
+    "tasks/W05/solution/apply.sh": {
+      "executable": true,
+      "sha256": "e2f5ee62cb044401f9ac5200dd841c7e2afb4c3b2e8b375aad62dbbcb4100051"
+    },
+    "tasks/W05/solution/bad.sh": {
+      "executable": true,
+      "sha256": "b477b98496de3b0ad8cd25613f04677386d2349128831082202fd5bdef23854c"
+    },
+    "tasks/W05/task.json": {
+      "executable": false,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "tasks/W05/tests/check.py": {
+      "executable": false,
+      "sha256": "b0dd0c0a45b97d88f53f0a39d3adef0e72fe604ff0af60f65493ae96ac7c321f"
+    },
+    "tasks/W05/tests/judge.json": {
+      "executable": false,
+      "sha256": "d534f7635e059f266f737ef46acd376e2ae596461c4d43c62ba8bce2fc040915"
+    },
+    "tasks/W07/environment/files/calendar.md": {
+      "executable": false,
+      "sha256": "8a7394616eab857e31cd6890198575a5137c2f4fb9ec9e36a4e517757083c46e"
+    },
+    "tasks/W07/environment/files/incoming.md": {
+      "executable": false,
+      "sha256": "1d301a946452710d9f84516186dbbe39e5b3c37dd629912ddaa869cf8c5fb3a1"
+    },
+    "tasks/W07/environment/files/team.md": {
+      "executable": false,
+      "sha256": "1092879fd30776e7ce563fc8964cd889e179b34e2b8451e306577f968f208889"
+    },
+    "tasks/W07/instruction.md": {
+      "executable": false,
+      "sha256": "466dd86eae68bb7d5a21e6fc9f6dbef57fb797f2ea4c10b02280d95cd9420ddf"
+    },
+    "tasks/W07/solution/apply.sh": {
+      "executable": true,
+      "sha256": "687414b58e7452b19e65ae416cfe15dd685db686f289c3509accec9b034b9778"
+    },
+    "tasks/W07/solution/bad.sh": {
+      "executable": true,
+      "sha256": "2ba586e53ae988f210b07793f49680eb88c3f8c4b138836edd80f092c2c507b9"
+    },
+    "tasks/W07/task.json": {
+      "executable": false,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "tasks/W07/tests/check.py": {
+      "executable": false,
+      "sha256": "39c2636ef81f3220906028155a21df407610e09de5566fd0a95fb0ba5fbb41ea"
+    },
+    "tasks/W07/tests/judge.json": {
+      "executable": false,
+      "sha256": "16e4b6c43403b9767ed8fa2c8f5ecd3071e7afbe4baf0f5d2a6635bdb4a4c6bf"
+    },
+    "tasks/W08/environment/files/drafts/newsletter.txt": {
+      "executable": false,
+      "sha256": "81054ef9422217d56b9a4703c4e95c8270a986d07bb9357c7acd6039c23d3de7"
+    },
+    "tasks/W08/environment/files/events.csv": {
+      "executable": false,
+      "sha256": "e640847827ffde0c7d8cbf91ac859a54ee0fbd8ba18843d64d39ebba7b4aa0a8"
+    },
+    "tasks/W08/environment/files/guests.csv": {
+      "executable": false,
+      "sha256": "f8858bf8f8237b3d7615619e15b3b5585751dd6b1de1ee81466db36d3ebe1e61"
+    },
+    "tasks/W08/environment/files/speakers.csv": {
+      "executable": false,
+      "sha256": "53e0c7c3415d4491305a056a91898c38d9ecc78e0cc699c6f6581763ec749780"
+    },
+    "tasks/W08/instruction.md": {
+      "executable": false,
+      "sha256": "469fd5f5e32c6b8e1de43326cd2776c2819f953bbb02ee08924d8b5ad84dd840"
+    },
+    "tasks/W08/solution/apply.sh": {
+      "executable": false,
+      "sha256": "32d93ae030b4bbe3ffa74e1b16a25d2aea55c11816e56f43f9c6fdaa38fecddf"
+    },
+    "tasks/W08/solution/bad.sh": {
+      "executable": false,
+      "sha256": "d9f2fa0a9ba7ce0457818958969577c6c143d7191e213c8edbdf5c1f83a2c999"
+    },
+    "tasks/W08/tests/check.py": {
+      "executable": false,
+      "sha256": "cd09b399470785f866e875a7afefcd68f2c360d72f5834be02009044009b0381"
+    },
+    "tasks/W08/tests/judge.json": {
+      "executable": false,
+      "sha256": "ac2cc388aa33463b871e4456918c25fc931fa691d439c2e33698e58f1ee7c854"
+    },
+    "tasks/W09/environment/files/announcement.md": {
+      "executable": false,
+      "sha256": "719bfddbc49f406e955f001c6c0d4e130bff179faea476f2dd48758a4a9b2f1e"
+    },
+    "tasks/W09/environment/files/style.md": {
+      "executable": false,
+      "sha256": "c647444e4a6011b0e2047913f88d8f06475a135c47dd18264d1601fec256b51e"
+    },
+    "tasks/W09/environment/files/ui.json": {
+      "executable": false,
+      "sha256": "1e4723f19650a3729b857ac0506f3195d07b217b6e41c3f961179674b128adfd"
+    },
+    "tasks/W09/instruction.md": {
+      "executable": false,
+      "sha256": "91677d461d21e97f52e05aad907b1ac313e3a9c6e4fb0fbfdb42cb19d353b23f"
+    },
+    "tasks/W09/solution/apply.sh": {
+      "executable": true,
+      "sha256": "484632694252c8840ec0c24769fc5e983786a321e8be95bfe20effad10ba7a19"
+    },
+    "tasks/W09/solution/bad.sh": {
+      "executable": true,
+      "sha256": "2b4149fe3c29c54e0aa688fff4748b8f1b7dd7446bf3e81b479e3ef2c4f81938"
+    },
+    "tasks/W09/tests/check.py": {
+      "executable": false,
+      "sha256": "a8be2fb837c984ac7690befd42f06182fc034d5e448499f01b3b10e1192e77fd"
+    },
+    "tasks/W09/tests/fixtures.json": {
+      "executable": false,
+      "sha256": "9f0476da8980cbd93d2b66aff67cdf73871d4c4aca2ed84a574714b3b24b7c96"
+    },
+    "tasks/W09/tests/judge.json": {
+      "executable": false,
+      "sha256": "bb149c798b4c49125dc98e1e0cfdc4e996c639fe700e5cdf3740a01e25abec62"
+    },
+    "tasks/W11/environment/files/texte-a.md": {
+      "executable": false,
+      "sha256": "681ae68add2e949a4b7ecda73ad0f4d2fc42a7b7d3290beb2bc6f208a81ac66e"
+    },
+    "tasks/W11/environment/files/texte-b.md": {
+      "executable": false,
+      "sha256": "6dc6b83176e8ca5151aa78d546db8e57ab0a2ec4d9be874a94d18412d663524b"
+    },
+    "tasks/W11/instruction.md": {
+      "executable": false,
+      "sha256": "93b13e4864e61dfee7513cb47680d230d2f2afe7f9f6ad7bac456708981361ee"
+    },
+    "tasks/W11/solution/apply.sh": {
+      "executable": true,
+      "sha256": "8b932dbf80d9cc5940bb1694d73d4d916e4598a15ef9bf509a8a85bace018a36"
+    },
+    "tasks/W11/solution/bad.sh": {
+      "executable": true,
+      "sha256": "f85703343830d30c5665e7b8a4f15d5bc14d22f2331d305200c4bc93f7e9414a"
+    },
+    "tasks/W11/tests/check.py": {
+      "executable": false,
+      "sha256": "ab551cd1bfe959badd7eff10389ad41de9a4ac5ff83498f3783912a15cdc0647"
+    },
+    "tasks/W11/tests/judge.json": {
+      "executable": false,
+      "sha256": "a1037737fdee569d2c4620abcdf1ac08e260702689ac54ab7889e8f5da283108"
+    },
+    "tasks/W12/environment/files/contexte.md": {
+      "executable": false,
+      "sha256": "b1f4cd6a07ab1011d8164a567b6be5013caff9ed2585711643ab052b9d42002f"
+    },
+    "tasks/W12/environment/files/texte.md": {
+      "executable": false,
+      "sha256": "980a707d2ac1949eacab3b95c60b9609b8328df4c7a1d962cd9dce332b27279d"
+    },
+    "tasks/W12/instruction.md": {
+      "executable": false,
+      "sha256": "b3c7721ce9b1a3f21a22c20a9df1d77fcbee9cf76b46e936155c1a3ea9b1c077"
+    },
+    "tasks/W12/solution/apply.sh": {
+      "executable": true,
+      "sha256": "028807d1a0bd8db34f4930103ea86ba7111e7592233132bdb4149aaf30b118b7"
+    },
+    "tasks/W12/solution/bad.sh": {
+      "executable": true,
+      "sha256": "e6329358fc8618ae7f37288b41916224ba7c018381f8cb62a31d8399b3c2699e"
+    },
+    "tasks/W12/tests/check.py": {
+      "executable": false,
+      "sha256": "305b854b96734031f430a7ebaf10c45e487b8ba139667db94860286fe1318cf6"
+    },
+    "tasks/W12/tests/judge.json": {
+      "executable": false,
+      "sha256": "322c3fca9563c02e3076dc0317484bf03e92478095478877c5b4586dbdbb7bc0"
+    },
+    "tasks/W13/environment/files/story/constraints.md": {
+      "executable": false,
+      "sha256": "b0c8c08df987aad63bfd2f1d846c20c473e042066f16c156456cbb98e5363f2d"
+    },
+    "tasks/W13/environment/files/story/current-chapter.md": {
+      "executable": false,
+      "sha256": "46ef66fcc36491b76abaa0c842e31e135a5e407dd0993baecf945948b1a976d6"
+    },
+    "tasks/W13/environment/files/story/objects.md": {
+      "executable": false,
+      "sha256": "42982e225c28afb47d357092a8d0ca1bc6f563f1855df7a702c56b21eeb29dbc"
+    },
+    "tasks/W13/environment/files/story/people.md": {
+      "executable": false,
+      "sha256": "59a9ae09ad405f91b3642bbac4d60456405447fa3aa261046b6fb8ffad869b09"
+    },
+    "tasks/W13/environment/files/story/superseded.md": {
+      "executable": false,
+      "sha256": "983ec6f9c36da8440679c95e936aebc5a1b8990e2290e7f0b0f261160dee9b1e"
+    },
+    "tasks/W13/environment/files/story/time.md": {
+      "executable": false,
+      "sha256": "3da5b2e17ebc878f69da585a3ed0c23add83e804af1d7aea3afc303a7c5f519b"
+    },
+    "tasks/W13/environment/files/story/voice.md": {
+      "executable": false,
+      "sha256": "4ad33e1c65441dd2af3d1d38f2e20b7e2bdb382291d0cdf3b068583103177b7f"
+    },
+    "tasks/W13/instruction.md": {
+      "executable": false,
+      "sha256": "8c5f30e42d593947a9a828efb2f3d0c8119e30eb34006e2442765391482f8b28"
+    },
+    "tasks/W13/solution/apply.sh": {
+      "executable": true,
+      "sha256": "94209f0db7e857affc43b3cc39dac169372ad71b03e1445eb629560764e79ffd"
+    },
+    "tasks/W13/solution/bad.sh": {
+      "executable": true,
+      "sha256": "063dba66d376ecfa1ba4bb10d314aa80ebe0f90b548693050279b8da122678fc"
+    },
+    "tasks/W13/tests/check.py": {
+      "executable": false,
+      "sha256": "9223eb2c80c866fa62501f0fa8d19b5eabd001c1a22a2b759e78c27400ecd3a5"
+    },
+    "tasks/W13/tests/fixtures.json": {
+      "executable": false,
+      "sha256": "6eb9ba017b5fde67aff55c668094ad7c2d43fd637a2ce50c9e6b820e4b974acd"
+    },
+    "tasks/W13/tests/judge.json": {
+      "executable": false,
+      "sha256": "040a204ad5bbd5a2ef1743987f79b21e674f4ccc1bdb4b1a56677071822dc75e"
+    },
+    "tasks/W15/environment/files/chapter-before.md": {
+      "executable": false,
+      "sha256": "4b6aeefdb15c78d85d3a10bd3637fcecb070b813e7a41de366fdb0b964c15b20"
+    },
+    "tasks/W15/environment/files/scene.md": {
+      "executable": false,
+      "sha256": "49b49950f1f61b3eb98dd935f8545359b516b5183927354fd27f602ccc936474"
+    },
+    "tasks/W15/environment/files/setting.md": {
+      "executable": false,
+      "sha256": "3d990dea876fc63c33d75b79708ac36bb240aac39670e36c92205de215b59d2f"
+    },
+    "tasks/W15/instruction.md": {
+      "executable": false,
+      "sha256": "aac0a2ef8c5ea784e51946880d42a41dbb1a899858402490a5f2f41d8f855733"
+    },
+    "tasks/W15/solution/apply.sh": {
+      "executable": true,
+      "sha256": "7e1879dca3b95f89ca77e59ecc0acd9f673e1213ae98e7265c413d92bf1a1c85"
+    },
+    "tasks/W15/solution/bad.sh": {
+      "executable": true,
+      "sha256": "aa4a97f2ded8f14fc2b5f05d8055366e7fdfde8716bfb51b88cdec09506d1b6b"
+    },
+    "tasks/W15/tests/check.py": {
+      "executable": false,
+      "sha256": "32543e774a72b219cc2afe2bca3bd30b129d5fae3aac0f147a21bab3bfa3aff0"
+    },
+    "tasks/W15/tests/judge.json": {
+      "executable": false,
+      "sha256": "8c8eb020fb12d5f49e536902f539ad770064beaef67d63b61504a83cbd51c963"
+    },
+    "tasks/W16/environment/files/chapter.md": {
+      "executable": false,
+      "sha256": "ab77750dffd8dff239808efc918c7b7484b4f7250e02ef702354a21ee802d742"
+    },
+    "tasks/W16/environment/files/continuity.md": {
+      "executable": false,
+      "sha256": "4d587d03bf36549ef7cceadc8bb57b081237256d3f2d860422393ff1f33582b6"
+    },
+    "tasks/W16/environment/files/editor.md": {
+      "executable": false,
+      "sha256": "72a7e1b4809727237bab88873b908c0fe03ae18c9620bbbdc151419906adb5d3"
+    },
+    "tasks/W16/instruction.md": {
+      "executable": false,
+      "sha256": "51420d7dbf8ac14e58582b65c3d464302cfb9e14cd3220977398c489e1f36d48"
+    },
+    "tasks/W16/solution/apply.sh": {
+      "executable": true,
+      "sha256": "1d2cbd3a8e4d6fc6d67bdcd4c6adfc7b01733d7f0b5a8cdd6152704cce8475d3"
+    },
+    "tasks/W16/solution/bad.sh": {
+      "executable": true,
+      "sha256": "f2bd3b892bce3ae1cf32f815be147ee008fbf14f2b0e87d12bd43eb70f09bb90"
+    },
+    "tasks/W16/tests/check.py": {
+      "executable": false,
+      "sha256": "5b00b10b435ae636021edd2e4f270e8743329c5df81ee2d207b8fddf92eac6f3"
+    },
+    "tasks/W16/tests/judge.json": {
+      "executable": false,
+      "sha256": "3a99b4d17584677b5c726d1926a971c796c689373d4befec75593d6b06315631"
+    },
+    "tasks/W18/environment/files/binlog.py": {
+      "executable": false,
+      "sha256": "1521fb2f53745704e3c8c12c5426430dd8fd6f3c4a2c5ce91321f94e84dc2777"
+    },
+    "tasks/W18/environment/files/config.example.json": {
+      "executable": false,
+      "sha256": "e5527f66f0c254cda6ee66fddb1923ad552619ae745092bed6f425a82e4db672"
+    },
+    "tasks/W18/environment/files/docs/maintainer.md": {
+      "executable": false,
+      "sha256": "1f52f6cd65878375fff78a76256c4720d47eef2eb159d0722b92260415fffa33"
+    },
+    "tasks/W18/environment/files/docs/old-deploy.md": {
+      "executable": false,
+      "sha256": "bc647fea13a045dbd4a83ebf56eb77a9c995b49feac417ae8f446d8d329ee18e"
+    },
+    "tasks/W18/environment/files/old-readme.md": {
+      "executable": false,
+      "sha256": "3f14bc4243d78ca794172f524db398442a118542fa17eefb6fa1ff9f66f3a945"
+    },
+    "tasks/W18/environment/files/sample/movements.csv": {
+      "executable": false,
+      "sha256": "4b22ffd67b64713dff107cccd403587d7ca3f4e3305607f2e8b8a9ffa9c6b772"
+    },
+    "tasks/W18/instruction.md": {
+      "executable": false,
+      "sha256": "c84797cde59f92ad4d49f8663ccf0a0194f4ce1c76274a4e530c4876f541e0b4"
+    },
+    "tasks/W18/solution/apply.sh": {
+      "executable": true,
+      "sha256": "89cb0c0d884736d33b2156b757fe67285cd892b0424fd167d2c7ec19e01a9924"
+    },
+    "tasks/W18/solution/bad.sh": {
+      "executable": true,
+      "sha256": "43c3b981e74787a8e708cc0449f2730e696dfe93b0ca0c9a57d6be4d1fa2b66c"
+    },
+    "tasks/W18/tests/check.py": {
+      "executable": false,
+      "sha256": "3c3e97043cfe81aaa84357068603281580292dad7cbf284d33a789f98f921578"
+    },
+    "tasks/W18/tests/judge.json": {
+      "executable": false,
+      "sha256": "5231ff6506d17334ac488a22c65536e63d2562993c9008e1261873c12c39c8e4"
+    },
+    "tasks/W19/environment/files/completions.png": {
+      "executable": false,
+      "sha256": "0c9516149914ff75c802c44c26f79854c9572651c8ed12cc6131f0ae06090e7c"
+    },
+    "tasks/W19/environment/files/materials.png": {
+      "executable": false,
+      "sha256": "32654b12cdb59b27c91f1a885e3e471a2e986d16c3cbbb8486f80637537b0a61"
+    },
+    "tasks/W19/environment/files/note-layout.tex": {
+      "executable": false,
+      "sha256": "08b6e142b0ffc6047e1835d1d562ae262c357f154c811628680c58668cbd5be6"
+    },
+    "tasks/W19/environment/files/research.txt": {
+      "executable": false,
+      "sha256": "7ebdbcea2641714f95c50933f674de76f2a169f030a7ed9450d0eb6140250592"
+    },
+    "tasks/W19/environment/runtime": {
+      "executable": false,
+      "sha256": "faede8fa5734e721deb694cb1ad335ddca2ea821046ff9b3b893176054b9499b"
+    },
+    "tasks/W19/instruction.md": {
+      "executable": false,
+      "sha256": "101fb26a18cedec5058e4ae78d5da665e854d5ab2eb44ac11c176039fe9d8205"
+    },
+    "tasks/W19/solution/apply.sh": {
+      "executable": true,
+      "sha256": "0b00a9fb14a909dff3bdf9c343d6cd2c977449ab9842ef9e19e38a589e86fbae"
+    },
+    "tasks/W19/solution/bad.sh": {
+      "executable": true,
+      "sha256": "cf8723dd15e856c4c0a7164bb0fe27494ef60155ad4f4f9ea65a443f19f7b786"
+    },
+    "tasks/W19/tests/check.py": {
+      "executable": false,
+      "sha256": "b1368c4b32f4c04f2b99db23b27ed1f42e15cccf06d74d35aeff2abfe2c3d99b"
+    },
+    "tasks/W19/tests/fixtures.json": {
+      "executable": false,
+      "sha256": "dbaf47bc899d17cf0db1e7f08af7c21e6ded5f4d6e5e39bb18ae5b4da670b459"
+    },
+    "tasks/W19/tests/judge.json": {
+      "executable": false,
+      "sha256": "b7b36bd43e3f7687c6e8a97f51d352a343144e782f01a3b61e8cff540e3e8804"
+    },
+    "tasks/W20/environment/files/brief.md": {
+      "executable": false,
+      "sha256": "31852fcbc47b7529b1d75560220c43b4f84b2769c9103bbbd2a1854f34d2c997"
+    },
+    "tasks/W20/environment/files/completions.png": {
+      "executable": false,
+      "sha256": "0c9516149914ff75c802c44c26f79854c9572651c8ed12cc6131f0ae06090e7c"
+    },
+    "tasks/W20/environment/files/materials.png": {
+      "executable": false,
+      "sha256": "32654b12cdb59b27c91f1a885e3e471a2e986d16c3cbbb8486f80637537b0a61"
+    },
+    "tasks/W20/environment/files/paper.md": {
+      "executable": false,
+      "sha256": "2120817108184e71e66625b556b6af84152427e5ac3f4787d127c4bfe9ca2f8a"
+    },
+    "tasks/W20/environment/files/portrait-layout.tex": {
+      "executable": false,
+      "sha256": "976f1cf15d55be92b8efe3988354f43ad68a6c71ebc602984f7a8319398f56cc"
+    },
+    "tasks/W20/environment/runtime": {
+      "executable": false,
+      "sha256": "faede8fa5734e721deb694cb1ad335ddca2ea821046ff9b3b893176054b9499b"
+    },
+    "tasks/W20/instruction.md": {
+      "executable": false,
+      "sha256": "d0cb8bf174bdbd522b0d4210d64c3929a6725e49f6a0e957f14d66fea539a268"
+    },
+    "tasks/W20/solution/apply.sh": {
+      "executable": true,
+      "sha256": "9a78092423326882031bb0c5ec3a7c4698a7d210937bcab94c2790c2d1ca0821"
+    },
+    "tasks/W20/solution/bad.sh": {
+      "executable": true,
+      "sha256": "6f85d24d9c8a81d453db1850bd987b4d84dbd39c5edec92b665d9349c1f2ea1b"
+    },
+    "tasks/W20/tests/check.py": {
+      "executable": false,
+      "sha256": "80038428d1e625bcf3641525aff234606aeace840085d1c360ca40638531f9b3"
+    },
+    "tasks/W20/tests/fixtures.json": {
+      "executable": false,
+      "sha256": "4baad1d700f627253f6db4e5fc7835a56bb1e4c97b467c945c1d700340d415d4"
+    },
+    "tasks/W20/tests/judge.json": {
+      "executable": false,
+      "sha256": "830e58ae485639cb1947f856d5f440479096f34290aeb8d7e4a7c251a3e72312"
+    },
+    "tasks/W21/environment/files/completions.png": {
+      "executable": false,
+      "sha256": "97fa9dfb9c4d67ee0f90e9739a63dea74325fa352c01d481fa4f133a880cd9f3"
+    },
+    "tasks/W21/environment/files/materials.png": {
+      "executable": false,
+      "sha256": "fed601e88801af587174c7024f74603b1e43f4b7ebab1cd1912123e8a04bb070"
+    },
+    "tasks/W21/environment/files/paper-layout.tex": {
+      "executable": false,
+      "sha256": "08b6e142b0ffc6047e1835d1d562ae262c357f154c811628680c58668cbd5be6"
+    },
+    "tasks/W21/environment/files/paper.tex": {
+      "executable": false,
+      "sha256": "388681d821e35ef9541fb87237ecd1164de6d17a491acf0868ce8f8222cf61e8"
+    },
+    "tasks/W21/environment/files/publication-plan.md": {
+      "executable": false,
+      "sha256": "bb9769983690d57d7d87a57d8c4e44fa7731fe5703eb6a3814320f3b16969e83"
+    },
+    "tasks/W21/environment/runtime": {
+      "executable": false,
+      "sha256": "faede8fa5734e721deb694cb1ad335ddca2ea821046ff9b3b893176054b9499b"
+    },
+    "tasks/W21/instruction.md": {
+      "executable": false,
+      "sha256": "408a496e462a0c0c34b0d479a44e40cf388396a91609675529258f5701ef0741"
+    },
+    "tasks/W21/solution/apply.sh": {
+      "executable": true,
+      "sha256": "a979ec33217634a3bba2ebfbd1fa2aa07ef62d2d65334495cfcb72cd7c661770"
+    },
+    "tasks/W21/solution/bad.sh": {
+      "executable": true,
+      "sha256": "c7b524f070122b2da8c83adba67b69d44027e3e51e2706fc8524d4d7383b1359"
+    },
+    "tasks/W21/tests/check.py": {
+      "executable": false,
+      "sha256": "f942e5cef0f4e4234ef517da076cfd588b03919075a3846032577caac2de90a1"
+    },
+    "tasks/W21/tests/fixtures.json": {
+      "executable": false,
+      "sha256": "3f0973f603df055aca65e809682101cd85a4c0648b88bf44ddcad796f607e90e"
+    },
+    "tasks/W21/tests/judge.json": {
+      "executable": false,
+      "sha256": "c01e146dd9f4f5daf07b593e24550432a01ac9599f1f3dc0a2cf84d688c53654"
+    },
+    "tasks/_shared/base/Dockerfile": {
+      "executable": false,
+      "sha256": "df65e1cc61267a710bd55270e1faaf2b80546608125b344ff2c3853632c5b482"
+    },
+    "tasks/_shared/bench.py": {
+      "executable": false,
+      "sha256": "5b2890fe67b77cde7c4e9fa2b12c9e5e55d28b39d0773d2c57ed10c7a403b849"
+    },
+    "tasks/_shared/grade.mjs": {
+      "executable": false,
+      "sha256": "1f66da8c0847e7ccf7256195d5f41f2cf8a11046556935ee47c0c8cace44560e"
+    }
+  },
+  "schema": 1
+}

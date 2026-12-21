@@ -1,0 +1,1 @@
+Something seems off in this funding model. Can you find the overlap and correct the total? Save answer.json with duplicate_lines (line IDs), included_in (contract line IDs), reported_total, overstatement, corrected_total (all in millions of crowns) and explanation.

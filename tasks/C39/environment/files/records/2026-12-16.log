@@ -1,0 +1,4 @@
+2026-12-16 11:10 context 24576; slots 1; reserved 14000 MiB; ready
+2026-12-16 11:12 request completed; 91 tokens; no retries
+2026-12-16 15:07 maintenance note: old cache evicted, startup unchanged
+2026-12-16 17:32 operator experimented with throughput settings; restart deferred

@@ -1,0 +1,1 @@
+Can you make the five practice MCQs in quiz-plan.md for me? Save quiz.json with questions as a list, each with id (the topic), question, inputs, options (list of label, value, misconception, null for the correct option) and correct (option label).

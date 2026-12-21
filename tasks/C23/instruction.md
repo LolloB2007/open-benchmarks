@@ -1,0 +1,1 @@
+Two annoying things with the overnight runner. When a run is refused, nothing else in the queue starts for the rest of the night. And if I quit while it's asking me to approve something, it just hangs and I have to kill it. Can you fix both?

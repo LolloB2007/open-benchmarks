@@ -1,0 +1,37 @@
+[
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the thesis answer the research question conditionally?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the outline distinguish the two pilots’ operating models?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the outline distinguish their outcome measures?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does it identify the demand or access barriers?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does it distinguish setup funding from recurring funding?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does it give a substantive counterargument?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does it acknowledge the evidence limits on causal conclusions?"
+  }
+]

@@ -1,0 +1,1 @@
+Can you transcribe this spreadsheet into ledger.csv with the displayed headings, fill in Net EUR after each line discount (round each line to cents, half up), and put quantity and net_eur totals in totals.json?

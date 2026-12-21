@@ -1,0 +1,1 @@
+Can you look up when the Cedarlock pilot actually launches and who owns the final acceptance review? Start with vaultquery search and read, then save answer.json with launch_date (YYYY-MM-DD), owner, sources (array of paths), and note explaining how you verified it.

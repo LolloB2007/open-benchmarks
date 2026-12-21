@@ -1,0 +1,7 @@
+# Workshop site
+
+Run `python3 server.py --port 0 --data /tmp/workshop.json`. The first line is the listening URL. Use only Python's standard library. The default data file is data/registrations.json (JSON array, keys name, email, session, consent). `config.json` contains the existing event and demo staff credentials; `i18n.json` is the bilingual copy.
+
+Public routes: GET `/` and GET `/register` (registration dialog, with a usable POST form). POST `/register` accepts URL-encoded name, email, session (morning or evening), consent (on/true/1); all are required. Emails must look like an address, and each may register only once, ignoring case. Return a 2xx or redirect on success, 4xx on invalid or duplicate submissions. Keep existing registrations. `?lang=en` or `?lang=it` selects the language for every route, including the registration and administration screens. Use the existing translations.
+
+Staff routes: GET `/admin` (HTML table), GET `/admin.csv` (UTF-8 CSV with a header and fields name,email,session,consent). Both use HTTP Basic authentication with the credentials in config.json; unauthorized requests return 401 or 403 and must not expose registrations. The public page must not expose registrations either. Escape user text in HTML and quote CSV correctly. Registration data must survive restarting the server. `python3 smoke.py` runs a local integration check against a temporary store; it doesn't alter the default data file.

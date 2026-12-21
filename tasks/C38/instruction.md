@@ -1,0 +1,1 @@
+Can you finish the workshop registration on this site? Right now the registration link goes nowhere. I need the signup popup and form, the saved registrations in a staff-only table and CSV download, in English and Italian. Make it work in the existing project and leave verification.json with the commands you checked and their results.

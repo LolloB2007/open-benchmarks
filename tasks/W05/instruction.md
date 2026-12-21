@@ -1,0 +1,1 @@
+Mi scrivi un breve sollecito alla professoressa Coren per la mail rimasta senza risposta? Usa i documenti forniti per questa situazione fittizia. Salvalo in email.md, con oggetto, testo e firma, in italiano (massimo 130 parole), con un registro formale e cortese.

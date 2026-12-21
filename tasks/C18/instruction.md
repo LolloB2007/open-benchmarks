@@ -1,0 +1,1 @@
+The search tool unloads the embedding model from the server whenever one process finishes, even if another one is still using it. Then the other one gets stuck reloading it over and over. Please unload it only when really nobody is using it any more. Keep in mind that these processes sometimes crash or get killed.

@@ -1,0 +1,12 @@
+[
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the note explain why T8 remains open but unscheduled?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the note identify the reopened T3 despite its old done status?"
+  }
+]

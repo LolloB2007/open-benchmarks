@@ -1,0 +1,1 @@
+Can you add --dry-run to every command of notes.py that writes something? I want to see first what it would do. It should print one line per file, `create PATH`, `change PATH` or `delete PATH` (path relative to the vault), and touch nothing at all. The real run should then do exactly that, and print the same lines.

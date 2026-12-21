@@ -1,0 +1,1 @@
+From now on the Kiln bot should put all quoted amounts in EUR excluding tax, even when the source includes tax. Can you update its working rule? Save the change in the bot configuration so it applies to future sessions.

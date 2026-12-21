@@ -1,0 +1,6 @@
+{
+  "monthly_start_equity": 20000,
+  "commission_per_unit_each_side": 0.025,
+  "slippage_bps_each_side": 12,
+  "target_monthly_pct": 4
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "port": 7633,
+    "protocol": "tcp",
+    "scope": "all IPv4",
+    "service": "batch-import",
+    "status": "reserved"
+  },
+  {
+    "port": 7639,
+    "protocol": "tcp",
+    "scope": "loopback IPv4",
+    "service": "paper-export",
+    "status": "reserved"
+  },
+  {
+    "port": 7636,
+    "protocol": "udp",
+    "scope": "all IPv4",
+    "service": "reed-discovery",
+    "status": "reserved"
+  }
+]

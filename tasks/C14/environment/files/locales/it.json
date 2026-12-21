@@ -1,0 +1,13 @@
+{
+  "site.title": "Note",
+  "nav.home": "Home",
+  "actions.read": "Leggi",
+  "status.draft": "Bozza",
+  "status.published": "Pubblicato",
+  "status.archived": "Archiviato",
+  "division.energy": "Energia",
+  "division.infrastructure": "Infrastrutture",
+  "legacy.welcome": "Vecchio benvenuto",
+  "legacy.badge": "Vecchio distintivo",
+  "legacy.footer": "Vecchio piè di pagina"
+}

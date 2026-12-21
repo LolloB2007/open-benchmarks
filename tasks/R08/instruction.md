@@ -1,0 +1,1 @@
+I need to make the sync design call. Read the notes, make the strongest case for each side, answer the biggest objection to your pick and decide. Save answer.json with choice, local_first, central_first, objection, decision and sources (file paths).

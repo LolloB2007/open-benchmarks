@@ -1,0 +1,17 @@
+[
+ {
+  "kind": "extra",
+  "points": 8,
+  "question": "Does the note name margin_down as the case that hurts most?"
+ },
+ {
+  "kind": "extra",
+  "points": 7,
+  "question": "Does the note say that most of the value (about 76%) comes from the terminal value, or that the result depends heavily on it?"
+ },
+ {
+  "kind": "extra",
+  "points": 5,
+  "question": "Does the note give a sensible limit of the model without inventing facts about the company?"
+ }
+]

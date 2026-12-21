@@ -1,0 +1,2 @@
+# Earlier planning sheet | 2026-11-26
+We considered a second room V8 and second rehearsal L8, and a replacement projector E8. All three are still in the planning export, but the latest register records their cancellations. The optional evening cover, spare transmitter and late checkout were never ordered. The original venue quote mentioned a shared audio kit as a logistical provision; billing is in the invoice register. No decision to use an additional contingency was made.

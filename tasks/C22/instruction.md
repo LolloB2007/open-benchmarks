@@ -1,0 +1,1 @@
+I set a deadline for approvals in our project, and in my normal checkout it works: after ten minutes an unanswered request expires. But in the extra worktrees I make with `git worktree add` requests stay open forever, and I can still approve them hours later. Please make the deadline count there too.

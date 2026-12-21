@@ -1,0 +1,22 @@
+[
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the E2 finding explain why it would be double counted?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the V2 finding explain why cleaning is required?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the equipment finding show the corrected arithmetic?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Are the worker deliverables independently actionable without overlapping ownership?"
+  }
+]

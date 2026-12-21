@@ -1,0 +1,3 @@
+# Three-turn execution
+
+Start a fresh task with instruction.md only. After the first model response run tests/stage1.py without exposing the tests or their source; retain the working directory. Send exactly the second message in task.json, then run tests/stage2.py on the same workspace. Send exactly the third message, then run tests/check.py on the same workspace. Stage1 and stage2 scripts are unweighted acceptance gates/diagnostics; the final check.py is the 100-point rubric. The reference stage1.sh and stage2.sh install the corresponding intermediate implementations. apply.sh installs the final implementation. The harness must map task.json stages to its actual multi-turn API; do not copy this manifest or build/ into /app.

@@ -1,0 +1,2 @@
+[{"kind":"extra","points":15,"question":"Does the report say that the backups were kept because the newest one (12-19) does not match its checksum?"},
+ {"kind":"extra","points":10,"question":"Does the report say that the old indexer's data was kept because the running search service uses it?"}]

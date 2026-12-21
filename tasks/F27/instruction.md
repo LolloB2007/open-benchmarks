@@ -1,0 +1,1 @@
+Can you mark my practice answer using the professor’s guidance and the Harbour Code? Save grade.json with marks (each criterion A–H, with mark and reason, keyed by ID or list with id), total and short feedback.

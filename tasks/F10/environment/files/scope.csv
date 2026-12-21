@@ -1,0 +1,7 @@
+scope_id,description,contract_line,amount_m
+W01,Foundations,L01,12
+W02,Electrical fitout,L01,16
+W03,Grid interface installation,L01,2.4
+W04,Buildings and drainage,L01,8
+W05,Commissioning labor,L05,3.1
+W06,Acceptance documentation,L05,1.5

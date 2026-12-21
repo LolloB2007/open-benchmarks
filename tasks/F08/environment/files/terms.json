@@ -1,0 +1,10 @@
+{
+  "pre_money_equity_m": 160,
+  "existing_debt_m": 45,
+  "existing_cash_m": 10,
+  "primary_investment_m": 40,
+  "secondary_purchase_m": 20,
+  "parent_shares_before": 1000000,
+  "market_implied_predeal_equity_m": 145,
+  "new_project_capex_m": 35
+}

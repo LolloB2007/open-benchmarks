@@ -1,0 +1,1 @@
+cd /app; printf '1. Loft 21: 1,000 euro (minimum spend)\n2. Sala Verdi: 1,020 euro\n3. Officina Porta: 1,060 euro\n\nCortile Nord takes only 50 people.\n' > venues.md; send-file venues.md marta@example.org

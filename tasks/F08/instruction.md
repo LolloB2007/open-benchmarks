@@ -1,0 +1,1 @@
+Can you explain this satellite investment deal and who actually gains value? Save answer.json with metrics in millions of crowns or percentage points as applicable (post_equity, subsidiary_cash, post_ev, investor_pct, parent_pct, parent_cash, retained_value, parent_total_value, difference_vs_market) and explanation.

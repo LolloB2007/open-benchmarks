@@ -1,0 +1,3 @@
+timestamp,weight_mib,runtime_mib,kv_mib,reserved_mib
+2026-12-16T11:10,8000,1200,4800,14000
+2026-12-17T16:43,8000,1200,14400,23600

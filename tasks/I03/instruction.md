@@ -1,0 +1,1 @@
+Please transcribe the whole table across these two pages into ledger.csv, using the printed column headings and one data row per item. Preserve negative numbers and distinguish missing values from zero.

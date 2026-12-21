@@ -1,0 +1,1 @@
+Typeset research.txt into editable note.tex and compiled note.pdf. Use note-layout.tex unchanged. Keep all reported facts, the table, both charts and the limitations. Use a readable layout with no title, text, table or figure clipped by the page. Compile offline with standard LaTeX.

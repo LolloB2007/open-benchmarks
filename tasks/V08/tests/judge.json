@@ -1,0 +1,12 @@
+[
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the note distinguish the failed initial parser run from the successful final run?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the note correctly say the staging deployment was not completed?"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "model": "Serevan-22B-Q4",
+  "reserved_mib": 23600,
+  "last_error": "allocator reservation refused",
+  "generation": 14
+}

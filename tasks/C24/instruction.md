@@ -1,0 +1,1 @@
+The chat bridge works fine as long as the app is already open. If the app has to start first, I get "+ button not found", or my prompt just never arrives. Can you make it reliable after a cold start? Every prompt should arrive exactly once. You can try it with the pretend app in test/.

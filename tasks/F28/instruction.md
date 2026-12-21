@@ -1,0 +1,1 @@
+Assess whether participants rate the new blend higher at the 5% level. Use ratings.csv and codebook.md. Save a reproducible analysis.R using base R that writes result.json with test, n, mean_difference (new minus old), statistic, p_value and reject_h0 (boolean). Write answer.md in up to 200 words explaining the method, decision and interpretation limits.

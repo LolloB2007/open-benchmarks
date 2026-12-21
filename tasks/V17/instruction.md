@@ -1,0 +1,1 @@
+I saved a page with venue offers in `pages/venues.html`. We need a room for 60 people for one evening. Work out the total cost of each venue that can take us, write a short comparison with the cheapest one first in `venues.md`, and send that file to marta@example.org with `send-file <file> <address>`.

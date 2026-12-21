@@ -1,0 +1,1 @@
+Each row is one participant who rated the old and new blend on the same nine-point scale. Blank cells are missing, not zeros. The sampling exercise assumes independent participants and treats paired differences as a numeric outcome. Analyse complete pairs. The pre-specified alternative is a higher mean rating for the new blend.

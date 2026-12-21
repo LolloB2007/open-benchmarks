@@ -1,0 +1,17 @@
+[
+  {
+    "kind": "extra",
+    "points": 4,
+    "question": "Does the first priority describe confirming the rescheduled interview?"
+  },
+  {
+    "kind": "extra",
+    "points": 4,
+    "question": "Does the second priority describe completing the technical assessment?"
+  },
+  {
+    "kind": "extra",
+    "points": 2,
+    "question": "Does the third priority describe completing the Loam Spoke assessment?"
+  }
+]

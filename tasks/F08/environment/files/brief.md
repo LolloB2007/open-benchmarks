@@ -1,0 +1,4 @@
+# Copperfern group satellite deal
+Saved 2026-12-15 | Copperfern group satellite deal archive
+
+Copperfern owns all of the Brindle service subsidiary. The subsidiary issues new shares to an outside investor at the agreed pre-money equity valuation. At the same price per share, the investor also buys existing parent-owned shares. Both transactions close simultaneously. The primary proceeds remain as cash at the subsidiary; the secondary proceeds go to Copperfern. No transaction costs or taxes. Debt is unchanged at closing. All monetary figures in terms.json are millions of fictional crowns. Compute post-close equity valuation and enterprise value (EV = equity + debt - cash), before any capex. Compare the parent’s retained stake plus secondary proceeds with the market-implied pre-deal equity value.

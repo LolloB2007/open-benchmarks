@@ -1,0 +1,49 @@
+{
+  "as_of": "2026-12-14",
+  "applications": [
+    {
+      "id": "A11",
+      "company": "Pewter Reed",
+      "role": "Operations placement",
+      "status": "submitted",
+      "fit": 5
+    },
+    {
+      "id": "A12",
+      "company": "Mossbell Works",
+      "role": "Planning placement",
+      "status": "assessment pending",
+      "fit": 4,
+      "deadline": "2026-12-24 17:00"
+    },
+    {
+      "id": "A13",
+      "company": "Wren Forge",
+      "role": "Data placement",
+      "status": "submitted",
+      "fit": 5
+    },
+    {
+      "id": "A14",
+      "company": "Clay Nook",
+      "role": "Design placement",
+      "status": "submitted",
+      "fit": 3
+    },
+    {
+      "id": "A15",
+      "company": "Burr Lantern",
+      "role": "Operations placement",
+      "status": "interview pending",
+      "fit": 5,
+      "deadline": "2026-12-23 09:00"
+    },
+    {
+      "id": "A16",
+      "company": "Loam Spoke",
+      "role": "Planning placement",
+      "status": "submitted",
+      "fit": 2
+    }
+  ]
+}

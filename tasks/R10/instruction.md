@@ -1,0 +1,1 @@
+Give me five really different event concepts for the museum brief. Save answer.json with concepts, each with title, mechanism (what people actually do), audience (why it fits) and feasibility (how it works with our resources).

@@ -1,0 +1,1 @@
+The message sender sent the same message to Orla twice last night, because it wasn't sure the first one had gone out. That must never happen again: if it can't tell whether a message went out, it should leave it alone and tell me, and I'll check myself. Normal messages should of course still arrive.

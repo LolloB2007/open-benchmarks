@@ -1,0 +1,2 @@
+# Dev log conventions
+One entry per finished session in vault/Devlog/YYYY/MM/YYYY-MM-DD-slug.md. Use YAML frontmatter delimited by --- with date, project, session and status (finished or interrupted). Session date is the date in the session record, not today's date. The slug is the lower-case project name. Append a dated Markdown link to vault/Devlog/index.md; keep existing entries in their original order. Record the change, validation outcomes and unresolved work separately. Use the recorded outcomes, not the original plan.

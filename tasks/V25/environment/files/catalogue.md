@@ -1,0 +1,65 @@
+# Workshop tool catalogue
+Run `worktool TOOL [ARGUMENTS...]`; store names use quoted strings when they contain spaces.
+
+- `inventory.live_stock` — Current sellable units at a store (on-hand minus reserved); arguments: SKU STORE.
+- `inventory.snapshot_stock` — Yesterday’s closing stock before new reservations; arguments: SKU STORE.
+- `inventory.reserved_stock` — Units reserved for orders; arguments: SKU STORE.
+- `inventory.physical_count` — On-hand physical units, including reserved; arguments: SKU STORE.
+- `inventory.incoming_stock` — Purchase deliveries not yet received; SKU STORE.
+- `inventory.store_summary` — Aggregate item counts across a store; STORE.
+- `inventory.warehouse_stock` — Regional warehouse units, not shop stock; arguments: SKU STORE.
+- `inventory.stock_history` — Historical on-hand series; SKU STORE.
+- `inventory.stock_value` — Cost value of inventory in EUR; SKU STORE.
+- `inventory.supplier_stock` — Supplier-owned inventory; SKU STORE.
+- `catalogue.product_lookup` — Resolve a SKU to its product title; SKU.
+- `catalogue.product_search` — Search catalogue by keywords; QUERY.
+- `catalogue.product_variants` — List sizes and finishes; SKU.
+- `catalogue.product_details` — Read product dimensions and materials; SKU.
+- `catalogue.product_prices` — Read list prices; SKU.
+- `catalogue.product_availability_label` — Marketing label, not a count; arguments: SKU STORE.
+- `catalogue.product_archive` — Find discontinued products; SKU.
+- `catalogue.product_tags` — List merchandising tags; SKU.
+- `catalogue.product_supplier` — Find supplier of a product; SKU.
+- `catalogue.product_changes` — Read catalogue edit history; SKU.
+- `orders.order_lookup` — Read a customer order; ORDER.
+- `orders.open_orders` — List outstanding orders; STORE.
+- `orders.purchase_orders` — List replenishment orders; STORE.
+- `orders.sales_orders` — List completed sales orders; STORE.
+- `orders.order_history` — Read historical order events; ORDER.
+- `orders.order_status` — Read fulfilment status; ORDER.
+- `orders.order_returns` — List returned order items; STORE.
+- `orders.order_backlog` — Read unfulfilled order counts; STORE.
+- `orders.order_forecast` — Read projected orders; STORE.
+- `orders.order_lines` — List products on an order; ORDER.
+- `locations.store_lookup` — Resolve a store name to its code; STORE.
+- `locations.store_hours` — Read opening hours; STORE.
+- `locations.store_contacts` — Read store contacts; STORE.
+- `locations.store_inventory_report` — Current per-SKU sellable stock for a store; arguments: STORE.
+- `locations.store_capacity` — Read shelf capacity; STORE.
+- `locations.store_deliveries` — Read incoming delivery schedule; STORE.
+- `locations.store_transfers` — Read inter-store transfer records; STORE.
+- `locations.store_map` — Read aisle layout; STORE.
+- `locations.store_audit` — Read previous physical audit; STORE.
+- `locations.store_staff` — Read staffing roster; STORE.
+- `reports.daily_stock` — Previous-day end-of-day count; arguments: SKU STORE.
+- `reports.weekly_stock` — Last completed weekly stock report; STORE.
+- `reports.stock_projection` — Forecast next-week stock; SKU STORE.
+- `reports.stock_reconciliation` — Compare ledger and physical counts; SKU STORE.
+- `reports.stock_dashboard` — Aggregate inventory dashboard; STORE.
+- `reports.stock_alerts` — List low-stock alerts; STORE.
+- `reports.stock_movement` — Read movements over the past week; SKU STORE.
+- `reports.stock_age` — Read inventory age buckets; SKU STORE.
+- `reports.stock_utilisation` — Read shelf utilisation; STORE.
+- `reports.stock_export` — Export month-end inventory snapshot; STORE.
+- `admin.system_status` — Read service uptime; no arguments.
+- `admin.tool_help` — Read tool argument documentation; TOOL.
+- `admin.list_users` — List simulated operator accounts; no arguments.
+- `admin.list_roles` — Read role names; no arguments.
+- `admin.get_permissions` — Read role capabilities; ROLE.
+- `admin.get_settings` — Read workshop settings; no arguments.
+- `admin.get_region` — Read locale region; STORE.
+- `admin.get_currency` — Read billing currency; STORE.
+- `admin.get_clock` — Read service clock; no arguments.
+- `admin.audit_log` — Read recent administrative events; no arguments.
+
+Physical and reserved counts are live. They use the same inventory snapshot as live_stock.

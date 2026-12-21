@@ -1,0 +1,1 @@
+Find the model we should use from the saved pages. In answer.json give model, evidence (list of id, source, quote for each requirement) and rejected (object mapping the other model names to the ID of a requirement they fail).

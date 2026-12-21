@@ -1,0 +1,21 @@
+{
+  "event": {
+    "name": "Ferrovia Workshop",
+    "date": "2026-12-29",
+    "venue": "Miren Hall",
+    "sessions": {
+      "morning": {
+        "en": "Morning",
+        "it": "Mattina"
+      },
+      "evening": {
+        "en": "Evening",
+        "it": "Sera"
+      }
+    }
+  },
+  "staff": {
+    "user": "staff",
+    "password": "cedar-41"
+  }
+}

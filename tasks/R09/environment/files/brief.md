@@ -1,0 +1,4 @@
+# Tamarack paper trading protocol
+Saved 2026-12-16 | Tamarack paper trading protocol archive
+
+At 10:00 decide independently for each symbol (these are separate what-if orders, not a simultaneous basket). Use the most recent feature record at or before 10:00. A calibrated long probability at least the threshold means long; a probability at most one minus the threshold means short; otherwise flat. Entry is the observed price. Stop distance is ATR times the policy multiple, take profit is reward_risk times stop distance. Risk includes the full round-trip commission per unit. Position notional is absolute units times entry. Round units down to the lot size. Flat orders use zero units and null entry, stop and target. Do not trade when any required feature is missing. All orders are hypothetical.

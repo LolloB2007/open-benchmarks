@@ -1,0 +1,1 @@
+Plan programme P and programme Q from 2031-Autumn through the earliest finish. Use programmes.csv, rules.md and decision.md. Save answer.json with approved and denied timetables (objects mapping YYYY-Autumn or YYYY-Spring to arrays of module IDs) and note saying when each plan applies. Include only terms with scheduled modules.

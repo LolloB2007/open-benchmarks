@@ -1,0 +1,1 @@
+Turn the three equipment intake messages into intake.json, a JSON array with ticket_id, requester, department, item, quantity, needed_by (YYYY-MM-DD), delivery_location and approved (boolean). Use JSON null for missing fields, no commentary.

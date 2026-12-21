@@ -1,0 +1,13 @@
+{
+  "site.title": "Notes",
+  "nav.home": "Home",
+  "actions.read": "Read",
+  "status.draft": "Draft",
+  "status.published": "Published",
+  "status.archived": "Archived",
+  "division.energy": "Energy",
+  "division.infrastructure": "Infrastructure",
+  "legacy.welcome": "Old welcome",
+  "legacy.badge": "Old badge",
+  "legacy.footer": "Old footer"
+}

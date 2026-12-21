@@ -1,0 +1,1 @@
+Can you review this backtest and tell me whether the 4% monthly target is believable? Reconcile the reported, cost-adjusted and defensible corrected returns from the supplied data. Save answer.json with months (id YYYY-MM, gross_pct, net_pct, corrected_pct), excluded_trades (IDs), assessment and sources (file paths).

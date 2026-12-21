@@ -1,0 +1,1 @@
+Read brief.md, the saved listings, office policies and the application ledger. Save answer.json with roles, each containing id, eligibility (confirmed or unclear), sources (relative citation paths) and note. Include only confirmed suitable roles and unresolved eligibility cases that otherwise fit. Cite office-specific policy when needed.

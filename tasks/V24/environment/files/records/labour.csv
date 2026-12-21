@@ -1,0 +1,12 @@
+id,description,hours,rate,status
+L1,assembly,8,45,committed
+L2,registration,6,35,committed
+L3,facilitation,4,50,committed
+L4,setup,3.5,40,committed
+L5,teardown,2.5,40,committed
+L6,technical desk,7,42,committed
+L7,accessibility support,3,55,committed
+L8,second rehearsal,2,45,cancelled
+L9,volunteer induction,4,0,committed
+L10,extra evening cover,3,60,optional
+L11,briefing,1.5,38,committed

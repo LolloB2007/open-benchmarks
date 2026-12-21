@@ -1,0 +1,1 @@
+How much debt can this project support under the two coverage tests? Save answer.json with dscr_capacity, llcr_capacity, debt_capacity, annual_debt_service (millions of crowns), binding (ratio name), binding_dscr_year, actual_min_dscr and actual_llcr (ratios, not percentages).

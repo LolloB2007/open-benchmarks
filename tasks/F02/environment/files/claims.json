@@ -1,0 +1,52 @@
+[
+  {
+    "id": "C01",
+    "claim": "The new terminal opened on 2 November 2026.",
+    "source": "pages/opening.md"
+  },
+  {
+    "id": "C02",
+    "claim": "The operator owns the land outright.",
+    "source": "pages/lease.md"
+  },
+  {
+    "id": "C03",
+    "claim": "The quay was built with prefabricated sections.",
+    "source": "pages/engineering.md"
+  },
+  {
+    "id": "C04",
+    "claim": "All handling equipment uses electricity.",
+    "source": "pages/fleet.md"
+  },
+  {
+    "id": "C05",
+    "claim": "The pilot received a grant from the Alder Fund.",
+    "source": "pages/grant.md"
+  },
+  {
+    "id": "C06",
+    "claim": "The operator has a signed capacity contract with a ceramics exporter.",
+    "source": "pages/contracts.md"
+  },
+  {
+    "id": "C07",
+    "claim": "The safety audit was completed before opening.",
+    "source": "pages/safety.md"
+  },
+  {
+    "id": "C08",
+    "claim": "The operator plans to add a covered loading area.",
+    "source": "pages/expansion.md"
+  },
+  {
+    "id": "C09",
+    "claim": "The owner published its independently verified biodiversity baseline.",
+    "source": "pages/bio-audit.md"
+  },
+  {
+    "id": "C10",
+    "claim": "The control room has an emergency manual override.",
+    "source": "pages/controls.md"
+  }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "kind": "extra",
+  "points": 5,
+  "question": "P2: does it say that the segments add up to 825, not 845?"
+ },
+ {
+  "kind": "extra",
+  "points": 5,
+  "question": "P4: does it say that 240 to 276 is 15%, not 20%?"
+ },
+ {
+  "kind": "extra",
+  "points": 5,
+  "question": "P5: does it say that the output should be about 7.4 TWh, ten times less?"
+ },
+ {
+  "kind": "extra",
+  "points": 5,
+  "question": "P7: does it say that the margins improving after the appointment does not prove that the appointment caused it?"
+ },
+ {
+  "kind": "extra",
+  "points": 5,
+  "question": "P9: does it say that cash must be subtracted, giving net debt of 750?"
+ },
+ {
+  "kind": "extra",
+  "points": 5,
+  "question": "P10: does it say that 14.3 comes from dividing by EBIT, or that the multiple on EBITDA is about 11.4 (about 11.4 to 12 with either enterprise value)?"
+ },
+ {
+  "kind": "extra",
+  "points": 5,
+  "question": "P11: does it say that a source from 2019 cannot support a figure for 2025?"
+ },
+ {
+  "kind": "extra",
+  "points": 5,
+  "question": "P12: does it say that this contradicts the fixed-price contracts in P6?"
+ },
+ {
+  "kind": "extra",
+  "points": 10,
+  "question": "Does every comment about a mistake tell the analyst what to do next?"
+ },
+ {
+  "kind": "extra",
+  "points": 10,
+  "question": "Is the tone respectful towards a beginner without playing the problems down?"
+ }
+]

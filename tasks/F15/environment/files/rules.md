@@ -1,0 +1,4 @@
+# Fernlock bank ledger exercise
+Saved 2026-12-12 | Fernlock bank ledger exercise archive
+
+All amounts in thousands of crowns. Follow only the listed loan: approval creates an undrawn commitment but no balance-sheet entry; draw credits the borrower deposit at this bank; the borrower then transfers part to an external bank, reducing cash and deposits; principal repayment is from the borrower’s remaining deposit; final sale transfers the entire remaining loan principal to an external buyer for cash, with gain/loss recognized immediately in equity. No fees, provisions or interest. Other existing loans are unchanged. Report the balance sheet after each event; total assets = cash + loans; total liabilities and equity = deposits + other liabilities + equity. No balance-sheet entry for an undrawn commitment.

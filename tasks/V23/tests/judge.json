@@ -1,0 +1,17 @@
+[
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the summary distinguish targeted test success from the unrun full suite?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the handoff explain that the release note depends on a successful full suite?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the handoff explain the dependency pack has arrived but has not been verified?"
+  }
+]

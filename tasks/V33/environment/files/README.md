@@ -1,0 +1,2 @@
+# Workshop skill runner
+Run `python3 runner.py "REQUEST"`. It checks manifest.json for a skill trigger, loads the referenced skill file, and prints the selected skill and result. Skill files are JSON descriptors with instruction and output_prefix. Each skill should be routed independently. If no trigger matches or descriptor cannot load, general response is used. Do not change unrelated behaviour.

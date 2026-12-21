@@ -1,0 +1,65 @@
+[
+  {
+    "service": "rill-index",
+    "protocol": "tcp",
+    "address": "127.0.0.1",
+    "port": 7632,
+    "ipv6_only": false
+  },
+  {
+    "service": "lumen-metrics",
+    "protocol": "udp",
+    "address": "0.0.0.0",
+    "port": 7633,
+    "ipv6_only": false
+  },
+  {
+    "service": "quill-render",
+    "protocol": "tcp",
+    "address": "0.0.0.0",
+    "port": 7634,
+    "ipv6_only": false
+  },
+  {
+    "service": "quill-discovery",
+    "protocol": "udp",
+    "address": "127.0.0.1",
+    "port": 7634,
+    "ipv6_only": false
+  },
+  {
+    "service": "harbor-cache",
+    "protocol": "tcp",
+    "address": "127.0.0.1",
+    "port": 7635,
+    "ipv6_only": false
+  },
+  {
+    "service": "reed-events",
+    "protocol": "tcp",
+    "address": "::",
+    "port": 7636,
+    "ipv6_only": true
+  },
+  {
+    "service": "tarn-stream",
+    "protocol": "tcp",
+    "address": "::",
+    "port": 7637,
+    "ipv6_only": false
+  },
+  {
+    "service": "silt-admin",
+    "protocol": "tcp",
+    "address": "192.0.2.18",
+    "port": 7638,
+    "ipv6_only": false
+  },
+  {
+    "service": "dune-watch",
+    "protocol": "tcp",
+    "address": "127.0.0.1",
+    "port": 7640,
+    "ipv6_only": false
+  }
+]

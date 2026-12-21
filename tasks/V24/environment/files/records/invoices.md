@@ -1,0 +1,2 @@
+# Invoice cross-check | 2026-12-12
+The venue room invoice V1 includes the room and chairs. The shared audio kit is listed in the venue booking schedule for coordination, but invoice E2 (equipment supplier) covers it; the venue invoice does not. V2 cleaning is compulsory and separately invoiced. V3 late checkout was not ordered. E7 and V6 are approved credits, not positive charges. E10 is a complimentary receiver; V9 is included in the venue service. L9 is genuine unpaid volunteer time. The parking bay V7 is for equipment delivery and is a committed venue charge.

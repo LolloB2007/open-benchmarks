@@ -1,0 +1,2 @@
+# Riepilogo spese | 2026-11-20
+Il registro è un CSV UTF-8 con intestazioni data,categoria,importo,stato. Le date sono ISO (AAAA-MM-GG). Gli importi sono in euro, con punto decimale; i rimborsi sono negativi e una spesa gratuita può valere zero. La categoria è il testo del campo (senza spazi esterni). Lo script deve funzionare con Python 3 e la sola libreria standard. L'esempio non è un limite ai dati che può leggere.

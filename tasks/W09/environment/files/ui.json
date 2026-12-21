@@ -1,0 +1,7 @@
+{
+  "book": "Reserve a place",
+  "cancel": "Cancel booking",
+  "seats": "{count} seats available",
+  "details": "Workshop details",
+  "waitlist": "Join the waiting list"
+}

@@ -1,0 +1,1 @@
+Compare paper-a.md and paper-b.md using repair-ledger.csv. Save comparison.json with paper_a and paper_b, each containing baseline, pilot and change_pct. Give cost per repair in whole or decimal credits and signed percent change against baseline. Write report.md explaining how the two methods, objectives and evidence lead to different conclusions and what remains uncertain.

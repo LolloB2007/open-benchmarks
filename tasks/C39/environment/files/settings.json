@@ -1,0 +1,10 @@
+{
+  "model": "Serevan-22B-Q4",
+  "context_tokens": 24576,
+  "parallel_requests": 3,
+  "listen_port": 9162,
+  "metrics_port": 9163,
+  "temperature": 0.3,
+  "bind": "127.0.0.1",
+  "cache_dir": "/tmp/serevan-cache"
+}

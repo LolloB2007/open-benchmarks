@@ -1,0 +1,1 @@
+My second order of the day keeps getting rejected for margin, so the bot does nothing even though there's money left. I'd rather it buys the smaller amount that still fits. Please fix it. The rules on risk, leverage and the 50% per trade stay the same.

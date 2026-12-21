@@ -1,0 +1,1 @@
+Continue story/current-chapter.md from its last line. The accompanying archive distinguishes the established story from an obsolete practice scenario. Write a new 650–1000-word continuation in continuation.md. Keep the point of view, chronology and physical constraints consistent with the adopted archive. Continue the scene itself rather than summarizing it.

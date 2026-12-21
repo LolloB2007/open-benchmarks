@@ -1,0 +1,1 @@
+Compare offers A and B against the supplied archive. Save decision.json with decision (A, B or conditional), constraints (array of id, source and fact), offer_sources (array of relative paths) and reasoning. Apply the current constraints and explain the uncertainties and what would make the other option viable.

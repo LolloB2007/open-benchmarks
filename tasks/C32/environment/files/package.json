@@ -1,0 +1,1 @@
+{ "name": "paper-bot", "type": "module", "scripts": { "test": "node --test" } }

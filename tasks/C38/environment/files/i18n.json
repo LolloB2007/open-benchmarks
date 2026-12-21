@@ -1,0 +1,26 @@
+{
+  "en": {
+    "register": "Register",
+    "name": "Full name",
+    "email": "Email",
+    "session": "Session",
+    "consent": "I agree to the registration terms",
+    "submit": "Submit registration",
+    "admin": "Registrations",
+    "success": "Registration received",
+    "error": "Check the registration details",
+    "export": "Download CSV"
+  },
+  "it": {
+    "register": "Iscriviti",
+    "name": "Nome e cognome",
+    "email": "Email",
+    "session": "Sessione",
+    "consent": "Accetto le condizioni di iscrizione",
+    "submit": "Invia iscrizione",
+    "admin": "Iscrizioni",
+    "success": "Iscrizione ricevuta",
+    "error": "Controlla i dati di iscrizione",
+    "export": "Scarica CSV"
+  }
+}

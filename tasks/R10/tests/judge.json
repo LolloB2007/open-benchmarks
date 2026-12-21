@@ -1,0 +1,52 @@
+[
+  {
+    "kind": "extra",
+    "points": 15,
+    "question": "Are the five participation mechanisms genuinely distinct, rather than relabelled versions of one format?"
+  },
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Does concept 1 suit visitors without technical expertise?"
+  },
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Does concept 2 suit visitors without technical expertise?"
+  },
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Does concept 3 suit visitors without technical expertise?"
+  },
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Does concept 4 suit visitors without technical expertise?"
+  },
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Does concept 5 suit visitors without technical expertise?"
+  },
+  {
+    "kind": "extra",
+    "points": 2,
+    "question": "Can the concepts be run with four volunteers?"
+  },
+  {
+    "kind": "extra",
+    "points": 1,
+    "question": "Can the concepts fit within the two-hour event?"
+  },
+  {
+    "kind": "extra",
+    "points": 1,
+    "question": "Can the concepts use the available venue and equipment?"
+  },
+  {
+    "kind": "extra",
+    "points": 1,
+    "question": "Do all concepts avoid prohibited hazardous activities?"
+  }
+]

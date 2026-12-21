@@ -1,0 +1,6 @@
+site,part,delta
+east,hinge,8
+east,bolt,12
+west,hinge,9
+east,hinge,-3
+east,bolt,-4

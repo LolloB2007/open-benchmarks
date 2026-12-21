@@ -1,0 +1,1 @@
+Can you rewrite the README so a new person can run the included example from scratch without internet? Save README.md with what Binlog does, prerequisites, a runnable quick-start in a fenced bash or sh block, the expected result and how to use their own data.

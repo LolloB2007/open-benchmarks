@@ -1,0 +1,27 @@
+[
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Does the reply clearly connect the team decision to the supplied constraints in plain, courteous language?"
+  },
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Is the refusal unmistakable?"
+  },
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Does the reply avoid a false promise of future collaboration?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does it explain the staffing constraint without blaming the partner?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does it preserve goodwill?"
+  }
+]

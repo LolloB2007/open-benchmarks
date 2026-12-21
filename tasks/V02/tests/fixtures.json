@@ -1,0 +1,9 @@
+{
+  "vault/index.md": "32a9c59c29654c939fa2ab544c7dfadb455ad72e703ef7091f726801a4fa1747",
+  "vault/decisions/01.md": "88032a0affa40d3eb4b96fc7b819f930e1dfc2f25ece68aef4acfc2b29c11941",
+  "vault/decisions/02.md": "a5bd4e9feb514ef08a50bb495673c37e1b1fa8bbe5c8be98b63fb5bf72200013",
+  "vault/decisions/03.md": "f821b2cdd33d4267d1e940b0ab78b58d87d18df351e496bd7cd70d9fed4a4672",
+  "vault/proposals/next.md": "bc283e7350839d6c4193b280d7bdd432cc04e6a8351ce1e9bfdc9a35506dbff2",
+  "vault/mirror/status.md": "bd52a4961eb3993b4ca436bf20874954552abf755a2f402af9b7e1f9bdd38ce5",
+  "vault/ops/rollback.md": "e2ad6ddc668e20371b2bfa8403568132fa04898f806ac33e023cdec985643d9c"
+}

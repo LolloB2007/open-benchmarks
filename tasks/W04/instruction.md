@@ -1,0 +1,1 @@
+Write a professional social-media post for the fictional Repair After Hours event using event.md and style.md. Save post.md, 80–150 words. Thank the contributors and describe the evening accurately, with proportionate pride.

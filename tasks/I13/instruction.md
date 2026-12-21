@@ -1,0 +1,1 @@
+Could you check the latest Vela sheet against the previous version and my feedback? Save review.json with fixed, missed and unrequested lists. Each entry should say what you see and where; use the feedback IDs for requested changes. Don't approve it just because the overall look is nicer.

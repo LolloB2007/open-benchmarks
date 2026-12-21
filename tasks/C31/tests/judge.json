@@ -1,0 +1,7 @@
+[
+  {
+    "kind": "extra",
+    "points": 15,
+    "question": "Does the report correctly identify both faults, explain how missing open sessions propagate, and give the correct before-and-after metrics with costs?"
+  }
+]

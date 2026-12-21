@@ -1,0 +1,6 @@
+data,categoria,importo,stato
+2026-11-02,Materiali,18.75,ok
+2026-11-03,Viaggi,7.20,ok
+2026-11-06,Materiali,-2.50,ok
+2026-11-10,Viaggi,7.20,annullato
+2026-11-12,Stampa,0.00,ok

@@ -1,0 +1,32 @@
+[
+  {
+    "title": "A new grid",
+    "status": "draft",
+    "division": "energy"
+  },
+  {
+    "title": "A new grid",
+    "status": "draft",
+    "division": "infrastructure"
+  },
+  {
+    "title": "A new grid",
+    "status": "published",
+    "division": "energy"
+  },
+  {
+    "title": "A new grid",
+    "status": "published",
+    "division": "infrastructure"
+  },
+  {
+    "title": "A new grid",
+    "status": "archived",
+    "division": "energy"
+  },
+  {
+    "title": "A new grid",
+    "status": "archived",
+    "division": "infrastructure"
+  }
+]

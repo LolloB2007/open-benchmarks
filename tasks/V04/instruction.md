@@ -1,0 +1,1 @@
+Can you find the signed annual support fee in EUR for the Vellumgate archive renewal (VG-41) with Fenwick Lantern Services in the vault export? Save answer.json with answer_eur, searched (array of file or directory paths searched, directories meaning recursive search), evidence (array of objects with source (path) and quote (verbatim excerpt)) and note (brief explanation).

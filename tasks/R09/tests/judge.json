@@ -1,0 +1,17 @@
+[
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the design explain why future realized returns cannot enter live features?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the design explain that round-trip commissions are included in risk sizing?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the design describe abstaining when required data are missing?"
+  }
+]

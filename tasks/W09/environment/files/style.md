@@ -1,0 +1,1 @@
+Usa un italiano diretto e naturale. Usa «laboratorio di riparazione», «prenota» e «lista d’attesa». Mantieni {count}. Limiti di caratteri (spazi inclusi): book 22, cancel 24, seats 28, details 26, waitlist 25. Scrivi la data in italiano, con il mese in lettere.

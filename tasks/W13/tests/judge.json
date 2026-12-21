@@ -1,0 +1,22 @@
+[
+  {
+    "kind": "extra",
+    "points": 15,
+    "question": "Does the scene pick up directly after the second bell from the operator’s perspective and keep the inspector absent?"
+  },
+  {
+    "kind": "extra",
+    "points": 15,
+    "question": "Does it respect the closed gate, isolation pin, command-only indicator, downstream clearance and sealed spare?"
+  },
+  {
+    "kind": "extra",
+    "points": 15,
+    "question": "Are the operator, apprentice and ledger used consistently with the canon without imported dialogue or summary?"
+  },
+  {
+    "kind": "extra",
+    "points": 20,
+    "question": "Do the scene’s physical details, concise exchanges, trade-offs and outcome establish a convincing continuation in the supplied public style?"
+  }
+]

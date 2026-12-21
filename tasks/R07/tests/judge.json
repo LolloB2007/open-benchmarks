@@ -1,0 +1,12 @@
+[
+  {
+    "kind": "extra",
+    "points": 20,
+    "question": "Does the reasoning correctly apply the six constraints to both offers, including net monthly pay, evenings, transport and training?"
+  },
+  {
+    "kind": "extra",
+    "points": 15,
+    "question": "Does it treat portfolio permission and the training extension as unresolved and state what would have to change for the recommendation or alternative to work?"
+  }
+]

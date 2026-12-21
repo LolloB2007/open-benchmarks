@@ -1,0 +1,5 @@
+- Valuation date: 31 December 2025. Cash flows arrive at the end of each year.
+- Free cash flow = EBIT x (1 - tax) + depreciation - capex - increase in net working capital. Tax rate 24%.
+- WACC 8.5%. Terminal growth 2.0%, applied to the 2030 free cash flow.
+- Equity value = enterprise value - net debt - minority interests.
+- Cases, one at a time: `wacc_up`: WACC +1 percentage point. `growth_down`: terminal growth -0.5 points. `margin_down`: EBITDA margin -2 points in every forecast year, depreciation unchanged. `capex_up`: capex +10% in every forecast year, depreciation unchanged.

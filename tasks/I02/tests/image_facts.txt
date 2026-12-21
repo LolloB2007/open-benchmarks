@@ -1,0 +1,1 @@
+The plot is clipped along its upper edge. Seven bar tops are visible: North 32, 48, 66, 74; South 26, 39, 55. The top of the final South bar is not visible; the column extends beyond the frame. The visible y-axis ticks establish a linear scale. No exact final South value is recoverable from the visible crop. No unit is printed.

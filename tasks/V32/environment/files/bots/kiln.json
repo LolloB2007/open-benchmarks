@@ -1,0 +1,8 @@
+{
+  "domain": "supplier quotes",
+  "rules": {
+    "price_basis": "including tax",
+    "rounding": "2 decimals",
+    "delivery_terms": "retain source wording"
+  }
+}

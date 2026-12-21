@@ -1,0 +1,1 @@
+Can you pull the details from these two pages into answer.json? For poster use title, date, start, end, location, seats, registration_deadline, email and price_eur; for note use form, delivery_date, responsible, material, storage, pickup_date, pickup_time and deposit_eur.

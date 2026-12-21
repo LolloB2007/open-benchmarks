@@ -1,0 +1,32 @@
+[
+  {
+    "kind": "extra",
+    "points": 6,
+    "question": "Does the S1 critique explain the occupancy conflict?"
+  },
+  {
+    "kind": "extra",
+    "points": 6,
+    "question": "Does the S2 critique explain the electrical load conflict?"
+  },
+  {
+    "kind": "extra",
+    "points": 6,
+    "question": "Does the S3 critique explain the supervision conflict?"
+  },
+  {
+    "kind": "extra",
+    "points": 6,
+    "question": "Does the S4 critique explain the delivery-date conflict?"
+  },
+  {
+    "kind": "extra",
+    "points": 6,
+    "question": "Does the S5 critique explain the privacy conflict?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Is the response a critique rather than a rewritten rollout plan?"
+  }
+]

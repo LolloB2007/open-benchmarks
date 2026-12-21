@@ -1,0 +1,27 @@
+[
+  {
+    "kind": "extra",
+    "points": 3,
+    "question": "Does the note state that the executed price schedule is absent from the vault export?"
+  },
+  {
+    "kind": "extra",
+    "points": 3,
+    "question": "Does the note distinguish the draft offer from the signed fee?"
+  },
+  {
+    "kind": "extra",
+    "points": 3,
+    "question": "Does the note distinguish internal planning amounts from the signed fee?"
+  },
+  {
+    "kind": "extra",
+    "points": 3,
+    "question": "Does the note distinguish the one-off indexing fee from annual support?"
+  },
+  {
+    "kind": "extra",
+    "points": 3,
+    "question": "Does the note distinguish VG-44 scanning support from VG-41?"
+  }
+]

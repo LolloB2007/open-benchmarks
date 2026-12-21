@@ -1,0 +1,32 @@
+[
+  {
+    "kind": "core",
+    "points": 10,
+    "question": "Does the section argue that the discount reflects the tender rather than the weather?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does it treat management's 'highly likely' as an unsupported claim?"
+  },
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Does the section connect each material fact to its implication for the investment argument, using only the supplied evidence?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Are the paragraphs logically ordered and connected so the reasoning is easy for a general business reader to follow?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Is the prose specific and economical, without unsupported generalisations or redundant claims?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does it take a clear position without needless hedging?"
+  }
+]

@@ -1,0 +1,2 @@
+# Workshop cost rules | 2026-12-09
+Use the latest cost register rows. Labour is hours × rate, equipment is units × price, and venue is the sum of its booked charges. No tax; all EUR. Each worker owns exactly one section. Optional and cancelled lines are excluded; zero-price committed lines remain valid records. Negative committed entries are signed credits and must reduce the subtotal. Shared services are billed only in the section on their invoice. No additional contingency or rounding adjustment is required.

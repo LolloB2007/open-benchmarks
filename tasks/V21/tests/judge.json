@@ -1,0 +1,17 @@
+[
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the note acknowledge the failed index read?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the note identify the indexed result as outdated?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the note explain how the current result was independently verified?"
+  }
+]

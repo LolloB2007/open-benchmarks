@@ -1,0 +1,12 @@
+[
+ {
+  "kind": "extra",
+  "points": 5,
+  "question": "Does the reason explain why nothing on the chosen replacement port blocks a TCP listener on 127.0.0.1 (no conflicting listener and no conflicting reservation)?"
+ },
+ {
+  "kind": "extra",
+  "points": 5,
+  "question": "Is everything the reason says about the listeners and reservations correct according to the host files?"
+ }
+]

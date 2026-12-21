@@ -1,0 +1,1 @@
+Can you bring my ledger up to date from the ten emails and tell me what to do first? Save updated.json with applications (same fields as the old ledger, keyed by id or list with id; add interview time if relevant), totals (submitted, active, rejected, assessment_pending, interview_pending), and priorities (ordered list of id, action, deadline).

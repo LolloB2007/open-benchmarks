@@ -1,0 +1,1 @@
+Can you prep talking points for the three interview questions using the candidate notes, then challenge the weak answers in practice.md? Save prep.json with talking_points (question, experience_ids, points as short bullets) and challenges (question, issue, probe).

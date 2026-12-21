@@ -1,0 +1,22 @@
+[
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Is every claimed skill or experience supported by the record?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the entry emphasize relevance to data validation?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does it distinguish personal contribution from the team’s work?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Is it concise and suitable for a CV?"
+  }
+]

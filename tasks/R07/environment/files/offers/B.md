@@ -1,0 +1,1 @@
+Offer B starts 2032-06-12, pays 1180, costs 30 for travel, leaves three evenings free, and includes 32 supervised hours. An eight-hour extension and portfolio permission would require separate approvals.

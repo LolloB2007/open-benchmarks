@@ -1,0 +1,16 @@
+{
+  "tool": {
+    "estimate": 1.1,
+    "se": 1.02
+  },
+  "interaction": {
+    "estimate": 1.6,
+    "se": 0.5
+  },
+  "critical": 1.97529,
+  "prior_values": [
+    -2,
+    0,
+    2
+  ]
+}

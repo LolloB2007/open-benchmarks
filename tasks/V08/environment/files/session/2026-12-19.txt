@@ -1,0 +1,8 @@
+Dockfen | S-147 | 2026-12-19 | closed at 18:42
+09:20 Plan: replace CSV reader, add streaming import, deploy staging.
+10:13 Found CRLF inside quoted CSV cells; preserved embedded line breaks rather than stripping them globally.
+11:47 Commit 6fa431c: parser now handles embedded CRLF in quoted fields. No streaming implementation was made.
+13:21 Initial test run 18 passed, 1 failed (quoted blank cell).
+14:05 Commit 9b67d2e: fix quoted empty fields. Final parser suite: 19 passed, 0 failed.
+15:50 UI smoke: 3 passed. Staging deploy deferred; credentials expired.
+18:42 Session finished. Follow-up: streaming import (DF-62), renew staging credentials (DF-65). No deployment attempted.

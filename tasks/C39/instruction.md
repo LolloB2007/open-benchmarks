@@ -1,0 +1,1 @@
+The local model service stopped answering after yesterday’s changes. Can you get it running again without losing the setup we were using, and leave incident.md explaining what happened and what you changed? Verify that it actually answers a request.

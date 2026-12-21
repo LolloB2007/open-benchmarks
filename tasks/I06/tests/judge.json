@@ -1,0 +1,12 @@
+[
+  {
+    "kind": "extra",
+    "points": 20,
+    "question": "Does the answer identify the normal-priority row that remains visible and the unchanged timestamp despite the other state changes?"
+  },
+  {
+    "kind": "extra",
+    "points": 20,
+    "question": "Does it keep causal hypotheses clearly separate from what the screens show and avoid claiming confirmed data loss or a specific cause?"
+  }
+]

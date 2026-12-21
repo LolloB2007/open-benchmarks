@@ -1,0 +1,7 @@
+{
+  "domain": "expense reports",
+  "rules": {
+    "price_basis": "including tax",
+    "rounding": "2 decimals"
+  }
+}

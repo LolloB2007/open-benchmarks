@@ -1,0 +1,1 @@
+I need the three workshop cost sections checked by separate workers and then combined. Use the worker reports in reports/ and the underlying records. Save review.json with assignments (array of worker, scope, deliverable), findings (array of objects with worker, item, explanation), and totals (object with labour, equipment, venue and grand_total in EUR).

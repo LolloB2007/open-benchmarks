@@ -1,0 +1,1 @@
+Using just the readings, explain how the toll reform, merchant credit and railway could have affected Ternhaven commerce and what limits the evidence. Save answer.json with claims (a list of claim, source file and supporting quote, plus an optional id) and synthesis (a short connecting paragraph).

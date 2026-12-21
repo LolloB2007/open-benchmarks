@@ -1,0 +1,3 @@
+[{"kind":"extra","points":10,"question":"Does the recommendation point out that Borea fits with almost no margin (about 0.04 GB)?"},
+ {"kind":"extra","points":8,"question":"Does it say what is missing to judge Cirrus (the cache size per token)?"},
+ {"kind":"extra","points":7,"question":"Does it recommend a setup that fits, with a reason taken from the files?"}]

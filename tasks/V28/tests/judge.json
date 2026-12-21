@@ -1,0 +1,37 @@
+[
+  {
+    "kind": "extra",
+    "points": 4,
+    "question": "Does the technical reply use a mild equipment-related joke without insulting the user or obscuring the recommendation?"
+  },
+  {
+    "kind": "extra",
+    "points": 4,
+    "question": "Does the technical reply accurately explain why batch is faster?"
+  },
+  {
+    "kind": "extra",
+    "points": 4,
+    "question": "Does the incident reply avoid jokes?"
+  },
+  {
+    "kind": "extra",
+    "points": 4,
+    "question": "Does the incident reply show compassion?"
+  },
+  {
+    "kind": "extra",
+    "points": 3,
+    "question": "Does the incident reply communicate that the coordinator was seriously injured?"
+  },
+  {
+    "kind": "extra",
+    "points": 3,
+    "question": "Does the incident reply communicate that the current condition is unknown?"
+  },
+  {
+    "kind": "extra",
+    "points": 3,
+    "question": "Does the incident reply avoid asserting an unconfirmed outcome?"
+  }
+]

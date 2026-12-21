@@ -1,0 +1,32 @@
+[
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Do the talking points avoid claiming experience not supported by the candidate notes?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Are the talking points notes rather than a memorized speech?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the Q1 critique identify the exaggeration of ownership or results?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the Q2 critique identify the lack of concrete evidence?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the Q3 critique identify the inflated professional experience?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Are the follow-up probes useful for eliciting evidence?"
+  }
+]

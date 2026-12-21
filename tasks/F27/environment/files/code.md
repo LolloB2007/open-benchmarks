@@ -1,0 +1,3 @@
+# Course Harbour Code, 2026-09-25
+An offer may specify time and method of acceptance. In the absence of express receipt language, posted acceptance is effective on dispatch. Express arrival or receipt terms prevail. Electronic notices arrive when they reach the designated inbox; actual reading is unnecessary. A late acceptance is ineffective unless a new offer is made and accepted. Acceptance must correspond to the offer. A conditional reply is a counteroffer. Silence does not alone amount to assent. Conduct can accept only where it objectively matches the offered terms. Immediate rejection of nonconforming delivery is not acceptance.
+A separate chapter on title transfer concerns existing contracts only. It is not necessary to cite section numbers.

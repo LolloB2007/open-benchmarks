@@ -1,0 +1,1 @@
+Turn paper.md into a seven-slide portrait carousel. Save editable carousel.tex and compiled carousel.pdf using portrait-layout.tex unchanged. Follow the slide order in brief.md. Include both supplied charts, their source and date, the findings, ceiling, review date and limitations. Keep each slide inside the page area.

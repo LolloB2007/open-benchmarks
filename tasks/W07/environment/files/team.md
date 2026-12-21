@@ -1,0 +1,2 @@
+# 2026-12-18 | team meeting
+Decline the January pop-up as proposed. The group has its own January programme and cannot guarantee staffing or offer exclusive branding. We enjoyed the October collaboration and would be open to discussing a later, smaller event if schedules and terms work. There is no approved date, budget or commitment. Orla is a longstanding contact; keep the reply warm and direct. Sign as Remi Hale, North Reed Collective.

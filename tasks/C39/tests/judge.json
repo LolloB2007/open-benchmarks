@@ -1,0 +1,17 @@
+[
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the report explain that the three simultaneous KV reservations exceed the budget?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the report explain why retaining the approved context length matters?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the report distinguish the allocation failure from the downstream connection refusal?"
+  }
+]

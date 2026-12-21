@@ -1,0 +1,32 @@
+[
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Does the local-first case explain the field-connectivity benefit?"
+  },
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Does the central-first case explain the benefit of a single authoritative history?"
+  },
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Does the local-first case acknowledge the cost of reconciliation?"
+  },
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Does the central-first case acknowledge the offline-capture problem?"
+  },
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Does the objection identify a substantial weakness of the selected option?"
+  },
+  {
+    "kind": "extra",
+    "points": 10,
+    "question": "Does the response offer a credible mitigation for that objection under pilot constraints?"
+  }
+]

@@ -1,0 +1,1 @@
+Ti ho lasciato la trascrizione del vocale in inbox. Mi fai una lista operativa in piano.json, array di oggetti con id (il codice della pratica), azione, quando e dettagli, così posso passarla a chi deve occuparsene?

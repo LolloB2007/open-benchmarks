@@ -1,0 +1,6 @@
+{
+  "domain": "materials planning",
+  "rules": {
+    "rounding": "whole units"
+  }
+}

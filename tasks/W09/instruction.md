@@ -1,0 +1,1 @@
+Traduci in italiano naturale announcement.md e le stringhe di ui.json, rispettando style.md. Salva annuncio.md e ui-it.json. Mantieni le chiavi e i segnaposto. Non cambiare data, orari, età minima o condizioni di accesso.

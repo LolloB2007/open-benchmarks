@@ -1,0 +1,8 @@
+module,offered,credits,requires
+P1,Autumn,12,
+P2,Spring,12,P1
+P3,Autumn,12,P2
+Q0,Autumn,12,
+Q1,Autumn,12,Q0
+Q2,Spring,12,Q1
+Q3,Autumn,12,Q2

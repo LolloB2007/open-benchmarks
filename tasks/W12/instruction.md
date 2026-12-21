@@ -1,0 +1,1 @@
+Peux-tu corriger ces dix phrases au niveau français C1 et expliquer précisément chaque correction, sans réécrire celles qui sont grammaticalement correctes ? Enregistre corrections.json avec corrections, une liste de id, sentence (phrase complète) et explanation (en français).

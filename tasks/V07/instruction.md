@@ -1,0 +1,1 @@
+Reduce runbook.md to a concise compact.md of at most one third of the original word count. Keep every current instruction, including those in the linked operating note. Place each active rule on its own line and retain its REQ identifier. Preserve the values, conditions and actions. Omit rehearsal-only values from the new desk instructions.

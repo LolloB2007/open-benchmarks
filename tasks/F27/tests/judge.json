@@ -1,0 +1,27 @@
+[
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the explanation of B identify the express receipt condition?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the explanation of C identify late delivery of the letter?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the explanation of H identify the nonmatching delivery?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the feedback give a practical way to improve the answer?"
+  },
+  {
+    "kind": "extra",
+    "points": 5,
+    "question": "Does the grading avoid importing external law?"
+  }
+]

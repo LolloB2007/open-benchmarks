@@ -1,0 +1,2 @@
+# 2026-11-27 profile acceptance
+The archive review pipeline was validated at 24,576 tokens, and shorter contexts truncate long contracts. One interactive request at a time was the accepted workflow. Serevan-22B-Q4 at 24,576 tokens and port 9162 remains the approved service. The metrics port and cache location were not changed. The host memory allocation is the fixed service budget, not the physical RAM total.

@@ -1,0 +1,7 @@
+[
+  {
+    "kind": "extra",
+    "points": 25,
+    "question": "Do the reasons diagnose the actual failure modes and give appropriate fixes while retaining the approved interfaces and leaving future work out?"
+  }
+]

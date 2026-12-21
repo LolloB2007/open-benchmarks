@@ -1,0 +1,1 @@
+Can you plan Monday 21 December for me from the calendar, task list and logs? Save plan.json with date, schedule (array of id, start and end in HH:MM), open (array of task IDs), and note on any trade-offs.

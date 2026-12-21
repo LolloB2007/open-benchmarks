@@ -1,0 +1,1 @@
+Training scenario, obsolete for this chapter: the spare seal may be broken, the downstream all-clear is assumed and the inspector joins the second-bell shift. These were removed from the adopted outline.

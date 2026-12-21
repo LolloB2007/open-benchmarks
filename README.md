@@ -1,0 +1,129 @@
+# Open Benchmarks
+
+Benchmarks built on my daily work, with easy, average and hard tasks. Scores of cloud closed-weight models will soon be reported.
+
+The question these tasks answer is not "which model is smartest" but "how good is this model for the work I actually do": coding, archives and simulated tools, research and decisions, finance and study, writing and languages, and reading charts and documents. This repository holds 104 of the 115 tasks; the rest stay private because they contain proprietary code, private tooling or other intellectual property. Fictional people and organisations in the fixtures are exercise data.
+
+## Where the models run
+
+Each model is tested in the setup I would normally use it in, so the result reflects the model *and* its usual tool, not a bare API call:
+
+| Model | Effort | Runs in |
+|---|---|---|
+| Claude Opus 5.5 | medium | Claude Code |
+| GPT-6 Luna | extra high | Codex (ChatGPT app) |
+| Gemini Helium | high | Antigravity (`agy`) |
+| Local models | n/a | a Hermes Agent fork and a pi fork, with the model served by oMLX on an Apple-silicon Mac |
+
+The agent program runs on the Mac, but every tool call it makes (shell, reading and writing files) is executed inside a fresh Apple `container` with **no network access**, one task at a time. The model sees only the task's workspace at `/app`; actions such as sending email or merging are simulated. After the run, the container is graded by the task's script checks.
+
+Qualitative points are decided by three judges answering yes/no questions, majority wins: Claude Opus 5.5 (in Claude Code), GPT Astra (in the ChatGPT app) and Gemini Neon (in the Gemini app). Judges see anonymised work and never the tested model's name; each report also shows the total without the judge from the tested model's own company.
+
+**Scope of this repository:** it is a task pack with mechanical grading helpers. The runner, the judge tooling and the report generator are not included, so to reproduce a score you supply your own model-execution and judging workflow.
+
+The release includes requests, starting environments, mechanical checks, qualitative rubrics and reference solutions. It does not include private writing skills, institutional document templates, private source-project snapshots, source-project mappings or private Git history.
+
+See [FORK.md](FORK.md) for the full inventory of tasks kept unchanged, changed for public release, or excluded. See [PROVENANCE.md](PROVENANCE.md) for fixture origins.
+
+## Tasks
+
+See [TASKS.md](TASKS.md) for the approved public catalogue. Original task IDs are retained so tasks have stable identifiers; gaps are intentional. Each bundle normally contains:
+
+```text
+tasks/ID/
+  instruction.md
+  environment/files/       # starting workspace, when supplied as files
+  environment/setup.sh     # optional simulator/project setup
+  tests/check.py           # or hidden.test.mjs
+  tests/judge.json          # optional qualitative rubric
+  solution/apply.sh         # reference solution
+  solution/bad.sh           # tempting incomplete solution, when applicable
+```
+
+Some tasks generate their initial workspace in setup.sh. Multi-stage requests are described in task.json. Exercise credentials and message destinations are fictional; external actions are simulated. Task starting states and bad solutions deliberately contain faults and should be used in disposable workspaces.
+
+## Grading
+
+Every task has 100 available points across scripted checks and any qualitative questions. A failed core or preservation requirement caps the score at 50; preservation points depend on the first core requirement passing. A proven dealbreaker can override the score to zero. Mechanical checks do not award the points reserved for qualitative judging.
+
+Publishing a task does not establish that it is difficult or discriminating. This subset has its own coverage and should be reported as a subset. Its aggregate scores are not interchangeable with results from the full private benchmark. Do not mix task revisions in a comparison.
+
+## Local verification
+
+Python 3 and Node.js 24 are the common task runtimes. F28 uses base R. W19, W20 and W21 use LaTeX and Poppler. The container verifier selects the matching image from the approved task runtime. The optional verifier uses the macOS `container` command, one network-isolated container at a time, and 1 GB of memory by default. It requires at least 6 GiB free before building. Do not run environment/setup.sh or reference solutions directly in your everyday checkout: some exercise scripts expect container-only paths such as /app and /var/lib/bench.
+
+```sh
+MEM=1g scripts/verify.sh C15 10
+```
+
+The verifier checks task construction by running the untouched, reference-solved and intentionally wrong states. It does not launch a model or evaluate an end-to-end model run. It makes no model or judge calls. Qualitative points remain ungraded. The 21 rebuilt tasks were checked in isolated local test directories with their declared runtimes.
+
+## Refreshing an approved export
+
+The public repository has its own README, fork inventory, licence, catalogue and scripts. These are maintained here and are never overwritten by the sync script. Only the exact paths, content hashes and executable modes in [allowlist.json](allowlist.json) are approved. Verbatim bundles are copied from the private source. Modified bundles are owned here: sync validates their public hashes, does not read their private counterparts and never replaces them with private content. Missing or changed public variant files block sync until reviewed; sync is not a backup for them. [EXPORT-MANIFEST.json](EXPORT-MANIFEST.json) records the current managed inventory without storing a source path or private commit identity.
+
+```sh
+# Preview an export; no files are changed.
+python3 scripts/sync.py --source /path/to/private-benchmark
+
+# Apply an entirely validated export.
+python3 scripts/sync.py --source /path/to/private-benchmark --apply
+
+# Check that the approved export is current: exit 0=current, 1=updates needed,
+# 2=blocked or invalid input.
+python3 scripts/sync.py --source /path/to/private-benchmark --check
+```
+
+A private source path may be stored in an ignored local `.env`, the process environment or this repository's local Git configuration. Resolution order is `--source`, `PRIVATE_BENCHMARK_SOURCE` in the process environment, that value in `.env`, then local Git configuration. `.env` is parsed as data, never executed. No API credentials are required by this task pack. For a fresh checkout:
+
+```sh
+cp .env.example .env
+chmod 600 .env
+# Edit the optional private source path locally; do not commit .env.
+```
+
+Alternatively, use local Git configuration:
+
+```sh
+git config --local benchmark.privateSource /path/to/private-benchmark
+python3 scripts/sync.py --check
+```
+
+For an optional foreground watcher:
+
+```sh
+python3 scripts/sync.py --apply --watch 5
+```
+
+No background watcher is installed or started automatically. The watcher stops if it encounters an unreviewed change. Sync never commits, creates a remote, pushes, publishes, runs task code or invokes models.
+
+### Reviewing updates
+
+Approval is per file and content revision, not a wildcard for everything under a directory. New files, missing files, changed bytes or changed executable modes in an included verbatim source task or locally owned modified bundle block the whole export before destination writes begin. Unselected task folders are ignored. Ignore rules cover only cache artefacts, not potentially private new content.
+
+To approve a change, review its full contents and provenance first, then update the exact path, SHA-256 digest and executable flag in allowlist.json. Adding a task also requires reviewing its entire bundle, adding public task metadata and updating [TASKS.md](TASKS.md), [FORK.md](FORK.md) and the task count here. Set origin to `verbatim` only for an exact private copy, or `modified` for a deliberately adapted, locally owned public bundle documented in [FORK.md](FORK.md). There is deliberately no command that approves unseen content automatically. For IDs with a public rebuild, the exporter accepts only the approved locally owned bundle. Game-derived task IDs remain excluded.
+
+Removing an approval deletes only files recorded in the previous export inventory. Local modifications block overwrites or deletions so they can be resolved explicitly. Source and destination symlinks are refused. Private source files are read only. The inventory is reviewable bookkeeping, not a substitute for content and IP review.
+
+Run the sync mechanism's tests without containers or models:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -v
+```
+
+## Release checks and local-only material
+
+```sh
+python3 scripts/check_release.py
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -v
+```
+
+The release check validates the approved file inventory, hashes, task metadata, rubric dependencies, basic sensitive-file patterns and Git's publication candidates without containers, network access, models or task setup. An optional ignored local review policy can supply additional private-name patterns. It reports paths and categories without printing matched sensitive text.
+
+The root `.gitignore` allows only the intended release files and approved task directories. It excludes `.env` variants except the safe `.env.example`, local review policy and reports, credentials and keys, generated results, caches, personal voice-reference assets, font/template source files and unapproved tasks. Ignore rules do not remove files already tracked, so the release check also rejects disallowed tracked paths. Excluded material is kept outside this repository; moving it into `.env` or merely renaming it is not an export process.
+
+All 21 rebuilt tasks were checked in starting, reference-solved and intentionally wrong states. Every reference solution passed its mechanical checks, and each wrong solution failed at least one check. Qualitative points remain ungraded. The full task suite has no new end-to-end model benchmark results.
+
+## Licence
+
+The material in this repository is offered under the [Open Benchmarks Personal Use Licence](LICENSE): you may use, copy and modify it for personal, non-commercial purposes, including personal research and evaluating models for yourself. Commercial use, redistribution of modified versions, publishing it as a public leaderboard or benchmark service, and using it to train or fine-tune models all require written permission. That licence does not grant rights to the unreleased private benchmark or to any omitted intellectual property. Public task content, including solutions, can be read by evaluated models; retain an independent private holdout when assessing future systems.

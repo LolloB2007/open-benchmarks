@@ -1,0 +1,1 @@
+I’m switching agents mid-session. Write handoff.json with a short summary, completed (array of step IDs), pending (array of step IDs), workspace, branch, next_command, blockers (array), and context (object with the run settings), so the next agent can pick up without rereading the whole transcript.

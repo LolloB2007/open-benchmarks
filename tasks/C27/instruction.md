@@ -1,0 +1,1 @@
+Our backend keeps restarting when Redis is down: the host kills it after a while because it never opens its port, then the same thing starts over. The site should come up without Redis and work normally again once Redis is back, without me restarting anything. Can you fix it?

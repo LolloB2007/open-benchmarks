@@ -1,0 +1,32 @@
+[
+  {
+    "id": "D01",
+    "metric": "Annual delivered volume",
+    "figure": "48000 tonnes"
+  },
+  {
+    "id": "D02",
+    "metric": "Estimated full-year revenue",
+    "figure": "EUR 7.4m"
+  },
+  {
+    "id": "D03",
+    "metric": "Signed customer rate",
+    "figure": "EUR 13.20/t"
+  },
+  {
+    "id": "D04",
+    "metric": "Budget revenue",
+    "figure": "EUR 8.0m"
+  },
+  {
+    "id": "D05",
+    "metric": "Inferred rate",
+    "figure": "EUR 15.00/t"
+  },
+  {
+    "id": "D06",
+    "metric": "Internal maintenance forecast",
+    "figure": "EUR 0.9m"
+  }
+]

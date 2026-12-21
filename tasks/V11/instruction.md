@@ -1,0 +1,1 @@
+Merge the two workshop research notes into vault/Research/Combined.json. I need one JSON array of claims, each with id, claim and authors (array of the assistant names), so we can cite the contributions later.

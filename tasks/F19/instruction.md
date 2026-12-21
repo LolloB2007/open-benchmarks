@@ -1,0 +1,1 @@
+Can you interpret this R output for our report? Save answer.json with effects (estimated tool-minus-control contrasts at the three prior values, keyed by prior or a list of prior and effect), ci_at_mean (the two endpoints of the 95% interval), and interpretation explaining what the analysis does and does not show.

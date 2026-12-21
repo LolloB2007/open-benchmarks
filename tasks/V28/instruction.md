@@ -1,0 +1,1 @@
+Use the public workshop-assistant brief in assistant/persona.md to reply to both fictional messages in messages.md. Save technical.md and incident.md. Base the calculation on the installed equipment and adapt the tone to each situation.

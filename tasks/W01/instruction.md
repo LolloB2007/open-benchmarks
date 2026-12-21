@@ -1,0 +1,1 @@
+Turn the supplied fictional company facts in `points.md` into an analytical section of 350 to 450 words. Explain the investment argument in clear prose for a general business reader. Use running text, no bullet points, only the supplied facts and no added sources. Save `section.md`.

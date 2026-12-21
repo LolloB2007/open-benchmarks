@@ -1,0 +1,1 @@
+Can you get the current available stock of brass clips at the North Quay store, SKU BC-804? Use the workshop tool catalogue and save stock.json with sku, store, available and source (tool name, or array of tool names if combined).

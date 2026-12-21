@@ -1,0 +1,32 @@
+[
+  {
+    "kind": "extra",
+    "points": 4,
+    "question": "Does the reasoning address the stated portfolio priorities?"
+  },
+  {
+    "kind": "extra",
+    "points": 4,
+    "question": "Does it distinguish business quality from entry valuation?"
+  },
+  {
+    "kind": "extra",
+    "points": 4,
+    "question": "Does it discuss company-specific downside exposure?"
+  },
+  {
+    "kind": "extra",
+    "points": 4,
+    "question": "Does it use stress cash flow to qualify its decision?"
+  },
+  {
+    "kind": "extra",
+    "points": 3,
+    "question": "Does it identify a material uncertainty or condition?"
+  },
+  {
+    "kind": "extra",
+    "points": 6,
+    "question": "Does the decision follow logically from the supplied data without inventing company facts?"
+  }
+]

@@ -1,0 +1,1 @@
+Design the paper-trading decision pipeline from the policy and run it for the 10:00 cases. Save answer.json with orders (id, feature_time, direction, units, entry, stop, target), design explaining the pipeline and sources (file paths).
