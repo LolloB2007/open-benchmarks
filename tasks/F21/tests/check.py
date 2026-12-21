@@ -49,7 +49,12 @@ def datekey(x):
 
 OUT='prep.json'
 FIXTURES={'role.md': '26ad881fd2bcb86e4b0f783686936f67a7287917ad74e2e4549c860592e70d2c', 'candidate.md': '5b22452150fb18cd9bbe76ff08f17386cd3a2ce116130498b7f630a19e22aeeb', 'practice.md': 'cd49ab907944b38dcd3a07dd6989561830031dcc5eef59b0c87edd4e96103f09', 'notes/travel.md': 'b93735ac79dcde74bbf5cdcf6345a96e401f9883ada971d6fb4a62bfd1771a3e', 'notes/room.md': 'a540f9d44d2e4c6c6c8d485030874d697415b14ea1ecac48eef14c3c6f7018c6'}
-def byq(k):return {(re.match(r'(?:question)?q?([123])',a) or [0,a])[1].join(['q','']) if re.match(r'(?:question)?q?[123]',a) else a:v for a,v in rows(output(),k,'question').items()}
+def byq(k):
+    r=rows(output(),k,'question')
+    out={(re.match(r'(?:question)?q?([123])',a)[1]).join(['q','']):v for a,v in r.items() if re.match(r'(?:question)?q?[123]',a)}
+    # The questions may be written out in full; then take them in the order given (Q1, Q2, Q3).
+    if len(out)<3 and len(r)==3:out={'q%d'%(i+1):v for i,v in enumerate(r.values())}
+    return out
 def tp():return byq('talking_points')
 def ch():return byq('challenges')
 check('core',20,'Three usable sets of interview notes',lambda:all(len(field(tp()[key(q)],'points'))>=2 and all(str(x).strip() for x in field(tp()[key(q)],'points')) for q in ('Q1','Q2','Q3')))

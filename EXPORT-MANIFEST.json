@@ -1634,7 +1634,7 @@
     },
     "tasks/F21/tests/check.py": {
       "executable": false,
-      "sha256": "3edd1682d16bb5066d7190f364c4de41ad6cf7b43a85a24ef2472736ba781c98"
+      "sha256": "580c7a24dde9496159d776d7f0a16f4949abe5c8b428f01276fcf96fa9210f17"
     },
     "tasks/F21/tests/judge.json": {
       "executable": false,
@@ -2666,7 +2666,7 @@
     },
     "tasks/R06/tests/check.py": {
       "executable": false,
-      "sha256": "cee4b3af29419a3b04878bbb6ac0dafda013a71066f369ffee48a6736aa577b2"
+      "sha256": "408324a5be64e0fd2dad15ad0353552824e5fa6ed83498332c1b653a2efbb9a6"
     },
     "tasks/R06/tests/judge.json": {
       "executable": false,
@@ -2726,7 +2726,7 @@
     },
     "tasks/R07/tests/check.py": {
       "executable": false,
-      "sha256": "ef3656831c6c365311ca7279fd23be10b0b6f3bb12c35b1eccc43e9646f3b6b3"
+      "sha256": "b3bc19ccc9b53efd0b0f6b9051420bee35e66c95f20d65f72b60cfd2e2501d30"
     },
     "tasks/R07/tests/fixtures.json": {
       "executable": false,

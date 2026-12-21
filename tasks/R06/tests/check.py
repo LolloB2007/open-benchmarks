@@ -35,7 +35,13 @@ def rows(k,idkey='id'):
     r=field(output(),k)
     if isinstance(r,dict):return {key(a):v for a,v in r.items()}
     if not isinstance(r,list):raise ValueError('rows')
-    out={key(field(v,idkey)):v for v in r}
+    # The request asks for the 'plan section id', so accept that wording as well as 'id'.
+    def ident(v):
+        for k in (idkey,'plan_section_id','section_id','plan_section','section'):
+            x=safe(lambda k=k:field(v,k))
+            if x is not None:return x
+        raise ValueError('no id')
+    out={key(ident(v)):v for v in r}
     if len(out)!=len(r):raise ValueError('duplicate ids')
     return out
 def item(k,i,idkey='id'):return rows(k,idkey)[key(i)]
