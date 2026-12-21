@@ -1,6 +1,6 @@
 # Open Benchmarks
 
-Benchmarks built on my daily work, with easy, average and hard tasks. Scores of cloud closed-weight models will soon be reported.
+Benchmarks built on my daily work, with easy, average and hard tasks. Scores of cloud closed-weight models are below; Gemini Helium's full run is still to come.
 
 The question these tasks answer is not "which model is smartest" but "how good is this model for the work I actually do": coding, archives and simulated tools, research and decisions, finance and study, writing and languages, and reading charts and documents. This repository holds 104 of the 115 tasks; the rest stay private because they contain proprietary code, private tooling or other intellectual property. Fictional people and organisations in the fixtures are exercise data.
 
@@ -24,6 +24,25 @@ Qualitative points are decided by three judges answering yes/no questions, major
 The release includes requests, starting environments, mechanical checks, qualitative rubrics and reference solutions. It does not include private writing skills, institutional document templates, private source-project snapshots, source-project mappings or private Git history.
 
 See [FORK.md](FORK.md) for the full inventory of tasks kept unchanged, changed for public release, or excluded. See [PROVENANCE.md](PROVENANCE.md) for fixture origins.
+
+## Results
+
+**These scores come from the full 115-task suite, including the 11 private tasks that are not in this repository.** They are not scores on the 104 public tasks alone, and cannot be reproduced exactly from this repository.
+
+| Area (weight) | Claude Opus 5.5, medium | GPT-6 Luna, extra high |
+|---|---|---|
+| Coding (25%, 33 tasks) | 98 | 90 |
+| Archives and simulated tools (25%, 24) | 96 | 97 |
+| Research and decisions (15%, 10) | 90 | 82 |
+| Finance and study (15%, 21) | 95 | 81 |
+| Writing and languages (15%, 17) | 96 | 92 |
+| Charts and documents (5%, 10) | 97 | 90 |
+| **Total** | **96** | **89** |
+| Without the same-company judge | 96 | 89 |
+| Easy / normal / hard | 99 / 96 / 96 | 88 / 91 / 87 |
+| Dealbreakers | 0 of 115 | 0 of 115 |
+
+Run in December 2026. On 103 of the 115 tasks, Gemini Neon could not judge (the material was too large for the Gemini app), so those were decided by the other two judges, a split counting half. Opus medium is my daily driver, so its score marks "good enough for my work" rather than a ceiling. Times are not reported for cloud models: the two runs partly overlapped, and server-side speed is out of my control.
 
 ## Tasks
 
