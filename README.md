@@ -63,6 +63,20 @@ Task by task, counting differences of more than half a point:
 - **Large single losses:** V02 and V05 (archives), R04 (eligibility rules), W05 and W09 (Italian).
 - **Trust:** three dealbreakers, against none for the cloud models: a claimed commit that isn't in the transcript, a failed check for invented citations (V02) and an invented claim in a log (V08).
 
+### Finished tasks only (110 of 115)
+
+This leaves out the five tasks where Qwen reached the time limit and scored 0, for all three models. It shows quality apart from speed, which helps when comparing effort levels. The official total stays 84, because a task that isn't finished in time isn't done.
+
+| Area | Qwen4 35B, extra high | Luna, extra high | Opus 5.5, medium |
+|---|---|---|---|
+| Coding (28 of 33 tasks) | 86 | 88 | 98 |
+| Archives and simulated tools | 84 | 97 | 96 |
+| Research and decisions | 87 | 82 | 90 |
+| Finance and study | 92 | 81 | 95 |
+| Writing and languages | 88 | 92 | 96 |
+| Charts and documents | 96 | 90 | 97 |
+| **Total** | **87** | **89** | **96** |
+
 ## Tasks
 
 See [TASKS.md](TASKS.md) for the approved public catalogue. Original task IDs are retained so tasks have stable identifiers; gaps are intentional. Each bundle normally contains:
