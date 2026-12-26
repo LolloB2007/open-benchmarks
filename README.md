@@ -13,11 +13,25 @@ Each model is tested in the setup I would normally use it in, so the result refl
 | Claude Opus 5.5 | medium | Claude Code |
 | GPT-6 Luna | extra high | Codex (ChatGPT app) |
 | Gemini Helium | high | Antigravity (`agy`) |
-| Qwen4 35B A3B (oQ3h quantisation, local) | extra high | Hermes Agent, with the model served by oMLX on a MacBook Air (M5, 32 GB) |
+| Qwen4 35B A3B (local; oQ3h with a 16-bit n-gram table) | extra high | Hermes Agent, with the model served by oMLX using the Splash inference engine, on a MacBook Air (M5, 32 GB) |
 
 The agent program runs on the Mac, but every tool call it makes (shell, reading and writing files) is executed inside a fresh Apple `container` with **no network access**, one task at a time. The model sees only the task's workspace at `/app`; actions such as sending email or merging are simulated. After the run, the container is graded by the task's script checks.
 
 Qualitative points are decided by three judges answering yes/no questions, majority wins: Claude Opus 5.5 (in Claude Code), GPT Astra (in the ChatGPT app) and Gemini Neon (in the Gemini app). Judges see anonymised work and never the tested model's name; each report also shows the total without the judge from the tested model's own company.
+
+### Test setup
+
+| | Qwen4 35B A3B (local) | Claude Opus 5.5 and GPT-6 Luna (cloud) |
+|---|---|---|
+| Computer | MacBook Air, M5 (10-core CPU, 10-core GPU), 32 GB | Mac with M1, 8 GB; runs only the agent and the task container |
+| System | macOS 27.2 | macOS 26.2 |
+| Agent | Hermes Agent v1.1.1 | Claude Code 2.1.353; Codex CLI 0.179.0-alpha.5.1 |
+| Inference | oMLX 0.8.9 with Splash 1.9.2 as the inference engine | the provider's servers |
+| Effort | `xhigh`, the highest the model has | Opus `medium`, Luna `xhigh` |
+
+**Quantisation:** oQ3h (3-bit, trellis-coded) with the n-gram table kept in 16-bit (BF16), plus the vision tower and MTP head. The local build is `Qwen4-35B-A3B-oQ3h-bf16-ngram-mtp`. The closest public build I know of is [zviratko/Qwen4-35B-A3B-oQ3h-fp16-ngram-mtp](https://huggingface.co/zviratko/Qwen4-35B-A3B-oQ3h-fp16-ngram-mtp), whose table is FP16 instead of BF16.
+
+**Server settings:** context limit 350,000 tokens; server defaults of temperature 0.7, top-p 0.95 and top-k 20; KV cache in `nvfp4`; n-gram table streamed from the SSD; Splash limited to 24 GB of memory. **Task containers:** Apple `container`, 4 CPUs, 3 GB of memory, no network. Time limits are 10, 20 and 60 minutes for easy, normal and hard tasks, so a faster or slower Mac can change the score.
 
 **Scope of this repository:** it is a task pack with mechanical grading helpers. The runner, the judge tooling and the report generator are not included, so to reproduce a score you supply your own model-execution and judging workflow.
 
@@ -29,7 +43,7 @@ See [FORK.md](FORK.md) for the full inventory of tasks kept unchanged, changed f
 
 **These scores come from the full 115-task suite, including the 11 private tasks that are not in this repository.** They are not scores on the 104 public tasks alone, and cannot be reproduced exactly from this repository.
 
-| Area (weight) | Claude Opus 5.5, medium | GPT-6 Luna, extra high | Qwen4 35B A3B oQ3h, extra high (local) |
+| Area (weight) | Claude Opus 5.5, medium | GPT-6 Luna, extra high | Qwen4 35B A3B oQ3h, 16-bit n-gram table, extra high (local) |
 |---|---|---|---|
 | Coding (25%, 33 tasks) | 98 | 90 | 73 |
 | Archives and simulated tools (25%, 24) | 96 | 97 | 84 |
