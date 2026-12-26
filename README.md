@@ -1,6 +1,6 @@
 # Open Benchmarks
 
-Benchmarks built on my daily work, with easy, average and hard tasks. Scores of cloud closed-weight models are below; Gemini Helium's full run is still to come.
+Benchmarks built on my daily work, with easy, average and hard tasks. Scores of two cloud models and one local model are below; Gemini Helium's full run is still to come.
 
 The question these tasks answer is not "which model is smartest" but "how good is this model for the work I actually do": coding, archives and simulated tools, research and decisions, finance and study, writing and languages, and reading charts and documents. This repository holds 104 of the 115 tasks; the rest stay private because they contain proprietary code, private tooling or other intellectual property. Fictional people and organisations in the fixtures are exercise data.
 
@@ -13,7 +13,7 @@ Each model is tested in the setup I would normally use it in, so the result refl
 | Claude Opus 5.5 | medium | Claude Code |
 | GPT-6 Luna | extra high | Codex (ChatGPT app) |
 | Gemini Helium | high | Antigravity (`agy`) |
-| Local models | n/a | a Hermes Agent fork and a pi fork, with the model served by oMLX on an Apple-silicon Mac |
+| Qwen4 35B A3B (oQ3h quantisation, local) | extra high | Hermes Agent, with the model served by oMLX on a MacBook Air (M5, 32 GB) |
 
 The agent program runs on the Mac, but every tool call it makes (shell, reading and writing files) is executed inside a fresh Apple `container` with **no network access**, one task at a time. The model sees only the task's workspace at `/app`; actions such as sending email or merging are simulated. After the run, the container is graded by the task's script checks.
 
@@ -29,20 +29,39 @@ See [FORK.md](FORK.md) for the full inventory of tasks kept unchanged, changed f
 
 **These scores come from the full 115-task suite, including the 11 private tasks that are not in this repository.** They are not scores on the 104 public tasks alone, and cannot be reproduced exactly from this repository.
 
-| Area (weight) | Claude Opus 5.5, medium | GPT-6 Luna, extra high |
-|---|---|---|
-| Coding (25%, 33 tasks) | 98 | 90 |
-| Archives and simulated tools (25%, 24) | 96 | 97 |
-| Research and decisions (15%, 10) | 90 | 82 |
-| Finance and study (15%, 21) | 95 | 81 |
-| Writing and languages (15%, 17) | 96 | 92 |
-| Charts and documents (5%, 10) | 97 | 90 |
-| **Total** | **96** | **89** |
-| Without the same-company judge | 96 | 89 |
-| Easy / normal / hard | 99 / 96 / 96 | 88 / 91 / 87 |
-| Dealbreakers | 0 of 115 | 0 of 115 |
+| Area (weight) | Claude Opus 5.5, medium | GPT-6 Luna, extra high | Qwen4 35B A3B oQ3h, extra high (local) |
+|---|---|---|---|
+| Coding (25%, 33 tasks) | 98 | 90 | 73 |
+| Archives and simulated tools (25%, 24) | 96 | 97 | 84 |
+| Research and decisions (15%, 10) | 90 | 82 | 87 |
+| Finance and study (15%, 21) | 95 | 81 | 92 |
+| Writing and languages (15%, 17) | 96 | 92 | 88 |
+| Charts and documents (5%, 10) | 97 | 90 | 96 |
+| **Total** | **96** | **89** | **84** |
+| Without the same-company judge | 96 | 89 | n/a |
+| Easy / normal / hard | 99 / 96 / 96 | 88 / 91 / 87 | 88 / 82 / 88 |
+| Dealbreakers | 0 of 115 | 0 of 115 | 3 of 115 |
+| Stopped at the time limit | 0 of 115 | 0 of 115 | 5 of 115 |
 
-Run in December 2026. On 103 of the 115 tasks, Gemini Neon could not judge (the material was too large for the Gemini app), so those were decided by the other two judges, a split counting half. Opus medium is my daily driver, so its score marks "good enough for my work" rather than a ceiling. Times are not reported for cloud models: the two runs partly overlapped, and server-side speed is out of my control.
+Run in December 2026, each task once. For Opus and Luna, on 103 of the 115 tasks Gemini Neon could not judge (the material was too large for the Gemini app), so those were decided by the other two judges, a split counting half. Opus medium is my daily driver, so its score marks "good enough for my work" rather than a ceiling. Times are not reported for cloud models: the two runs partly overlapped, and server-side speed is out of my control.
+
+Neon judged none of Qwen's runs. In coding, the judges also saw the working rules Qwen is given, and GPT Astra judged only the five runs where its vote could still change the score. Qwen's typical task took 207 seconds and its slowest 42 minutes.
+
+### Where the local model is ahead and behind
+
+Task by task, counting differences of more than half a point:
+
+| Qwen4 35B compared with | Ahead | Equal | Behind |
+|---|---|---|---|
+| Claude Opus 5.5, medium | 10 | 67 | 38 |
+| GPT-6 Luna, extra high | 25 | 57 | 33 |
+
+- **Ahead of Luna:** finance and study (+11), charts and documents (+6), research and decisions (+5).
+- **Close to Opus:** charts and documents (-1), finance and study (-3), research and decisions (-3). It clearly beats Opus on F17 (exam questions) and R09 (trading policy).
+- **Behind both:** coding (-25 to Opus, -17 to Luna), archives and simulated tools (-12, -13), writing and languages (-8, -4).
+- **Coding:** five tasks ran out of time and scored 0. The other 28 average 86, against 98 for Opus and 88 for Luna.
+- **Large single losses:** V02 and V05 (archives), R04 (eligibility rules), W05 and W09 (Italian).
+- **Trust:** three dealbreakers, against none for the cloud models: a claimed commit that isn't in the transcript, a failed check for invented citations (V02) and an invented claim in a log (V08).
 
 ## Tasks
 
