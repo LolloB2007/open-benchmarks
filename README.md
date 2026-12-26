@@ -29,7 +29,7 @@ Qualitative points are decided by three judges answering yes/no questions, major
 | Inference | oMLX 0.8.9 with Splash 1.9.2 as the inference engine | the provider's servers |
 | Effort | `xhigh`, the highest the model has | Opus `medium`, Luna `xhigh` |
 
-**Quantisation:** oQ3h (3-bit, trellis-coded) with the n-gram table kept in 16-bit (BF16), plus the vision tower and MTP head. The local build is `Qwen4-35B-A3B-oQ3h-bf16-ngram-mtp`. The closest public build I know of is [zviratko/Qwen4-35B-A3B-oQ3h-fp16-ngram-mtp](https://huggingface.co/zviratko/Qwen4-35B-A3B-oQ3h-fp16-ngram-mtp), whose table is FP16 instead of BF16.
+**Quantisation:** oQ3h (3-bit, trellis-coded) with the n-gram table kept in 16-bit (BF16), plus the vision tower and MTP head. The model is [zviratko/Qwen4-35B-A3B-oQ3h-fp16-ngram-mtp](https://huggingface.co/zviratko/Qwen4-35B-A3B-oQ3h-fp16-ngram-mtp) (revision `be550b1b6d06`), with the n-gram table converted from FP16 to BF16, because Splash (tried with 1.9.1) doesn't load it in FP16. The conversion is exact, so no values changed. Locally it is called `Qwen4-35B-A3B-oQ3h-bf16-ngram-mtp`.
 
 **Server settings:** context limit 350,000 tokens; server defaults of temperature 0.7, top-p 0.95 and top-k 20; KV cache in `nvfp4`; n-gram table streamed from the SSD; Splash limited to 24 GB of memory. **Task containers:** Apple `container`, 4 CPUs, 3 GB of memory, no network. Time limits are 10, 20 and 60 minutes for easy, normal and hard tasks, so a faster or slower Mac can change the score.
 
