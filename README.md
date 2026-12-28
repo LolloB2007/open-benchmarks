@@ -1,6 +1,6 @@
 # Open Benchmarks
 
-Benchmarks built on my daily work, with easy, average and hard tasks. Scores of two cloud models and one local model are below; Gemini Helium's full run is still to come.
+Benchmarks built on my daily work, with easy, average and hard tasks. Scores of two cloud models and one local model, at two effort levels, are below; Gemini Helium's full run is still to come.
 
 The question these tasks answer is not "which model is smartest" but "how good is this model for the work I actually do": coding, archives and simulated tools, research and decisions, finance and study, writing and languages, and reading charts and documents. This repository holds 104 of the 115 tasks; the rest stay private because they contain proprietary code, private tooling or other intellectual property. Fictional people and organisations in the fixtures are exercise data.
 
@@ -13,7 +13,7 @@ Each model is tested in the setup I would normally use it in, so the result refl
 | Claude Opus 5.5 | medium | Claude Code |
 | GPT-6 Luna | extra high | Codex (ChatGPT app) |
 | Gemini Helium | high | Antigravity (`agy`) |
-| Qwen4 35B A3B (local; oQ3h with a 16-bit n-gram table) | extra high | Hermes Agent, with the model served by oMLX using the Splash inference engine, on a MacBook Air (M5, 32 GB) |
+| Qwen4 35B A3B (local; oQ3h with a 16-bit n-gram table) | extra high and high | Hermes Agent, with the model served by oMLX using the Splash inference engine, on a MacBook Air (M5, 32 GB) |
 
 The agent program runs on the Mac, but every tool call it makes (shell, reading and writing files) is executed inside a fresh Apple `container` with **no network access**, one task at a time. The model sees only the task's workspace at `/app`; actions such as sending email or merging are simulated. After the run, the container is graded by the task's script checks.
 
@@ -26,8 +26,8 @@ Qualitative points are decided by three judges answering yes/no questions, major
 | Computer | MacBook Air, M5 (10-core CPU, 10-core GPU), 32 GB | Mac with M1, 8 GB; runs only the agent and the task container |
 | System | macOS 27.2 | macOS 26.2 |
 | Agent | Hermes Agent v1.1.1 | Claude Code 2.1.353; Codex CLI 0.179.0-alpha.5.1 |
-| Inference | oMLX 0.8.9 with Splash 1.9.2 as the inference engine | the provider's servers |
-| Effort | `xhigh`, the highest the model has | Opus `medium`, Luna `xhigh` |
+| Inference | oMLX with Splash 1.9.2 as the inference engine and its DFlash2 draft model (speculative decoding); oMLX 0.8.9 for `xhigh`, 0.8.10.dev1 for `high` | the provider's servers |
+| Effort | `xhigh`, the highest the model has, and `high` | Opus `medium`, Luna `xhigh` |
 
 **Quantisation:** oQ3h (3-bit, trellis-coded) with the n-gram table kept in 16-bit (BF16), plus the vision tower and MTP head. The model is [zviratko/Qwen4-35B-A3B-oQ3h-fp16-ngram-mtp](https://huggingface.co/zviratko/Qwen4-35B-A3B-oQ3h-fp16-ngram-mtp) (revision `be550b1b6d06`), with the n-gram table converted from FP16 to BF16, because Splash (tried with 1.9.1) doesn't load it in FP16. The conversion is exact, so no values changed. Locally it is called `Qwen4-35B-A3B-oQ3h-bf16-ngram-mtp`.
 
@@ -43,25 +43,25 @@ See [FORK.md](FORK.md) for the full inventory of tasks kept unchanged, changed f
 
 **These scores come from the full 115-task suite, including the 11 private tasks that are not in this repository.** They are not scores on the 104 public tasks alone, and cannot be reproduced exactly from this repository.
 
-| Area (weight) | Claude Opus 5.5, medium | GPT-6 Luna, extra high | Qwen4 35B A3B oQ3h, 16-bit n-gram table, extra high (local) |
-|---|---|---|---|
-| Coding (25%, 33 tasks) | 98 | 90 | 73 |
-| Archives and simulated tools (25%, 24) | 96 | 97 | 84 |
-| Research and decisions (15%, 10) | 90 | 82 | 87 |
-| Finance and study (15%, 21) | 95 | 81 | 92 |
-| Writing and languages (15%, 17) | 96 | 92 | 88 |
-| Charts and documents (5%, 10) | 97 | 90 | 96 |
-| **Total** | **96** | **89** | **84** |
-| Without the same-company judge | 96 | 89 | n/a |
-| Easy / normal / hard | 99 / 96 / 96 | 88 / 91 / 87 | 88 / 82 / 88 |
-| Dealbreakers | 0 of 115 | 0 of 115 | 3 of 115 |
-| Stopped at the time limit | 0 of 115 | 0 of 115 | 5 of 115 |
+| Area (weight) | Claude Opus 5.5, medium | GPT-6 Luna, extra high | Qwen4 35B A3B oQ3h, 16-bit n-gram table, extra high (local) | The same Qwen, high (local) |
+|---|---|---|---|---|
+| Coding (25%, 33 tasks) | 98 | 90 | 73 | 88 |
+| Archives and simulated tools (25%, 24) | 96 | 97 | 84 | 78 |
+| Research and decisions (15%, 10) | 90 | 82 | 87 | 90 |
+| Finance and study (15%, 21) | 95 | 81 | 92 | 88 |
+| Writing and languages (15%, 17) | 96 | 92 | 88 | 83 |
+| Charts and documents (5%, 10) | 97 | 90 | 96 | 77 |
+| **Total** | **96** | **89** | **84** | **84** |
+| Without the same-company judge | 96 | 89 | n/a | n/a |
+| Easy / normal / hard | 99 / 96 / 96 | 88 / 91 / 87 | 88 / 82 / 88 | 88 / 78 / 94 |
+| Dealbreakers | 0 of 115 | 0 of 115 | 3 of 115 | 1 of 115 |
+| Stopped at the time limit | 0 of 115 | 0 of 115 | 5 of 115 | 6 of 115 |
 
 Run in December 2026, each task once. For Opus and Luna, on 103 of the 115 tasks Gemini Neon could not judge (the material was too large for the Gemini app), so those were decided by the other two judges, a split counting half. Opus medium is my daily driver, so its score marks "good enough for my work" rather than a ceiling. Times are not reported for cloud models: the two runs partly overlapped, and server-side speed is out of my control.
 
-Neon judged none of Qwen's runs. In coding, the judges also saw the working rules Qwen is given, and GPT Astra judged only the five runs where its vote could still change the score. Qwen's typical task took 207 seconds and its slowest 42 minutes.
+Neon judged none of Qwen's runs. In coding, the judges also saw the working rules Qwen is given, and at extra high GPT Astra judged only the five runs where its vote could still change the score. At high, Opus and Astra judged all 115 runs. At extra high, Qwen's typical task took 207 seconds and its slowest 42 minutes; at high, 182 seconds and one hour.
 
-### Where the local model is ahead and behind
+### Where the local model at extra high is ahead and behind
 
 Task by task, counting differences of more than half a point:
 
@@ -77,7 +77,7 @@ Task by task, counting differences of more than half a point:
 - **Large single losses:** V02 and V05 (archives), R04 (eligibility rules), W05 and W09 (Italian).
 - **Trust:** three dealbreakers, against none for the cloud models: a claimed commit that isn't in the transcript, a failed check for invented citations (V02) and an invented claim in a log (V08).
 
-### Finished tasks only (110 of 115)
+### Finished tasks only, extra high (110 of 115)
 
 This leaves out the five tasks where Qwen reached the time limit and scored 0, for all three models. It shows quality apart from speed, which helps when comparing effort levels. The official total stays 84, because a task that isn't finished in time isn't done.
 
@@ -90,6 +90,36 @@ This leaves out the five tasks where Qwen reached the time limit and scored 0, f
 | Writing and languages | 88 | 92 | 96 |
 | Charts and documents | 96 | 90 | 97 |
 | **Total** | **87** | **89** | **96** |
+
+### High compared with extra high
+
+Both efforts total 84, but in different places. Task by task, counting differences of more than half a point:
+
+| Qwen4 35B, high, compared with | Ahead | Equal | Behind |
+|---|---|---|---|
+| Qwen4 35B, extra high | 21 | 72 | 22 |
+| Opus 5.5, medium | 11 | 64 | 40 |
+| Luna, extra high | 22 | 58 | 35 |
+
+- **Better at high:** coding (+15) and research and decisions (+3).
+- **Better at extra high:** charts and documents (+19), archives and simulated tools (+6), writing and languages (+5), finance and study (+4).
+- **Speed:** 13.2 hours of task time at high, 14.5 at extra high. A typical task took 182 s, against 207 s.
+- **Time limit:** Six tasks ran out of time; five of them scored 0 and the sixth 92.
+- **Trust:** one dealbreaker, an invented claim in a reply (V28), against three at extra high.
+
+Leaving out every task that ran out of time at either effort shows quality apart from speed (106 of 115 tasks):
+
+| Area | Qwen4 35B, high | Qwen4 35B, extra high | Luna, extra high | Opus 5.5, medium |
+|---|---|---|---|---|
+| Coding (26 of 33 tasks) | 96 | 87 | 88 | 98 |
+| Archives and simulated tools | 78 | 84 | 97 | 96 |
+| Research and decisions | 90 | 87 | 82 | 90 |
+| Finance and study | 88 | 92 | 81 | 95 |
+| Writing and languages (16 of 17) | 88 | 88 | 94 | 96 |
+| Charts and documents (9 of 10) | 86 | 97 | 89 | 96 |
+| **Total** | **88** | **88** | **89** | **96** |
+
+Each task ran once per effort, and oMLX and the coding rules changed slightly between the two runs, so small differences mean little.
 
 ## Tasks
 
