@@ -119,7 +119,7 @@ Leaving out every task that ran out of time at either effort shows quality apart
 | Charts and documents (9 of 10) | 86 | 97 | 89 | 96 |
 | **Total** | **88** | **88** | **89** | **96** |
 
-Each task ran once per effort, and oMLX and the coding rules changed slightly between the two runs, so small differences mean little.
+Each task ran once per effort, and the two runs used different oMLX versions, so small differences mean little.
 
 ## Tasks
 
